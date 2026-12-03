@@ -1,11 +1,428 @@
 [
-  {"name":"PTT 省錢板","type":"rss","url":"https://www.ptt.cc/atom/Lifeismoney.xml","category":"綜合","exclude":["公告"]},
-  {"name":"PTT 信用卡板","type":"rss","url":"https://www.ptt.cc/atom/creditcard.xml","category":"信用卡支付","exclude":["公告"]},
-  {"name":"PTT 購物板","type":"rss","url":"https://www.ptt.cc/atom/Shopping.xml","category":"購物","exclude":["公告"]},
-  {"name":"PTT Steam 板","type":"rss","url":"https://www.ptt.cc/atom/Steam.xml","category":"遊戲","include":["特賣","折扣","優惠","免費","史低","促銷","sale","Sale"]},
-  {"name":"PTT Switch 板","type":"rss","url":"https://www.ptt.cc/atom/NSwitch.xml","category":"遊戲","include":["特賣","折扣","優惠","免費","史低","促銷","情報"]},
-  {"name":"PTT PlayStation 板","type":"rss","url":"https://www.ptt.cc/atom/PlayStation.xml","category":"遊戲","include":["特賣","折扣","優惠","免費","史低","促銷","情報"]},
-  {"name":"PTT 手機板","type":"rss","url":"https://www.ptt.cc/atom/MobileComm.xml","category":"購物","include":["優惠","特價","折扣","促銷","價格","資費"]},
-  {"name":"Epic 免費遊戲","type":"epic","url":"https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=zh-Hant&country=TW&allowCountries=TW","category":"遊戲"},
-  {"name":"自訂網頁範例（改完把 enabled 設為 true）","type":"html","enabled":false,"url":"https://example.com/deals","item":".deal-card","title":".title","link":"a","category":"購物"}
+ {
+  "name": "PTT 省錢板",
+  "type": "rss",
+  "url": "https://www.ptt.cc/atom/Lifeismoney.xml",
+  "category": "綜合",
+  "include": [],
+  "exclude": [
+   "公告"
+  ]
+ },
+ {
+  "name": "PTT 信用卡板",
+  "type": "rss",
+  "url": "https://www.ptt.cc/atom/creditcard.xml",
+  "category": "信用卡支付",
+  "include": [],
+  "exclude": [
+   "公告"
+  ]
+ },
+ {
+  "name": "PTT 購物板",
+  "type": "rss",
+  "url": "https://www.ptt.cc/atom/Shopping.xml",
+  "category": "購物",
+  "include": [],
+  "exclude": [
+   "公告"
+  ]
+ },
+ {
+  "name": "PTT 網拍板",
+  "type": "rss",
+  "url": "https://www.ptt.cc/atom/e-shopping.xml",
+  "category": "購物",
+  "include": [
+   "優惠",
+   "折扣",
+   "特價",
+   "特賣",
+   "促銷",
+   "情報",
+   "活動",
+   "免運",
+   "折價",
+   "好康"
+  ]
+ },
+ {
+  "name": "PTT 電腦購物板",
+  "type": "rss",
+  "url": "https://www.ptt.cc/atom/PC_Shopping.xml",
+  "category": "3C家電",
+  "include": [
+   "優惠",
+   "折扣",
+   "特價",
+   "特賣",
+   "促銷",
+   "情報",
+   "活動",
+   "免運",
+   "折價",
+   "好康"
+  ]
+ },
+ {
+  "name": "PTT 數位家電板",
+  "type": "rss",
+  "url": "https://www.ptt.cc/atom/Digitalhome.xml",
+  "category": "3C家電",
+  "include": [
+   "優惠",
+   "折扣",
+   "特價",
+   "特賣",
+   "促銷",
+   "情報",
+   "活動",
+   "免運",
+   "折價",
+   "好康"
+  ]
+ },
+ {
+  "name": "PTT 手機板",
+  "type": "rss",
+  "url": "https://www.ptt.cc/atom/MobileComm.xml",
+  "category": "3C家電",
+  "include": [
+   "優惠",
+   "折扣",
+   "特價",
+   "特賣",
+   "促銷",
+   "情報",
+   "活動",
+   "免運",
+   "折價",
+   "好康"
+  ]
+ },
+ {
+  "name": "PTT 美食板",
+  "type": "rss",
+  "url": "https://www.ptt.cc/atom/Food.xml",
+  "category": "餐飲外送",
+  "include": [
+   "優惠",
+   "買一送一",
+   "折扣",
+   "特價",
+   "免費",
+   "半價",
+   "第二杯"
+  ]
+ },
+ {
+  "name": "PTT 日本旅遊板",
+  "type": "rss",
+  "url": "https://www.ptt.cc/atom/Japan_Travel.xml",
+  "category": "旅遊交通",
+  "include": [
+   "優惠",
+   "特價",
+   "促銷",
+   "折扣",
+   "機票",
+   "票券",
+   "免稅"
+  ]
+ },
+ {
+  "name": "PTT Steam 板",
+  "type": "rss",
+  "url": "https://www.ptt.cc/atom/Steam.xml",
+  "category": "遊戲",
+  "include": [
+   "特賣",
+   "折扣",
+   "優惠",
+   "免費",
+   "史低",
+   "促銷",
+   "情報",
+   "限免",
+   "特價",
+   "sale",
+   "Sale"
+  ]
+ },
+ {
+  "name": "PTT Switch 板",
+  "type": "rss",
+  "url": "https://www.ptt.cc/atom/NSwitch.xml",
+  "category": "遊戲",
+  "include": [
+   "特賣",
+   "折扣",
+   "優惠",
+   "免費",
+   "史低",
+   "促銷",
+   "情報",
+   "限免",
+   "特價"
+  ]
+ },
+ {
+  "name": "PTT PlayStation 板",
+  "type": "rss",
+  "url": "https://www.ptt.cc/atom/PlayStation.xml",
+  "category": "遊戲",
+  "include": [
+   "特賣",
+   "折扣",
+   "優惠",
+   "免費",
+   "史低",
+   "促銷",
+   "情報",
+   "限免",
+   "特價"
+  ]
+ },
+ {
+  "name": "PTT Xbox 板",
+  "type": "rss",
+  "url": "https://www.ptt.cc/atom/XBOX.xml",
+  "category": "遊戲",
+  "include": [
+   "特賣",
+   "折扣",
+   "優惠",
+   "免費",
+   "史低",
+   "促銷",
+   "情報",
+   "限免",
+   "特價"
+  ]
+ },
+ {
+  "name": "Steam 特價",
+  "type": "steam_specials",
+  "category": "遊戲",
+  "url": "https://store.steampowered.com/api/featuredcategories?cc=tw&l=tchinese",
+  "limit": 30
+ },
+ {
+  "name": "Epic 免費遊戲",
+  "type": "epic",
+  "category": "遊戲",
+  "url": "https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=zh-Hant&country=TW&allowCountries=TW"
+ },
+ {
+  "name": "GamerPower 限免",
+  "type": "gamerpower",
+  "category": "遊戲",
+  "url": "https://www.gamerpower.com/api/giveaways?type=game",
+  "limit": 30
+ },
+ {
+  "name": "巴哈姆特 GNN",
+  "type": "rss",
+  "url": "https://gnn.gamer.com.tw/rss.xml",
+  "category": "遊戲",
+  "include": [
+   "特賣",
+   "折扣",
+   "優惠",
+   "免費",
+   "史低",
+   "促銷",
+   "情報",
+   "限免",
+   "特價"
+  ]
+ },
+ {
+  "name": "自由時報 生活",
+  "type": "rss",
+  "url": "https://news.ltn.com.tw/rss/life.xml",
+  "category": "綜合",
+  "include": [
+   "優惠",
+   "折扣",
+   "特價",
+   "特賣",
+   "買一送一",
+   "回饋",
+   "限時",
+   "半價",
+   "好康",
+   "折價",
+   "免運",
+   "促銷",
+   "開跑",
+   "免費",
+   "加碼"
+  ]
+ },
+ {
+  "name": "自由時報 財經",
+  "type": "rss",
+  "url": "https://news.ltn.com.tw/rss/business.xml",
+  "category": "綜合",
+  "include": [
+   "優惠",
+   "折扣",
+   "特價",
+   "特賣",
+   "買一送一",
+   "回饋",
+   "限時",
+   "半價",
+   "好康",
+   "折價",
+   "免運",
+   "促銷",
+   "開跑",
+   "免費",
+   "加碼"
+  ]
+ },
+ {
+  "name": "電腦王阿達",
+  "type": "rss",
+  "url": "https://www.kocpc.com.tw/feed",
+  "category": "3C家電",
+  "include": [
+   "優惠",
+   "折扣",
+   "特價",
+   "特賣",
+   "買一送一",
+   "回饋",
+   "限時",
+   "半價",
+   "好康",
+   "折價",
+   "免運",
+   "促銷",
+   "開跑",
+   "免費",
+   "加碼"
+  ]
+ },
+ {
+  "name": "Cool3c",
+  "type": "rss",
+  "url": "https://www.cool3c.com/rss",
+  "category": "3C家電",
+  "include": [
+   "優惠",
+   "折扣",
+   "特價",
+   "特賣",
+   "買一送一",
+   "回饋",
+   "限時",
+   "半價",
+   "好康",
+   "折價",
+   "免運",
+   "促銷",
+   "開跑",
+   "免費",
+   "加碼"
+  ]
+ },
+ {
+  "name": "Xbox Wire",
+  "type": "rss",
+  "url": "https://news.xbox.com/en-us/feed/",
+  "category": "遊戲",
+  "include": [
+   "deal",
+   "sale",
+   "free",
+   "discount",
+   "bundle",
+   "game pass",
+   "playstation plus",
+   "ps plus",
+   "eshop"
+  ]
+ },
+ {
+  "name": "PlayStation Blog",
+  "type": "rss",
+  "url": "http://feeds.feedburner.com/PSBlog",
+  "category": "遊戲",
+  "include": [
+   "deal",
+   "sale",
+   "free",
+   "discount",
+   "bundle",
+   "game pass",
+   "playstation plus",
+   "ps plus",
+   "eshop"
+  ]
+ },
+ {
+  "name": "Nintendo Life",
+  "type": "rss",
+  "url": "http://www.nintendolife.com/feeds/latest",
+  "category": "遊戲",
+  "include": [
+   "deal",
+   "sale",
+   "free",
+   "discount",
+   "bundle",
+   "game pass",
+   "playstation plus",
+   "ps plus",
+   "eshop"
+  ]
+ },
+ {
+  "name": "Push Square",
+  "type": "rss",
+  "url": "https://www.pushsquare.com/feeds/latest",
+  "category": "遊戲",
+  "include": [
+   "deal",
+   "sale",
+   "free",
+   "discount",
+   "bundle",
+   "game pass",
+   "playstation plus",
+   "ps plus",
+   "eshop"
+  ]
+ },
+ {
+  "name": "Rock Paper Shotgun",
+  "type": "rss",
+  "url": "https://www.rockpapershotgun.com/feed/",
+  "category": "遊戲",
+  "include": [
+   "deal",
+   "sale",
+   "free",
+   "discount",
+   "bundle",
+   "game pass",
+   "playstation plus",
+   "ps plus",
+   "eshop"
+  ]
+ },
+ {
+  "name": "自訂網頁範例（改完把 enabled 設為 true）",
+  "type": "html",
+  "enabled": false,
+  "url": "https://example.com/deals",
+  "item": ".deal-card",
+  "title": ".title",
+  "link": "a",
+  "category": "購物"
+ }
 ]
