@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>優惠追蹤</title>
+<style>
+:root{--bg:#f3f1ec;--card:#fffefb;--text:#22201c;--sub:#756f65;--line:#ded9cf;--accent:#1f6f5c;--chip:#e9e5db}
+@media (prefers-color-scheme:dark){:root{--bg:#16181a;--card:#1e2123;--text:#e7e5e0;--sub:#9a968d;--line:#2d3134;--accent:#5cc3a6;--chip:#272b2d}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 "Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif}
+main{max-width:720px;margin:0 auto;padding:24px 16px 64px}
+h1{font-size:1.6rem;margin:0 0 4px;letter-spacing:.02em}
+#meta{color:var(--sub);font-size:.85rem;margin:0 0 16px}
+input{width:100%;padding:10px 14px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--text);font:inherit}
+input:focus-visible,button:focus-visible,a:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+#chips{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0 20px}
+.chip{border:0;background:var(--chip);color:var(--text);padding:6px 12px;border-radius:999px;font:inherit;font-size:.85rem;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--accent);color:var(--bg)}
+ul{list-style:none;margin:0;padding:0}
+li{border-top:1px solid var(--line)}
+li a{display:block;padding:14px 2px;color:inherit;text-decoration:none}
+li a:hover .t{color:var(--accent)}
+.t{font-weight:500;overflow-wrap:anywhere}
+.s{color:var(--sub);font-size:.82rem;margin-top:2px;display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.tag{background:var(--chip);border-radius:4px;padding:0 6px;color:var(--text)}
+.empty{color:var(--sub);padding:32px 0;text-align:center}
+details{margin-top:28px;color:var(--sub);font-size:.82rem}
+details li{border:0;padding:2px 0}
+.bad{color:#c0392b}
+</style>
+</head>
+<body>
+<main>
+  <h1>優惠追蹤</h1>
+  <p id="meta">載入中…</p>
+  <input id="q" type="search" placeholder="搜尋平台或關鍵字，例如 Netflix、蝦皮" aria-label="搜尋優惠">
+  <div id="chips"></div>
+  <ul id="list"></ul>
+  <details id="src"><summary id="srcsum"></summary><ul id="srclist"></ul></details>
+</main>
+<script>
+const $ = s => document.querySelector(s);
+let deals = [], cat = "全部";
+
+function ago(iso){
+  const m = Math.max(0, (Date.now() - new Date(iso)) / 60000);
+  if (m < 60) return Math.floor(m) + " 分鐘前";
+  if (m < 1440) return Math.floor(m / 60) + " 小時前";
+  return Math.floor(m / 1440) + " 天前";
+}
+
+function chips(){
+  const count = {};
+  deals.forEach(d => count[d.category] = (count[d.category] || 0) + 1);
+  const names = ["全部", ...Object.keys(count).sort((a, b) => count[b] - count[a])];
+  $("#chips").replaceChildren(...names.map(n => {
+    const b = document.createElement("button");
+    b.className = "chip";
+    b.textContent = n === "全部" ? "全部 " + deals.length : n + " " + count[n];
+    b.setAttribute("aria-pressed", n === cat);
+    b.onclick = () => { cat = n; chips(); render(); };
+    return b;
+  }));
+}
+
+function render(){
+  const q = $("#q").value.trim().toLowerCase();
+  const rows = deals.filter(d =>
+    (cat === "全部" || d.category === cat) &&
+    (!q || (d.title + (d.tags || []).join(" ") + d.platform).toLowerCase().includes(q)));
+  if (!rows.length){
+    $("#list").innerHTML = '<li class="empty">沒有符合的優惠，換個關鍵字試試。</li>';
+    return;
+  }
+  $("#list").replaceChildren(...rows.map(d => {
+    const li = document.createElement("li");
+    const a = document.createElement("a");
+    a.href = d.url; a.target = "_blank"; a.rel = "noopener noreferrer";
+    const t = document.createElement("div"); t.className = "t"; t.textContent = d.title;
+    const s = document.createElement("div"); s.className = "s";
+    (d.tags || []).forEach(x => {
+      const g = document.createElement("span"); g.className = "tag"; g.textContent = x; s.append(g);
+    });
+    const info = document.createElement("span");
+    info.textContent = d.platform + "，" + ago(d.posted);
+    s.append(info);
+    a.append(t, s); li.append(a); return li;
+  }));
+}
+
+$("#q").addEventListener("input", render);
+
+fetch("data/deals.json?t=" + Date.now())
+  .then(r => r.json())
+  .then(j => {
+    deals = j.deals || [];
+    $("#meta").textContent = j.updated
+      ? "最後更新：" + new Date(j.updated).toLocaleString("zh-TW")
+      : "尚未有資料，請先到 Actions 手動執行一次";
+    const src = j.sources || [], ok = src.filter(s => s.ok).length;
+    if (src.length){
+      $("#srcsum").textContent = "來源狀態：" + ok + " / " + src.length + " 個正常";
+      $("#srclist").replaceChildren(...src.map(s => {
+        const li = document.createElement("li");
+        li.textContent = s.name + "：" + (s.ok ? "正常，新增 " + s.added + " 則" : "失敗，" + s.error);
+        if (!s.ok) li.className = "bad";
+        return li;
+      }));
+    } else $("#src").hidden = true;
+    chips(); render();
+  })
+  .catch(() => { $("#meta").textContent = "資料載入失敗，請稍後重新整理。"; });
+</script>
+</body>
+</html>

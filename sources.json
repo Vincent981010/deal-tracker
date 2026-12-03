@@ -1,0 +1,11 @@
+[
+  {"name":"PTT 省錢板","type":"rss","url":"https://www.ptt.cc/atom/Lifeismoney.xml","category":"綜合","exclude":["公告"]},
+  {"name":"PTT 信用卡板","type":"rss","url":"https://www.ptt.cc/atom/creditcard.xml","category":"信用卡支付","exclude":["公告"]},
+  {"name":"PTT 購物板","type":"rss","url":"https://www.ptt.cc/atom/Shopping.xml","category":"購物","exclude":["公告"]},
+  {"name":"PTT Steam 板","type":"rss","url":"https://www.ptt.cc/atom/Steam.xml","category":"遊戲","include":["特賣","折扣","優惠","免費","史低","促銷","sale","Sale"]},
+  {"name":"PTT Switch 板","type":"rss","url":"https://www.ptt.cc/atom/NSwitch.xml","category":"遊戲","include":["特賣","折扣","優惠","免費","史低","促銷","情報"]},
+  {"name":"PTT PlayStation 板","type":"rss","url":"https://www.ptt.cc/atom/PlayStation.xml","category":"遊戲","include":["特賣","折扣","優惠","免費","史低","促銷","情報"]},
+  {"name":"PTT 手機板","type":"rss","url":"https://www.ptt.cc/atom/MobileComm.xml","category":"購物","include":["優惠","特價","折扣","促銷","價格","資費"]},
+  {"name":"Epic 免費遊戲","type":"epic","url":"https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=zh-Hant&country=TW&allowCountries=TW","category":"遊戲"},
+  {"name":"自訂網頁範例（改完把 enabled 設為 true）","type":"html","enabled":false,"url":"https://example.com/deals","item":".deal-card","title":".title","link":"a","category":"購物"}
+]
