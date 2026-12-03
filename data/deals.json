@@ -1,1 +1,724 @@
-{"updated":null,"deals":[]}
+{
+ "updated": "2026-12-03T08:02:16+00:00",
+ "sources": [
+  {
+   "name": "PTT 省錢板",
+   "ok": true,
+   "added": 20
+  },
+  {
+   "name": "PTT 信用卡板",
+   "ok": true,
+   "added": 19
+  },
+  {
+   "name": "PTT 購物板",
+   "ok": false,
+   "error": "沒有取得任何項目（網址錯誤或被擋）"
+  },
+  {
+   "name": "PTT Steam 板",
+   "ok": true,
+   "added": 0
+  },
+  {
+   "name": "PTT Switch 板",
+   "ok": true,
+   "added": 10
+  },
+  {
+   "name": "PTT PlayStation 板",
+   "ok": true,
+   "added": 6
+  },
+  {
+   "name": "PTT 手機板",
+   "ok": true,
+   "added": 0
+  },
+  {
+   "name": "Epic 免費遊戲",
+   "ok": true,
+   "added": 2
+  }
+ ],
+ "deals": [
+  {
+   "id": "46c575f8b1b0",
+   "platform": "Epic 免費遊戲",
+   "default_category": "遊戲",
+   "title": "Epic 限時免費：火之石 – 英雄放置點擊RPG（至 2026-12-03）",
+   "url": "https://store.epicgames.com/zh-Hant/p/firestone-online-idle-rpg-bfd04b",
+   "posted": "2026-12-03T08:02:16+00:00",
+   "first_seen": "2026-12-03T08:02:16+00:00",
+   "category": "遊戲",
+   "tags": [
+    "Epic"
+   ]
+  },
+  {
+   "id": "2cae2f64d3c9",
+   "platform": "Epic 免費遊戲",
+   "default_category": "遊戲",
+   "title": "Epic 限時免費：Bread and Fred（至 2026-12-03）",
+   "url": "https://store.epicgames.com/zh-Hant/p/bread-and-fred-1db362",
+   "posted": "2026-12-03T08:02:16+00:00",
+   "first_seen": "2026-12-03T08:02:16+00:00",
+   "category": "遊戲",
+   "tags": [
+    "Epic"
+   ]
+  },
+  {
+   "id": "c3509cfce1c3",
+   "platform": "PTT 信用卡板",
+   "default_category": "信用卡支付",
+   "title": "[問題] 星展card+點數兌換刷卡金",
+   "url": "https://www.ptt.cc/bbs/creditcard/M.1796274817.A.C2D.html",
+   "posted": "2026-12-03T05:13:37+00:00",
+   "first_seen": "2026-12-03T08:02:16+00:00",
+   "category": "信用卡支付",
+   "tags": []
+  },
+  {
+   "id": "9e318ab055f1",
+   "platform": "PTT 省錢板",
+   "default_category": "綜合",
+   "title": "[情報] 熊貓pro專屬 拉亞泰奶豆漿甜甜圈免費",
+   "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1796272661.A.B29.html",
+   "posted": "2026-12-03T04:37:41+00:00",
+   "first_seen": "2026-12-03T08:02:16+00:00",
+   "category": "餐飲外送",
+   "tags": [
+    "拉亞"
+   ]
+  },
+  {
+   "id": "db29e00d3387",
+   "platform": "PTT 信用卡板",
+   "default_category": "信用卡支付",
+   "title": "Re: [心得] 樂天 Panda J卡強硬收年費囉",
+   "url": "https://www.ptt.cc/bbs/creditcard/M.1796268247.A.E17.html",
+   "posted": "2026-12-03T03:24:07+00:00",
+   "first_seen": "2026-12-03T08:02:16+00:00",
+   "category": "購物",
+   "tags": [
+    "樂天"
+   ]
+  },
+  {
+   "id": "340b994c4759",
+   "platform": "PTT 省錢板",
+   "default_category": "綜合",
+   "title": "[情報] 權喜原 全家買一送一滿500送50",
+   "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1796234552.A.02A.html",
+   "posted": "2026-12-02T18:02:32+00:00",
+   "first_seen": "2026-12-03T08:02:16+00:00",
+   "category": "超商量販",
+   "tags": [
+    "全家"
+   ]
+  },
+  {
+   "id": "dcc302681fc8",
+   "platform": "PTT 信用卡板",
+   "default_category": "信用卡支付",
+   "title": "[情報] 12/5-1/5 台中銀 5行動支付登錄5000回400 但排除mySense卡",
+   "url": "https://www.ptt.cc/bbs/creditcard/M.1796228283.A.013.html",
+   "posted": "2026-12-02T16:18:03+00:00",
+   "first_seen": "2026-12-03T08:02:16+00:00",
+   "category": "信用卡支付",
+   "tags": []
+  },
+  {
+   "id": "b0b8dcd83d59",
+   "platform": "PTT Switch 板",
+   "default_category": "遊戲",
+   "title": "[情報] pokopia DLC第二彈 黑辣妹霜奶仙",
+   "url": "https://www.ptt.cc/bbs/NSwitch/M.1796220719.A.901.html",
+   "posted": "2026-12-02T14:11:59+00:00",
+   "first_seen": "2026-12-03T08:02:16+00:00",
+   "category": "遊戲",
+   "tags": []
+  },
+  {
+   "id": "f853718cad97",
+   "platform": "PTT Switch 板",
+   "default_category": "遊戲",
+   "title": "[情報] 時代2026十大遊戲出爐！任天堂作品全落榜",
+   "url": "https://www.ptt.cc/bbs/NSwitch/M.1796215616.A.5FA.html",
+   "posted": "2026-12-02T12:46:56+00:00",
+   "first_seen": "2026-12-03T08:02:16+00:00",
+   "category": "遊戲",
+   "tags": [
+    "任天堂"
+   ]
+  },
+  {
+   "id": "0417d351f1a3",
+   "platform": "PTT PlayStation 板",
+   "default_category": "遊戲",
+   "title": "[情報] PS5玩家都在玩什麼？《原神》穩坐二次元G",
+   "url": "https://www.ptt.cc/bbs/PlayStation/M.1796213271.A.235.html",
+   "posted": "2026-12-02T12:07:51+00:00",
+   "first_seen": "2026-12-03T08:02:16+00:00",
+   "category": "遊戲",
+   "tags": [
+    "PS5"
+   ]
+  },
+  {
+   "id": "1bff763e4622",
+   "platform": "PTT 省錢板",
+   "default_category": "綜合",
+   "title": "[情報] 三商巧福週年慶12/8～12/16",
+   "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1796210843.A.8D2.html",
+   "posted": "2026-12-02T11:27:23+00:00",
+   "first_seen": "2026-12-03T08:02:16+00:00",
+   "category": "綜合",
+   "tags": []
+  },
+  {
+   "id": "21a551597313",
+   "platform": "PTT 省錢板",
+   "default_category": "綜合",
+   "title": "[情報] Coco 都可_12月珍奶$39 & 芒綠$29",
+   "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1796202737.A.CD0.html",
+   "posted": "2026-12-02T09:12:17+00:00",
+   "first_seen": "2026-12-03T08:02:16+00:00",
+   "category": "綜合",
+   "tags": []
+  },
+  {
+   "id": "b1b0bebd3f88",
+   "platform": "PTT 省錢板",
+   "default_category": "綜合",
+   "title": "[情報] 台北 免費市集",
+   "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1796200243.A.0D7.html",
+   "posted": "2026-12-02T08:30:43+00:00",
+   "first_seen": "2026-12-03T08:02:16+00:00",
+   "category": "綜合",
+   "tags": []
+  },
+  {
+   "id": "d3c10abfb9e1",
+   "platform": "PTT 信用卡板",
+   "default_category": "信用卡支付",
+   "title": "[討論] 全支付開放綁定所有台灣發行的信用卡",
+   "url": "https://www.ptt.cc/bbs/creditcard/M.1796199958.A.96C.html",
+   "posted": "2026-12-02T08:25:58+00:00",
+   "first_seen": "2026-12-03T08:02:16+00:00",
+   "category": "信用卡支付",
+   "tags": [
+    "信用卡"
+   ]
+  },
+  {
+   "id": "6b5caa3675da",
+   "platform": "PTT 信用卡板",
+   "default_category": "信用卡支付",
+   "title": "[情報] 國泰2027年度機場外圍停車",
+   "url": "https://www.ptt.cc/bbs/creditcard/M.1796190816.A.1C1.html",
+   "posted": "2026-12-02T05:53:36+00:00",
+   "first_seen": "2026-12-03T08:02:16+00:00",
+   "category": "信用卡支付",
+   "tags": [
+    "國泰"
+   ]
+  },
+  {
+   "id": "61e569510962",
+   "platform": "PTT 省錢板",
+   "default_category": "綜合",
+   "title": "[情報] LINE禮物7-11簽到隱藏優惠",
+   "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1796186643.A.9C3.html",
+   "posted": "2026-12-02T04:44:03+00:00",
+   "first_seen": "2026-12-03T08:02:16+00:00",
+   "category": "超商量販",
+   "tags": [
+    "7-11"
+   ]
+  },
+  {
+   "id": "cacffdd4b205",
+   "platform": "PTT 信用卡板",
+   "default_category": "信用卡支付",
+   "title": "[問題] 中信華航璀璨無限卡 一年到期後 降級?",
+   "url": "https://www.ptt.cc/bbs/creditcard/M.1796182270.A.847.html",
+   "posted": "2026-12-02T03:31:10+00:00",
+   "first_seen": "2026-12-03T08:02:16+00:00",
+   "category": "旅遊交通",
+   "tags": [
+    "華航",
+    "中信"
+   ]
+  },
+  {
+   "id": "bf614108a016",
+   "platform": "PTT 省錢板",
+   "default_category": "綜合",
+   "title": "[情報] Uber Eats 12月週三自取五折",
+   "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1796177265.A.2E4.html",
+   "posted": "2026-12-02T02:07:45+00:00",
+   "first_seen": "2026-12-03T08:02:16+00:00",
+   "category": "餐飲外送",
+   "tags": [
+    "Uber Eats",
+    "Uber"
+   ]
+  },
+  {
+   "id": "b72a2d8a7d1b",
+   "platform": "PTT 省錢板",
+   "default_category": "綜合",
+   "title": "Re: [情報] line購物紅包35點",
+   "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1796145500.A.FE7.html",
+   "posted": "2026-12-01T17:18:20+00:00",
+   "first_seen": "2026-12-03T08:02:16+00:00",
+   "category": "綜合",
+   "tags": []
+  },
+  {
+   "id": "a3ff638d6f07",
+   "platform": "PTT 省錢板",
+   "default_category": "綜合",
+   "title": "[情報] 好市多台灣黑五458項優惠總整",
+   "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1796135522.A.9DC.html",
+   "posted": "2026-12-01T14:32:02+00:00",
+   "first_seen": "2026-12-03T08:02:16+00:00",
+   "category": "超商量販",
+   "tags": [
+    "好市多"
+   ]
+  },
+  {
+   "id": "e0ce9f8bd647",
+   "platform": "PTT Switch 板",
+   "default_category": "遊戲",
+   "title": "[情報] 《雷頓教授》系列下一款作品名稱曝光 首",
+   "url": "https://www.ptt.cc/bbs/NSwitch/M.1796133594.A.26A.html",
+   "posted": "2026-12-01T13:59:54+00:00",
+   "first_seen": "2026-12-03T08:02:16+00:00",
+   "category": "遊戲",
+   "tags": []
+  },
+  {
+   "id": "6c580aa8c6ae",
+   "platform": "PTT Switch 板",
+   "default_category": "遊戲",
+   "title": "[情報] 星之卡比 躍然世界第二隻預告公開",
+   "url": "https://www.ptt.cc/bbs/NSwitch/M.1796133592.A.B56.html",
+   "posted": "2026-12-01T13:59:52+00:00",
+   "first_seen": "2026-12-03T08:02:16+00:00",
+   "category": "遊戲",
+   "tags": []
+  },
+  {
+   "id": "e79f7cc88552",
+   "platform": "PTT 省錢板",
+   "default_category": "綜合",
+   "title": "[情報] 寵物肉乾試吃 登記就送",
+   "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1796117987.A.3A1.html",
+   "posted": "2026-12-01T09:39:47+00:00",
+   "first_seen": "2026-12-03T08:02:16+00:00",
+   "category": "綜合",
+   "tags": []
+  },
+  {
+   "id": "5a19613c4e27",
+   "platform": "PTT 省錢板",
+   "default_category": "綜合",
+   "title": "[討論] 麥當勞麥香魚的即享券沒了",
+   "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1796109084.A.40C.html",
+   "posted": "2026-12-01T07:11:24+00:00",
+   "first_seen": "2026-12-03T08:02:16+00:00",
+   "category": "餐飲外送",
+   "tags": [
+    "麥當勞"
+   ]
+  },
+  {
+   "id": "bf0d53fa3988",
+   "platform": "PTT 省錢板",
+   "default_category": "綜合",
+   "title": "Re: [情報] PChome 飛利浦雙入組牙刷$4711 送12刷頭",
+   "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1796106641.A.E0C.html",
+   "posted": "2026-12-01T06:30:41+00:00",
+   "first_seen": "2026-12-03T08:02:16+00:00",
+   "category": "購物",
+   "tags": [
+    "PChome"
+   ]
+  },
+  {
+   "id": "9cae4935e19f",
+   "platform": "PTT 信用卡板",
+   "default_category": "信用卡支付",
+   "title": "[情報] 2027 JCB卡各項活動調整",
+   "url": "https://www.ptt.cc/bbs/creditcard/M.1796105698.A.1E3.html",
+   "posted": "2026-12-01T06:14:58+00:00",
+   "first_seen": "2026-12-03T08:02:16+00:00",
+   "category": "信用卡支付",
+   "tags": []
+  },
+  {
+   "id": "8549bf656c8f",
+   "platform": "PTT 省錢板",
+   "default_category": "綜合",
+   "title": "Re: [情報] google ai pro 黑五新戶沒優惠+小心詐騙",
+   "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1796105044.A.D13.html",
+   "posted": "2026-12-01T06:04:04+00:00",
+   "first_seen": "2026-12-03T08:02:16+00:00",
+   "category": "綜合",
+   "tags": []
+  },
+  {
+   "id": "0e045e0d1c98",
+   "platform": "PTT PlayStation 板",
+   "default_category": "遊戲",
+   "title": "[情報] 凌晨2點半就到好市多！會員「人手買一盒",
+   "url": "https://www.ptt.cc/bbs/PlayStation/M.1796102973.A.423.html",
+   "posted": "2026-12-01T05:29:33+00:00",
+   "first_seen": "2026-12-03T08:02:16+00:00",
+   "category": "超商量販",
+   "tags": [
+    "好市多"
+   ]
+  },
+  {
+   "id": "2b819504f68e",
+   "platform": "PTT 信用卡板",
+   "default_category": "信用卡支付",
+   "title": "[情報] 2027JCB悠遊卡10%照舊",
+   "url": "https://www.ptt.cc/bbs/creditcard/M.1796102747.A.C32.html",
+   "posted": "2026-12-01T05:25:47+00:00",
+   "first_seen": "2026-12-03T08:02:16+00:00",
+   "category": "信用卡支付",
+   "tags": []
+  },
+  {
+   "id": "115de493fbe2",
+   "platform": "PTT 省錢板",
+   "default_category": "綜合",
+   "title": "[情報] line 逛逛領券7-11熱拿鐵9元",
+   "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1796102552.A.123.html",
+   "posted": "2026-12-01T05:22:32+00:00",
+   "first_seen": "2026-12-03T08:02:16+00:00",
+   "category": "超商量販",
+   "tags": [
+    "7-11"
+   ]
+  },
+  {
+   "id": "3c233ec8f583",
+   "platform": "PTT 省錢板",
+   "default_category": "綜合",
+   "title": "[情報] 熊貓pro專屬 必勝客個人披薩",
+   "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1796098270.A.AC7.html",
+   "posted": "2026-12-01T04:11:10+00:00",
+   "first_seen": "2026-12-03T08:02:16+00:00",
+   "category": "餐飲外送",
+   "tags": [
+    "必勝客"
+   ]
+  },
+  {
+   "id": "9ea2df8f44a3",
+   "platform": "PTT 省錢板",
+   "default_category": "綜合",
+   "title": "[情報] line禮物12-10 (送友）",
+   "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1796097865.A.E0B.html",
+   "posted": "2026-12-01T04:04:25+00:00",
+   "first_seen": "2026-12-03T08:02:16+00:00",
+   "category": "綜合",
+   "tags": []
+  },
+  {
+   "id": "aecf3cc701a6",
+   "platform": "PTT 省錢板",
+   "default_category": "綜合",
+   "title": "[情報] 台新點1點 Richart Life 信貸專區 口貸多1點",
+   "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1796095959.A.2F3.html",
+   "posted": "2026-12-01T03:32:39+00:00",
+   "first_seen": "2026-12-03T08:02:16+00:00",
+   "category": "信用卡支付",
+   "tags": [
+    "台新"
+   ]
+  },
+  {
+   "id": "10b11eb64216",
+   "platform": "PTT Switch 板",
+   "default_category": "遊戲",
+   "title": "[情報] TGA遊戲大獎《玩家之聲》已開放投票",
+   "url": "https://www.ptt.cc/bbs/NSwitch/M.1796093189.A.4BA.html",
+   "posted": "2026-12-01T02:46:29+00:00",
+   "first_seen": "2026-12-03T08:02:16+00:00",
+   "category": "遊戲",
+   "tags": []
+  },
+  {
+   "id": "b3a3276d4602",
+   "platform": "PTT 省錢板",
+   "default_category": "綜合",
+   "title": "[情報] 中華電信會員12月生日禮",
+   "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1796093173.A.3B5.html",
+   "posted": "2026-12-01T02:46:13+00:00",
+   "first_seen": "2026-12-03T08:02:16+00:00",
+   "category": "綜合",
+   "tags": []
+  },
+  {
+   "id": "f99b711da81f",
+   "platform": "PTT PlayStation 板",
+   "default_category": "遊戲",
+   "title": "[情報] TGA遊戲大獎 《玩家之聲》已開放投票",
+   "url": "https://www.ptt.cc/bbs/PlayStation/M.1796093011.A.89B.html",
+   "posted": "2026-12-01T02:43:31+00:00",
+   "first_seen": "2026-12-03T08:02:16+00:00",
+   "category": "遊戲",
+   "tags": []
+  },
+  {
+   "id": "07c917bdda0c",
+   "platform": "PTT 信用卡板",
+   "default_category": "信用卡支付",
+   "title": "Re: [情報] 華南Rich+富家卡權益變更",
+   "url": "https://www.ptt.cc/bbs/creditcard/M.1796091002.A.52F.html",
+   "posted": "2026-12-01T02:10:02+00:00",
+   "first_seen": "2026-12-03T08:02:16+00:00",
+   "category": "信用卡支付",
+   "tags": []
+  },
+  {
+   "id": "eb0efa82627d",
+   "platform": "PTT 省錢板",
+   "default_category": "綜合",
+   "title": "[情報] LINE POINT 3+3+1",
+   "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1796090641.A.FAF.html",
+   "posted": "2026-12-01T02:04:01+00:00",
+   "first_seen": "2026-12-03T08:02:16+00:00",
+   "category": "綜合",
+   "tags": []
+  },
+  {
+   "id": "0c05ac66382e",
+   "platform": "PTT 信用卡板",
+   "default_category": "信用卡支付",
+   "title": "Re: [情報] 2026下半年uniopen聯名卡icash2.0自",
+   "url": "https://www.ptt.cc/bbs/creditcard/M.1796089040.A.7C4.html",
+   "posted": "2026-12-01T01:37:20+00:00",
+   "first_seen": "2026-12-03T08:02:16+00:00",
+   "category": "信用卡支付",
+   "tags": []
+  },
+  {
+   "id": "d195af55aeac",
+   "platform": "PTT 信用卡板",
+   "default_category": "信用卡支付",
+   "title": "Re: [心得] 做了個美卡福利退額追蹤 App",
+   "url": "https://www.ptt.cc/bbs/creditcard/M.1796086661.A.1EA.html",
+   "posted": "2026-12-01T00:57:41+00:00",
+   "first_seen": "2026-12-03T08:02:16+00:00",
+   "category": "信用卡支付",
+   "tags": []
+  },
+  {
+   "id": "96cac5b82e1b",
+   "platform": "PTT 信用卡板",
+   "default_category": "信用卡支付",
+   "title": "[新聞] OTP簡訊驗證走入歷史？金管會：不排除讓",
+   "url": "https://www.ptt.cc/bbs/creditcard/M.1796081300.A.3CD.html",
+   "posted": "2026-11-30T23:28:20+00:00",
+   "first_seen": "2026-12-03T08:02:16+00:00",
+   "category": "信用卡支付",
+   "tags": []
+  },
+  {
+   "id": "afa45dff8f1e",
+   "platform": "PTT 信用卡板",
+   "default_category": "信用卡支付",
+   "title": "[情報] 12月JCB悠遊聯名卡星巴克咖啡半價優惠",
+   "url": "https://www.ptt.cc/bbs/creditcard/M.1796062269.A.4B0.html",
+   "posted": "2026-11-30T18:11:09+00:00",
+   "first_seen": "2026-12-03T08:02:16+00:00",
+   "category": "餐飲外送",
+   "tags": [
+    "星巴克"
+   ]
+  },
+  {
+   "id": "e6712fcd8b1f",
+   "platform": "PTT 省錢板",
+   "default_category": "綜合",
+   "title": "[情報] iPASS MONEY 爭鮮餐飲集團 299-50 優惠券",
+   "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1796057704.A.E7E.html",
+   "posted": "2026-11-30T16:55:04+00:00",
+   "first_seen": "2026-12-03T08:02:16+00:00",
+   "category": "綜合",
+   "tags": []
+  },
+  {
+   "id": "dba1e9faee73",
+   "platform": "PTT PlayStation 板",
+   "default_category": "遊戲",
+   "title": "[情報] Sony註冊新遊戲專利 一鍵開啟「自適應畫",
+   "url": "https://www.ptt.cc/bbs/PlayStation/M.1796048823.A.9EB.html",
+   "posted": "2026-11-30T14:27:03+00:00",
+   "first_seen": "2026-12-03T08:02:16+00:00",
+   "category": "遊戲",
+   "tags": []
+  },
+  {
+   "id": "f14e93d3186e",
+   "platform": "PTT 信用卡板",
+   "default_category": "信用卡支付",
+   "title": "Re: [情報] 台新Pay著刷優惠券 （10月）",
+   "url": "https://www.ptt.cc/bbs/creditcard/M.1796036254.A.DAC.html",
+   "posted": "2026-11-30T10:57:34+00:00",
+   "first_seen": "2026-12-03T08:02:16+00:00",
+   "category": "信用卡支付",
+   "tags": [
+    "台新"
+   ]
+  },
+  {
+   "id": "71b8d94966c6",
+   "platform": "PTT 信用卡板",
+   "default_category": "信用卡支付",
+   "title": "[閒聊] 【行動支付】行動支付刷My樂 筆筆皆有禮",
+   "url": "https://www.ptt.cc/bbs/creditcard/M.1796035725.A.A06.html",
+   "posted": "2026-11-30T10:48:45+00:00",
+   "first_seen": "2026-12-03T08:02:16+00:00",
+   "category": "信用卡支付",
+   "tags": []
+  },
+  {
+   "id": "34da848793c2",
+   "platform": "PTT 信用卡板",
+   "default_category": "信用卡支付",
+   "title": "[閒聊] 12月第一輪JCB悠遊聯名卡自動加值10%回",
+   "url": "https://www.ptt.cc/bbs/creditcard/M.1796035410.A.2EC.html",
+   "posted": "2026-11-30T10:43:30+00:00",
+   "first_seen": "2026-12-03T08:02:16+00:00",
+   "category": "信用卡支付",
+   "tags": []
+  },
+  {
+   "id": "9d40f3fadcb8",
+   "platform": "PTT PlayStation 板",
+   "default_category": "遊戲",
+   "title": "[情報] 自製 GTA6 電台網頁版 24台歌單直接聽",
+   "url": "https://www.ptt.cc/bbs/PlayStation/M.1796011467.A.8A3.html",
+   "posted": "2026-11-30T04:04:27+00:00",
+   "first_seen": "2026-12-03T08:02:16+00:00",
+   "category": "遊戲",
+   "tags": []
+  },
+  {
+   "id": "6ea171cbe0cf",
+   "platform": "PTT PlayStation 板",
+   "default_category": "遊戲",
+   "title": "[情報] 這次不用等8年！空洞騎士首部免費DLC確定",
+   "url": "https://www.ptt.cc/bbs/PlayStation/M.1795948289.A.D2D.html",
+   "posted": "2026-11-29T10:31:29+00:00",
+   "first_seen": "2026-12-03T08:02:16+00:00",
+   "category": "遊戲",
+   "tags": []
+  },
+  {
+   "id": "4f1d9225b17d",
+   "platform": "PTT Switch 板",
+   "default_category": "遊戲",
+   "title": "[情報] 《寶可夢風／波》傳角色能「徒步跳躍」",
+   "url": "https://www.ptt.cc/bbs/NSwitch/M.1795944140.A.B56.html",
+   "posted": "2026-11-29T09:22:20+00:00",
+   "first_seen": "2026-12-03T08:02:16+00:00",
+   "category": "遊戲",
+   "tags": []
+  },
+  {
+   "id": "4f27ec0da1fe",
+   "platform": "PTT Switch 板",
+   "default_category": "遊戲",
+   "title": "[情報] 絲之歌DLC sea of sorrow十二月十一發行",
+   "url": "https://www.ptt.cc/bbs/NSwitch/M.1795870094.A.559.html",
+   "posted": "2026-11-28T12:48:14+00:00",
+   "first_seen": "2026-12-03T08:02:16+00:00",
+   "category": "遊戲",
+   "tags": []
+  },
+  {
+   "id": "233d80c8700e",
+   "platform": "PTT 信用卡板",
+   "default_category": "信用卡支付",
+   "title": "Fw: [新聞] 新加坡慘賠千萬美元！銀行全面棄用OTP",
+   "url": "https://www.ptt.cc/bbs/creditcard/M.1795740952.A.7D5.html",
+   "posted": "2026-11-27T00:55:52+00:00",
+   "first_seen": "2026-12-03T08:02:16+00:00",
+   "category": "信用卡支付",
+   "tags": []
+  },
+  {
+   "id": "a7d691b35df0",
+   "platform": "PTT 信用卡板",
+   "default_category": "信用卡支付",
+   "title": "Re: [心得] 樂天 Panda J卡強硬收年費囉",
+   "url": "https://www.ptt.cc/bbs/creditcard/M.1795685072.A.852.html",
+   "posted": "2026-11-26T09:24:32+00:00",
+   "first_seen": "2026-12-03T08:02:16+00:00",
+   "category": "購物",
+   "tags": [
+    "樂天"
+   ]
+  },
+  {
+   "id": "c7b09439cc09",
+   "platform": "PTT 信用卡板",
+   "default_category": "信用卡支付",
+   "title": "[情報] 一銀499元贈50元刷卡金（分眾）",
+   "url": "https://www.ptt.cc/bbs/creditcard/M.1795669045.A.6DB.html",
+   "posted": "2026-11-26T04:57:25+00:00",
+   "first_seen": "2026-12-03T08:02:16+00:00",
+   "category": "信用卡支付",
+   "tags": []
+  },
+  {
+   "id": "b766e5143f17",
+   "platform": "PTT Switch 板",
+   "default_category": "遊戲",
+   "title": "[情報] 任天堂申請讓NS1與NS2搭配玩DS遊戲專利",
+   "url": "https://www.ptt.cc/bbs/NSwitch/M.1795623618.A.84E.html",
+   "posted": "2026-11-25T16:20:18+00:00",
+   "first_seen": "2026-12-03T08:02:16+00:00",
+   "category": "遊戲",
+   "tags": [
+    "任天堂"
+   ]
+  },
+  {
+   "id": "8a1513ded5c4",
+   "platform": "PTT Switch 板",
+   "default_category": "遊戲",
+   "title": "[情報] Nintendo Online擴充包新增NGC水上摩托車",
+   "url": "https://www.ptt.cc/bbs/NSwitch/M.1795483077.A.F5E.html",
+   "posted": "2026-11-24T01:17:57+00:00",
+   "first_seen": "2026-12-03T08:02:16+00:00",
+   "category": "遊戲",
+   "tags": [
+    "Nintendo"
+   ]
+  },
+  {
+   "id": "496220978dd4",
+   "platform": "PTT Switch 板",
+   "default_category": "遊戲",
+   "title": "[情報] 《寶可夢》30週年主題快閃店全台8店盛大",
+   "url": "https://www.ptt.cc/bbs/NSwitch/M.1795430202.A.FB4.html",
+   "posted": "2026-11-23T10:36:42+00:00",
+   "first_seen": "2026-12-03T08:02:16+00:00",
+   "category": "遊戲",
+   "tags": []
+  }
+ ]
+}
