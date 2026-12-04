@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-04T06:57:01+00:00",
+ "updated": "2026-12-04T17:47:12+00:00",
  "sources": [
   {
    "name": "PTT 省錢板",
    "ok": true,
-   "added": 20
+   "added": 3
   },
   {
    "name": "PTT 信用卡板",
    "ok": true,
-   "added": 19
+   "added": 3
   },
   {
    "name": "PTT 購物板",
@@ -24,52 +24,52 @@
   {
    "name": "PTT 電腦購物板",
    "ok": true,
-   "added": 6
+   "added": 3
   },
   {
    "name": "PTT 數位家電板",
    "ok": true,
-   "added": 4
+   "added": 0
   },
   {
    "name": "PTT 手機板",
    "ok": true,
-   "added": 2
+   "added": 0
   },
   {
    "name": "PTT 美食板",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "name": "PTT 日本旅遊板",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "name": "PTT Steam 板",
    "ok": true,
-   "added": 2
+   "added": 0
   },
   {
    "name": "PTT Switch 板",
    "ok": true,
-   "added": 9
+   "added": 0
   },
   {
    "name": "PTT PlayStation 板",
    "ok": true,
-   "added": 6
+   "added": 0
   },
   {
    "name": "PTT Xbox 板",
    "ok": true,
-   "added": 16
+   "added": 0
   },
   {
    "name": "Steam 特價",
    "ok": true,
-   "added": 10
+   "added": 2
   },
   {
    "name": "Epic 免費遊戲",
@@ -79,27 +79,27 @@
   {
    "name": "GamerPower 限免",
    "ok": true,
-   "added": 9
+   "added": 0
   },
   {
    "name": "巴哈姆特 GNN",
    "ok": true,
-   "added": 2
+   "added": 0
   },
   {
    "name": "自由時報 生活",
    "ok": true,
-   "added": 4
+   "added": 1
   },
   {
    "name": "自由時報 財經",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "name": "電腦王阿達",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "name": "Cool3c",
@@ -109,7 +109,7 @@
   {
    "name": "Xbox Wire",
    "ok": true,
-   "added": 2
+   "added": 0
   },
   {
    "name": "PlayStation Blog",
@@ -119,7 +119,7 @@
   {
    "name": "Nintendo Life",
    "ok": true,
-   "added": 2
+   "added": 1
   },
   {
    "name": "Push Square",
@@ -129,10 +129,211 @@
   {
    "name": "Rock Paper Shotgun",
    "ok": true,
-   "added": 2
+   "added": 0
   }
  ],
  "deals": [
+  {
+   "id": "23f7f3a54fc8",
+   "platform": "Steam 特價",
+   "default_category": "遊戲",
+   "title": "Steam 特價：007 初露鋒芒（-50%，NT$895）",
+   "url": "https://store.steampowered.com/app/3768760/",
+   "posted": "2026-12-04T17:47:12+00:00",
+   "first_seen": "2026-12-04T17:47:12+00:00",
+   "category": "遊戲",
+   "tags": [
+    "Steam"
+   ]
+  },
+  {
+   "id": "9f6cfa4f7ac8",
+   "platform": "Steam 特價",
+   "default_category": "遊戲",
+   "title": "Steam 特價：Warhammer 40,000: Space Marine 2（-75%，NT$397）",
+   "url": "https://store.steampowered.com/app/2183900/",
+   "posted": "2026-12-04T17:47:12+00:00",
+   "first_seen": "2026-12-04T17:47:12+00:00",
+   "category": "遊戲",
+   "tags": [
+    "Steam"
+   ]
+  },
+  {
+   "id": "bcf2db213c1b",
+   "platform": "Push Square",
+   "default_category": "遊戲",
+   "title": "New Wolverine PS5 Patch Adds Suit, More Combat Trials, and Permadeath Mode for Free",
+   "url": "https://www.pushsquare.com/news/2026/12/new-wolverine-ps5-patch-adds-suit-more-combat-trials-and-permadeath-mode-for-free",
+   "posted": "2026-12-04T16:30:00+00:00",
+   "first_seen": "2026-12-04T17:47:12+00:00",
+   "category": "遊戲",
+   "tags": [
+    "PS5"
+   ]
+  },
+  {
+   "id": "1ee1f2d157c5",
+   "platform": "PTT 電腦購物板",
+   "default_category": "3C家電",
+   "title": "[情報] 原價屋多了5090的選項欸",
+   "url": "https://www.ptt.cc/bbs/PC_Shopping/M.1796395311.A.2BE.html",
+   "posted": "2026-12-04T14:41:51+00:00",
+   "first_seen": "2026-12-04T17:47:12+00:00",
+   "category": "3C家電",
+   "tags": [
+    "原價屋"
+   ]
+  },
+  {
+   "id": "d23ad20049f8",
+   "platform": "PTT 省錢板",
+   "default_category": "綜合",
+   "title": "[情報] i 住家買票券10%回饋",
+   "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1796393184.A.532.html",
+   "posted": "2026-12-04T14:06:24+00:00",
+   "first_seen": "2026-12-04T17:47:12+00:00",
+   "category": "綜合",
+   "tags": []
+  },
+  {
+   "id": "8b8b928cff04",
+   "platform": "Nintendo Life",
+   "default_category": "遊戲",
+   "title": "Guide: Last Chance To Check Out These 24 Great Games In Nintendo's 'Cyber Deals' eShop Sale (Europe)",
+   "url": "https://www.nintendolife.com/guides/last-chance-to-check-out-these-24-great-games-in-nintendos-cyber-deals-eshop-sale-europe",
+   "posted": "2026-12-04T13:30:00+00:00",
+   "first_seen": "2026-12-04T17:47:12+00:00",
+   "category": "遊戲",
+   "tags": [
+    "Nintendo",
+    "eShop"
+   ]
+  },
+  {
+   "id": "b3804cdce5ce",
+   "platform": "PTT 電腦購物板",
+   "default_category": "3C家電",
+   "title": "[情報] 傳Intel為Nova Lake換上新造型風扇 高階",
+   "url": "https://www.ptt.cc/bbs/PC_Shopping/M.1796389880.A.F3C.html",
+   "posted": "2026-12-04T13:11:20+00:00",
+   "first_seen": "2026-12-04T17:47:12+00:00",
+   "category": "3C家電",
+   "tags": []
+  },
+  {
+   "id": "4e6266f38f1d",
+   "platform": "PTT 電腦購物板",
+   "default_category": "3C家電",
+   "title": "[情報] 微軟將老舊USB驅動列為Win11淘汰清單",
+   "url": "https://www.ptt.cc/bbs/PC_Shopping/M.1796386767.A.F3B.html",
+   "posted": "2026-12-04T12:19:27+00:00",
+   "first_seen": "2026-12-04T17:47:12+00:00",
+   "category": "3C家電",
+   "tags": []
+  },
+  {
+   "id": "17637087e1b4",
+   "platform": "自由時報 生活",
+   "default_category": "綜合",
+   "title": "桃園市圖前進「台灣閱讀節」 3道闖關體驗AI選書、電子書免費借閱",
+   "url": "https://news.ltn.com.tw/news/life/breakingnews/5663314",
+   "posted": "2026-12-04T12:08:36+00:00",
+   "first_seen": "2026-12-04T17:47:12+00:00",
+   "category": "綜合",
+   "tags": []
+  },
+  {
+   "id": "592480eb4e1c",
+   "platform": "PTT 信用卡板",
+   "default_category": "信用卡支付",
+   "title": "Re: [情報] 樂天：將主動為您減免年費，造成不便深感",
+   "url": "https://www.ptt.cc/bbs/creditcard/M.1796384237.A.64D.html",
+   "posted": "2026-12-04T11:37:17+00:00",
+   "first_seen": "2026-12-04T17:47:12+00:00",
+   "category": "信用卡支付",
+   "tags": []
+  },
+  {
+   "id": "f9283f430a70",
+   "platform": "自由時報 財經",
+   "default_category": "綜合",
+   "title": "免費LINE貼圖別急著領！對方若要你「做這件事」 帳號恐被盜",
+   "url": "https://ec.ltn.com.tw/article/breakingnews/5663350",
+   "posted": "2026-12-04T11:07:36+00:00",
+   "first_seen": "2026-12-04T17:47:12+00:00",
+   "category": "綜合",
+   "tags": []
+  },
+  {
+   "id": "b07c1b2643ff",
+   "platform": "PTT 省錢板",
+   "default_category": "綜合",
+   "title": "[情報] GoShare騎乘金$25",
+   "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1796379799.A.16E.html",
+   "posted": "2026-12-04T10:23:19+00:00",
+   "first_seen": "2026-12-04T17:47:12+00:00",
+   "category": "綜合",
+   "tags": []
+  },
+  {
+   "id": "53db1755fe43",
+   "platform": "PTT 信用卡板",
+   "default_category": "信用卡支付",
+   "title": "[情報] 12月額滿 中信uniopen聯名卡 icash自動加值10%",
+   "url": "https://www.ptt.cc/bbs/creditcard/M.1796379721.A.83B.html",
+   "posted": "2026-12-04T10:22:01+00:00",
+   "first_seen": "2026-12-04T17:47:12+00:00",
+   "category": "信用卡支付",
+   "tags": [
+    "icash",
+    "中信"
+   ]
+  },
+  {
+   "id": "900770535c45",
+   "platform": "Cool3c",
+   "default_category": "3C家電",
+   "title": "萬元廚餘機又跳水 Detruire Pro特價2990元 能把廚餘烘乾磨碎變成粉、小家庭剛剛好的3L容量",
+   "url": "https://www.cool3c.com/article/254603",
+   "posted": "2026-12-04T09:32:00+00:00",
+   "first_seen": "2026-12-04T17:47:12+00:00",
+   "category": "3C家電",
+   "tags": []
+  },
+  {
+   "id": "a940e381b0b2",
+   "platform": "PTT 省錢板",
+   "default_category": "綜合",
+   "title": "[情報] Android App Alpine特價38元 1折",
+   "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1796375386.A.BAC.html",
+   "posted": "2026-12-04T09:09:46+00:00",
+   "first_seen": "2026-12-04T17:47:12+00:00",
+   "category": "綜合",
+   "tags": []
+  },
+  {
+   "id": "5997812b1f1a",
+   "platform": "電腦王阿達",
+   "default_category": "3C家電",
+   "title": "邊玩邊學！免費英文 RPG 冒險「WILESTARS」：看懂故事才能打敗對手，強迫累積你的英文與資安戰鬥力！",
+   "url": "https://www.kocpc.com.tw/archives/705892",
+   "posted": "2026-12-04T09:01:19+00:00",
+   "first_seen": "2026-12-04T17:47:12+00:00",
+   "category": "3C家電",
+   "tags": []
+  },
+  {
+   "id": "dbed6b976ca6",
+   "platform": "PTT 信用卡板",
+   "default_category": "信用卡支付",
+   "title": "[情報] 樂天：將主動為您減免年費，造成不便深感",
+   "url": "https://www.ptt.cc/bbs/creditcard/M.1796367611.A.57A.html",
+   "posted": "2026-12-04T07:00:11+00:00",
+   "first_seen": "2026-12-04T17:47:12+00:00",
+   "category": "信用卡支付",
+   "tags": []
+  },
   {
    "id": "556cb6f92079",
    "platform": "Steam 特價",
