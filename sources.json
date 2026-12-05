@@ -7,7 +7,8 @@
   "include": [],
   "exclude": [
    "公告"
-  ]
+  ],
+  "region": "台灣"
  },
  {
   "name": "PTT 信用卡板",
@@ -17,7 +18,8 @@
   "include": [],
   "exclude": [
    "公告"
-  ]
+  ],
+  "region": "台灣"
  },
  {
   "name": "PTT 購物板",
@@ -27,7 +29,8 @@
   "include": [],
   "exclude": [
    "公告"
-  ]
+  ],
+  "region": "台灣"
  },
  {
   "name": "PTT 網拍板",
@@ -45,7 +48,8 @@
    "免運",
    "折價",
    "好康"
-  ]
+  ],
+  "region": "台灣"
  },
  {
   "name": "PTT 電腦購物板",
@@ -63,7 +67,8 @@
    "免運",
    "折價",
    "好康"
-  ]
+  ],
+  "region": "台灣"
  },
  {
   "name": "PTT 數位家電板",
@@ -81,7 +86,8 @@
    "免運",
    "折價",
    "好康"
-  ]
+  ],
+  "region": "台灣"
  },
  {
   "name": "PTT 手機板",
@@ -99,7 +105,8 @@
    "免運",
    "折價",
    "好康"
-  ]
+  ],
+  "region": "台灣"
  },
  {
   "name": "PTT 美食板",
@@ -114,7 +121,8 @@
    "免費",
    "半價",
    "第二杯"
-  ]
+  ],
+  "region": "台灣"
  },
  {
   "name": "PTT 日本旅遊板",
@@ -129,7 +137,8 @@
    "機票",
    "票券",
    "免稅"
-  ]
+  ],
+  "region": "台灣"
  },
  {
   "name": "PTT Steam 板",
@@ -148,7 +157,8 @@
    "特價",
    "sale",
    "Sale"
-  ]
+  ],
+  "region": "台灣"
  },
  {
   "name": "PTT Switch 板",
@@ -165,7 +175,8 @@
    "情報",
    "限免",
    "特價"
-  ]
+  ],
+  "region": "台灣"
  },
  {
   "name": "PTT PlayStation 板",
@@ -182,7 +193,8 @@
    "情報",
    "限免",
    "特價"
-  ]
+  ],
+  "region": "台灣"
  },
  {
   "name": "PTT Xbox 板",
@@ -199,27 +211,31 @@
    "情報",
    "限免",
    "特價"
-  ]
+  ],
+  "region": "台灣"
  },
  {
   "name": "Steam 特價",
   "type": "steam_specials",
   "category": "遊戲",
   "url": "https://store.steampowered.com/api/featuredcategories?cc=tw&l=tchinese",
-  "limit": 30
+  "limit": 30,
+  "region": "台灣"
  },
  {
   "name": "Epic 免費遊戲",
   "type": "epic",
   "category": "遊戲",
-  "url": "https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=zh-Hant&country=TW&allowCountries=TW"
+  "url": "https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=zh-Hant&country=TW&allowCountries=TW",
+  "region": "全球"
  },
  {
   "name": "GamerPower 限免",
   "type": "gamerpower",
   "category": "遊戲",
   "url": "https://www.gamerpower.com/api/giveaways?type=game",
-  "limit": 30
+  "limit": 30,
+  "region": "全球"
  },
  {
   "name": "巴哈姆特 GNN",
@@ -236,7 +252,8 @@
    "情報",
    "限免",
    "特價"
-  ]
+  ],
+  "region": "台灣"
  },
  {
   "name": "自由時報 生活",
@@ -259,7 +276,8 @@
    "開跑",
    "免費",
    "加碼"
-  ]
+  ],
+  "region": "台灣"
  },
  {
   "name": "自由時報 財經",
@@ -282,7 +300,8 @@
    "開跑",
    "免費",
    "加碼"
-  ]
+  ],
+  "region": "台灣"
  },
  {
   "name": "電腦王阿達",
@@ -305,7 +324,8 @@
    "開跑",
    "免費",
    "加碼"
-  ]
+  ],
+  "region": "台灣"
  },
  {
   "name": "Cool3c",
@@ -328,7 +348,8 @@
    "開跑",
    "免費",
    "加碼"
-  ]
+  ],
+  "region": "台灣"
  },
  {
   "name": "Xbox Wire",
@@ -345,7 +366,8 @@
    "playstation plus",
    "ps plus",
    "eshop"
-  ]
+  ],
+  "region": "全球"
  },
  {
   "name": "PlayStation Blog",
@@ -362,7 +384,8 @@
    "playstation plus",
    "ps plus",
    "eshop"
-  ]
+  ],
+  "region": "全球"
  },
  {
   "name": "Nintendo Life",
@@ -379,7 +402,8 @@
    "playstation plus",
    "ps plus",
    "eshop"
-  ]
+  ],
+  "region": "全球"
  },
  {
   "name": "Push Square",
@@ -396,7 +420,8 @@
    "playstation plus",
    "ps plus",
    "eshop"
-  ]
+  ],
+  "region": "全球"
  },
  {
   "name": "Rock Paper Shotgun",
@@ -413,12 +438,110 @@
    "playstation plus",
    "ps plus",
    "eshop"
-  ]
+  ],
+  "region": "全球"
+ },
+ {
+  "name": "Slickdeals 首頁",
+  "type": "rss",
+  "url": "https://slickdeals.net/newsearch.php?mode=frontpage&searcharea=deals&searchin=first&rss=1",
+  "category": "綜合",
+  "region": "美國",
+  "include": []
+ },
+ {
+  "name": "Slickdeals 熱門",
+  "type": "rss",
+  "url": "https://slickdeals.net/newsearch.php?mode=popdeals&searcharea=deals&searchin=first&rss=1",
+  "category": "綜合",
+  "region": "美國",
+  "include": []
+ },
+ {
+  "name": "Slickdeals 免費",
+  "type": "rss",
+  "url": "https://slickdeals.net/newsearch.php?searchin=first&forumchoice%5B%5D=4&rss=1",
+  "category": "綜合",
+  "region": "美國",
+  "include": []
+ },
+ {
+  "name": "9to5Toys",
+  "type": "rss",
+  "url": "https://9to5toys.com/feed/",
+  "category": "3C家電",
+  "region": "美國",
+  "include": []
+ },
+ {
+  "name": "TechRadar Deals",
+  "type": "rss",
+  "url": "https://www.techradar.com/feeds/tag/deals",
+  "category": "3C家電",
+  "region": "全球",
+  "include": []
+ },
+ {
+  "name": "Tom's Guide Deals",
+  "type": "rss",
+  "url": "https://www.tomsguide.com/feeds/tag/deals",
+  "category": "3C家電",
+  "region": "全球",
+  "include": []
+ },
+ {
+  "name": "Tom's Hardware Deals",
+  "type": "rss",
+  "url": "https://www.tomshardware.com/feeds/tag/deals",
+  "category": "3C家電",
+  "region": "全球",
+  "include": []
+ },
+ {
+  "name": "HotUKDeals",
+  "type": "rss",
+  "url": "https://www.hotukdeals.com/rss/all",
+  "category": "綜合",
+  "region": "英國",
+  "include": []
+ },
+ {
+  "name": "OzBargain",
+  "type": "rss",
+  "url": "https://www.ozbargain.com.au/deals/feed",
+  "category": "綜合",
+  "region": "澳洲",
+  "include": []
+ },
+ {
+  "name": "mydealz",
+  "type": "rss",
+  "url": "https://www.mydealz.de/rss/alle",
+  "category": "綜合",
+  "region": "德國",
+  "include": []
+ },
+ {
+  "name": "Dealabs",
+  "type": "rss",
+  "url": "https://www.dealabs.com/rss/tous",
+  "category": "綜合",
+  "region": "法國",
+  "include": []
+ },
+ {
+  "name": "Ppomppu 뽐뿌",
+  "type": "rss",
+  "url": "https://www.ppomppu.co.kr/rss.php?id=ppomppu",
+  "category": "綜合",
+  "region": "韓國",
+  "include": []
  },
  {
   "name": "自訂網頁範例（改完把 enabled 設為 true）",
   "type": "html",
   "enabled": false,
+  "region": "台灣",
   "url": "https://example.com/deals",
   "item": ".deal-card",
   "title": ".title",

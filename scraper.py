@@ -9,7 +9,7 @@ ROOT = pathlib.Path(__file__).parent
 OUT = ROOT / "data" / "deals.json"
 HEADERS = {"User-Agent": "Mozilla/5.0 (personal deal tracker)"}
 MAX_AGE_DAYS = 14
-MAX_KEEP = 1000
+MAX_KEEP = 1500
 
 
 def make_id(url):
@@ -164,6 +164,7 @@ def main():
                     continue
                 old[did] = {
                     "id": did, "platform": src["name"], "default_category": src.get("category", "其他"),
+                    "region": src.get("region", "台灣"),
                     "title": title, "url": link, "posted": posted or now, "first_seen": now,
                 }
                 n += 1
