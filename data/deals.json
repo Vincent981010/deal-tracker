@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-04T17:47:12+00:00",
+ "updated": "2026-12-05T00:44:11+00:00",
  "sources": [
   {
    "name": "PTT 省錢板",
    "ok": true,
-   "added": 3
+   "added": 2
   },
   {
    "name": "PTT 信用卡板",
    "ok": true,
-   "added": 3
+   "added": 1
   },
   {
    "name": "PTT 購物板",
@@ -24,7 +24,7 @@
   {
    "name": "PTT 電腦購物板",
    "ok": true,
-   "added": 3
+   "added": 0
   },
   {
    "name": "PTT 數位家電板",
@@ -69,7 +69,7 @@
   {
    "name": "Steam 特價",
    "ok": true,
-   "added": 2
+   "added": 1
   },
   {
    "name": "Epic 免費遊戲",
@@ -89,22 +89,22 @@
   {
    "name": "自由時報 生活",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "name": "自由時報 財經",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "name": "電腦王阿達",
-   "ok": true,
-   "added": 1
+   "ok": false,
+   "error": "沒有取得任何項目（網址錯誤或被擋）"
   },
   {
    "name": "Cool3c",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "name": "Xbox Wire",
@@ -119,12 +119,12 @@
   {
    "name": "Nintendo Life",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "name": "Push Square",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "name": "Rock Paper Shotgun",
@@ -133,6 +133,57 @@
   }
  ],
  "deals": [
+  {
+   "id": "4d1fdb32d04e",
+   "platform": "Steam 特價",
+   "default_category": "遊戲",
+   "title": "Steam 特價：Dragon's Dogma 2: Dark Arisen Expansion（-34%，NT$567）",
+   "url": "https://store.steampowered.com/app/2593290/",
+   "posted": "2026-12-05T00:44:11+00:00",
+   "first_seen": "2026-12-05T00:44:11+00:00",
+   "category": "遊戲",
+   "tags": [
+    "Steam"
+   ]
+  },
+  {
+   "id": "6cc3ba5e0ecb",
+   "platform": "PTT 省錢板",
+   "default_category": "綜合",
+   "title": "[情報] 摩斯大冰奶 買12送12 一杯30",
+   "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1796427969.A.5F6.html",
+   "posted": "2026-12-04T23:46:09+00:00",
+   "first_seen": "2026-12-05T00:44:11+00:00",
+   "category": "餐飲外送",
+   "tags": [
+    "摩斯"
+   ]
+  },
+  {
+   "id": "4a8c6d7b64ea",
+   "platform": "PTT 信用卡板",
+   "default_category": "信用卡支付",
+   "title": "[海外] 美卡capital one venture x核卡",
+   "url": "https://www.ptt.cc/bbs/creditcard/M.1796424753.A.E46.html",
+   "posted": "2026-12-04T22:52:33+00:00",
+   "first_seen": "2026-12-05T00:44:11+00:00",
+   "category": "信用卡支付",
+   "tags": []
+  },
+  {
+   "id": "be6b55305443",
+   "platform": "PTT 省錢板",
+   "default_category": "綜合",
+   "title": "[情報] 康是美網購eShop-1212年末轉好康12/05~12",
+   "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1796407005.A.982.html",
+   "posted": "2026-12-04T17:56:45+00:00",
+   "first_seen": "2026-12-05T00:44:11+00:00",
+   "category": "遊戲",
+   "tags": [
+    "eShop",
+    "康是美"
+   ]
+  },
   {
    "id": "23f7f3a54fc8",
    "platform": "Steam 特價",
