@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-14T12:58:51+00:00",
+ "updated": "2026-12-15T11:52:52+00:00",
  "sources": [
   {
    "name": "PTT 省錢板",
    "ok": true,
-   "added": 3
+   "added": 7
   },
   {
    "name": "PTT 信用卡板",
@@ -24,7 +24,7 @@
   {
    "name": "PTT 電腦購物板",
    "ok": true,
-   "added": 0
+   "added": 2
   },
   {
    "name": "PTT 數位家電板",
@@ -54,7 +54,7 @@
   {
    "name": "PTT Switch 板",
    "ok": true,
-   "added": 1
+   "added": 3
   },
   {
    "name": "PTT PlayStation 板",
@@ -69,7 +69,7 @@
   {
    "name": "Steam 特價",
    "ok": true,
-   "added": 4
+   "added": 3
   },
   {
    "name": "Epic 免費遊戲",
@@ -89,7 +89,7 @@
   {
    "name": "自由時報 生活",
    "ok": true,
-   "added": 2
+   "added": 0
   },
   {
    "name": "自由時報 財經",
@@ -99,7 +99,7 @@
   {
    "name": "電腦王阿達",
    "ok": true,
-   "added": 2
+   "added": 4
   },
   {
    "name": "Cool3c",
@@ -119,7 +119,7 @@
   {
    "name": "Nintendo Life",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "name": "Push Square",
@@ -144,17 +144,17 @@
   {
    "name": "Slickdeals 免費",
    "ok": true,
-   "added": 4
+   "added": 11
   },
   {
    "name": "9to5Toys",
    "ok": true,
-   "added": 7
+   "added": 35
   },
   {
    "name": "TechRadar Deals",
    "ok": true,
-   "added": 42
+   "added": 30
   },
   {
    "name": "Tom's Guide Deals",
@@ -164,7 +164,7 @@
   {
    "name": "Tom's Hardware Deals",
    "ok": true,
-   "added": 4
+   "added": 1
   },
   {
    "name": "HotUKDeals",
@@ -193,6 +193,2479 @@
   }
  ],
  "deals": [
+  {
+   "id": "95c0c15061d1",
+   "platform": "Steam 特價",
+   "default_category": "遊戲",
+   "region": "台灣",
+   "title": "Steam 特價：Palworld / 幻獸帕魯（-30%，NT$341）",
+   "url": "https://store.steampowered.com/app/1623730/",
+   "posted": "2026-12-15T11:52:52+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "遊戲",
+   "tags": [
+    "Steam"
+   ]
+  },
+  {
+   "id": "82f68ea9b8ca",
+   "platform": "Steam 特價",
+   "default_category": "遊戲",
+   "region": "台灣",
+   "title": "Steam 特價：Rust（-50%，NT$445）",
+   "url": "https://store.steampowered.com/app/252490/",
+   "posted": "2026-12-15T11:52:52+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "遊戲",
+   "tags": [
+    "Steam"
+   ]
+  },
+  {
+   "id": "fff88be4fc85",
+   "platform": "Steam 特價",
+   "default_category": "遊戲",
+   "region": "台灣",
+   "title": "Steam 特價：男性止步！美女公寓的秘密（-10%，NT$339）",
+   "url": "https://store.steampowered.com/app/4893850/",
+   "posted": "2026-12-15T11:52:52+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "遊戲",
+   "tags": [
+    "Steam"
+   ]
+  },
+  {
+   "id": "3268efe3c8cd",
+   "platform": "OzBargain",
+   "default_category": "綜合",
+   "region": "澳洲",
+   "title": "Kingdom Come: Deliverance II & Royal Edition PC Bundle $45.28 AUD (Was $200) @ G2A)",
+   "url": "https://www.ozbargain.com.au/node/989079",
+   "posted": "2026-12-15T11:47:22+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "綜合",
+   "tags": []
+  },
+  {
+   "id": "644df5682726",
+   "platform": "Dealabs",
+   "default_category": "綜合",
+   "region": "法國",
+   "title": "Cardigan Zippé Devred en Laine Certifée - Tailles L, XL et XXL",
+   "url": "https://www.dealabs.com/bons-plans/cardigan-zippe-en-laine-certifee-tailles-l-xl-et-xxl-3486484?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=cardigan-zippe-en-laine-certifee-tailles-l-xl-et-xxl-3486484",
+   "posted": "2026-12-15T11:45:54+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "綜合",
+   "tags": []
+  },
+  {
+   "id": "b70c030cd75c",
+   "platform": "Dealabs",
+   "default_category": "綜合",
+   "region": "法國",
+   "title": "Best Plumber gratuit sur PC (Dématérialisé)",
+   "url": "https://www.dealabs.com/bons-plans/best-plumber-gratuit-sur-pc-dematerialise-3486483?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=best-plumber-gratuit-sur-pc-dematerialise-3486483",
+   "posted": "2026-12-15T11:44:41+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "綜合",
+   "tags": []
+  },
+  {
+   "id": "3fbbef9244d1",
+   "platform": "Dealabs",
+   "default_category": "綜合",
+   "region": "法國",
+   "title": "Jeu de dés Très Futé !",
+   "url": "https://www.dealabs.com/bons-plans/jeu-de-des-tres-fute-a-795-eur-esprit-jeu-3486479?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=jeu-de-des-tres-fute-a-795-eur-esprit-jeu-3486479",
+   "posted": "2026-12-15T11:44:00+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "綜合",
+   "tags": []
+  },
+  {
+   "id": "8885526f8883",
+   "platform": "Dealabs",
+   "default_category": "綜合",
+   "region": "法國",
+   "title": "Kit Mousse Mains - 900.care",
+   "url": "https://www.dealabs.com/bons-plans/kit-mousse-mains-900care-3486482?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=kit-mousse-mains-900care-3486482",
+   "posted": "2026-12-15T11:43:05+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "綜合",
+   "tags": []
+  },
+  {
+   "id": "423611ffdd93",
+   "platform": "9to5Toys",
+   "default_category": "3C家電",
+   "region": "美國",
+   "title": "Google holiday deals still live: Pixel 11 Pro up to $520 off, Pixel Watch 5 $170 off, speaker, more",
+   "url": "https://9to5toys.com/2026/12/15/google-holiday-deals-still-pixel/",
+   "posted": "2026-12-15T11:42:39+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "3C家電",
+   "tags": []
+  },
+  {
+   "id": "b1c1691fec35",
+   "platform": "Dealabs",
+   "default_category": "綜合",
+   "region": "法國",
+   "title": "Montre Citizen Zenshin Super Titanium CA4610-85L - Eco-Drive solaire, chronographe, 42,5 mm, saphir, 10 ATM",
+   "url": "https://www.dealabs.com/bons-plans/montre-citizen-zenshin-super-titanium-ca4610-85l-eco-drive-solaire-chronographe-425-mm-saphir-10-atm-via-xmas5-3486481?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=montre-citizen-zenshin-super-titanium-ca4610-85l-eco-drive-solaire-chronographe-425-mm-saphir-10-atm-via-xmas5-3486481",
+   "posted": "2026-12-15T11:41:32+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "綜合",
+   "tags": []
+  },
+  {
+   "id": "90cad4a08258",
+   "platform": "Dealabs",
+   "default_category": "綜合",
+   "region": "法國",
+   "title": "Jeu de construction LEGO Speed Champions 77242 F1 Ferrari SF-24",
+   "url": "https://www.dealabs.com/bons-plans/lego-speed-champions-77242-voiture-f1-ferrari-sf-24-3486472?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=lego-speed-champions-77242-voiture-f1-ferrari-sf-24-3486472",
+   "posted": "2026-12-15T11:39:14+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "綜合",
+   "tags": []
+  },
+  {
+   "id": "1ba2bf63a498",
+   "platform": "Slickdeals 首頁",
+   "default_category": "綜合",
+   "region": "美國",
+   "title": "Nike Men's Air Max 270 Shoes (Black/White) $85 + Free S&H",
+   "url": "https://slickdeals.net/f/20531967-nike-men-s-air-max-270-shoes-black-white-85-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+   "posted": "2026-12-15T11:39:03+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "百貨服飾美妝",
+   "tags": [
+    "Nike"
+   ]
+  },
+  {
+   "id": "803c65e99d19",
+   "platform": "Ppomppu 뽐뿌",
+   "default_category": "綜合",
+   "region": "韓國",
+   "title": "[지마켓] 덴마크 프리미엄 구강유산균 30정 2개 총 60정 (13,900원/무료)",
+   "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756766",
+   "posted": "2026-12-15T11:38:08+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "綜合",
+   "tags": []
+  },
+  {
+   "id": "30efb15499af",
+   "platform": "Dealabs",
+   "default_category": "綜合",
+   "region": "法國",
+   "title": "Montre solaire Seiko Prospex Diver's SNE595P1 - lunette bleu/rouge, saphir, 20 ATM, 41 mm",
+   "url": "https://www.dealabs.com/bons-plans/montre-solaire-seiko-prospex-divers-sne595p1-lunette-bleurouge-saphir-20-atm-41-mm-via-xmas5-3486476?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=montre-solaire-seiko-prospex-divers-sne595p1-lunette-bleurouge-saphir-20-atm-41-mm-via-xmas5-3486476",
+   "posted": "2026-12-15T11:38:00+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "3C家電",
+   "tags": [
+    "Seiko"
+   ]
+  },
+  {
+   "id": "d116bc1be4e0",
+   "platform": "Ppomppu 뽐뿌",
+   "default_category": "綜合",
+   "region": "韓國",
+   "title": "[네이버] 연말파티주 막걸리, 증류주, 와인 등 전통주(4,480원,3만이상무배)",
+   "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756765",
+   "posted": "2026-12-15T11:37:16+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "綜合",
+   "tags": []
+  },
+  {
+   "id": "5895d3aff8ef",
+   "platform": "Dealabs",
+   "default_category": "綜合",
+   "region": "法國",
+   "title": "VTT Rockrider EXPL 500 Noir 29\" - Du M au XL",
+   "url": "https://www.dealabs.com/bons-plans/vtt-rockrider-expl-500-noir-29-taille-m-au-xl-3486475?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=vtt-rockrider-expl-500-noir-29-taille-m-au-xl-3486475",
+   "posted": "2026-12-15T11:36:25+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "綜合",
+   "tags": []
+  },
+  {
+   "id": "ce9da4e0514f",
+   "platform": "Dealabs",
+   "default_category": "綜合",
+   "region": "法國",
+   "title": "Tondeuse Philips Series 7000 S7886/55 – SkinIQ, Wet & Dry, Station de Nettoyage Quick Clean et Étui de Voyage",
+   "url": "https://www.dealabs.com/bons-plans/philips-series-7000-s788655-skiniq-wet-dry-station-de-nettoyage-quick-clean-et-etui-de-voyage-3486473?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=philips-series-7000-s788655-skiniq-wet-dry-station-de-nettoyage-quick-clean-et-etui-de-voyage-3486473",
+   "posted": "2026-12-15T11:35:43+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "3C家電",
+   "tags": [
+    "Philips"
+   ]
+  },
+  {
+   "id": "0ebba45b0e73",
+   "platform": "Dealabs",
+   "default_category": "綜合",
+   "region": "法國",
+   "title": "Montre Tissot Chrono XL Classic T116.617.16.092.00 - Quartz, Chronographe, 45 mm, Cadran Vert, Saphir, 10 ATM",
+   "url": "https://www.dealabs.com/bons-plans/montre-tissot-chrono-xl-classic-t1166171609200-quartz-chronographe-45-mm-cadran-vert-saphir-10-atm-via-xmas5-3486471?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=montre-tissot-chrono-xl-classic-t1166171609200-quartz-chronographe-45-mm-cadran-vert-saphir-10-atm-via-xmas5-3486471",
+   "posted": "2026-12-15T11:35:02+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "綜合",
+   "tags": []
+  },
+  {
+   "id": "127d3831eeae",
+   "platform": "Dealabs",
+   "default_category": "綜合",
+   "region": "法國",
+   "title": "Pull de golf col montant zippé Inesis MW500 - Marine, Tailles du S, XL et XXL",
+   "url": "https://www.dealabs.com/bons-plans/pull-inesis-decathlon-3486470?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=pull-inesis-decathlon-3486470",
+   "posted": "2026-12-15T11:34:24+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "綜合",
+   "tags": []
+  },
+  {
+   "id": "e5cbc4e3ee88",
+   "platform": "Dealabs",
+   "default_category": "綜合",
+   "region": "法國",
+   "title": "Projecteur de Ciel Étoilé Pococo Galaxy - Rechargeable, 2 Disques de Projection, Minuterie, Plusieurs Coloris (Vendeur Tiers)",
+   "url": "https://www.dealabs.com/bons-plans/projecteur-de-ciel-etoile-pococo-galaxy-rechargeable-2-disques-de-projection-minuterie-plusieurs-coloris-3486469?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=projecteur-de-ciel-etoile-pococo-galaxy-rechargeable-2-disques-de-projection-minuterie-plusieurs-coloris-3486469",
+   "posted": "2026-12-15T11:33:55+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "綜合",
+   "tags": []
+  },
+  {
+   "id": "15534eac5e68",
+   "platform": "Dealabs",
+   "default_category": "綜合",
+   "region": "法國",
+   "title": "[Précommande] Stranger Than Heaven sur PS5",
+   "url": "https://www.dealabs.com/bons-plans/precommande-stranger-than-heaven-sur-ps5-3486468?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=precommande-stranger-than-heaven-sur-ps5-3486468",
+   "posted": "2026-12-15T11:32:48+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "遊戲",
+   "tags": [
+    "PS5"
+   ]
+  },
+  {
+   "id": "fdf7f4990a81",
+   "platform": "Ppomppu 뽐뿌",
+   "default_category": "綜合",
+   "region": "韓國",
+   "title": "[지마켓] 솔리드 4세대 충전 무선 미니 전동 글루건 (30,900원/무료)",
+   "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756764",
+   "posted": "2026-12-15T11:31:33+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "綜合",
+   "tags": []
+  },
+  {
+   "id": "47aeddccdc78",
+   "platform": "Dealabs",
+   "default_category": "綜合",
+   "region": "法國",
+   "title": "LEGO Super Mario 72051 Machine d'arcade Donkey Kong",
+   "url": "https://www.dealabs.com/bons-plans/lego-super-mario-72051-machine-darcade-donkey-kong-3486467?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=lego-super-mario-72051-machine-darcade-donkey-kong-3486467",
+   "posted": "2026-12-15T11:31:26+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "綜合",
+   "tags": []
+  },
+  {
+   "id": "e40def278341",
+   "platform": "OzBargain",
+   "default_category": "綜合",
+   "region": "澳洲",
+   "title": "Free Movies with Ads @ YouTube - Misery, Jeepers Creepers, The Expendables, Deep Water Horizon and More",
+   "url": "https://www.ozbargain.com.au/node/989078",
+   "posted": "2026-12-15T11:30:51+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "串流影音",
+   "tags": [
+    "YouTube"
+   ]
+  },
+  {
+   "id": "6de2daa7fdac",
+   "platform": "Dealabs",
+   "default_category": "綜合",
+   "region": "法國",
+   "title": "Télescope Astronomique Apgoza 70/400 mm - Trépied 125 cm, 3 Oculaires, Adaptateur Smartphone et Sac de Transport (vendeur tiers)",
+   "url": "https://www.dealabs.com/bons-plans/telescope-astronomique-apgoza-70400-mm-trepied-125-cm-3-oculaires-adaptateur-smartphone-et-sac-de-transport-3486466?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=telescope-astronomique-apgoza-70400-mm-trepied-125-cm-3-oculaires-adaptateur-smartphone-et-sac-de-transport-3486466",
+   "posted": "2026-12-15T11:30:24+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "綜合",
+   "tags": []
+  },
+  {
+   "id": "d6b8b2d325f9",
+   "platform": "Dealabs",
+   "default_category": "綜合",
+   "region": "法國",
+   "title": "Lego Architecture - Notre Dame de Paris 21061",
+   "url": "https://www.dealabs.com/bons-plans/lego-21061-architecture-notre-dame-de-paris-3486465?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=lego-21061-architecture-notre-dame-de-paris-3486465",
+   "posted": "2026-12-15T11:29:23+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "綜合",
+   "tags": []
+  },
+  {
+   "id": "9aa71d40572a",
+   "platform": "Ppomppu 뽐뿌",
+   "default_category": "綜合",
+   "region": "韓國",
+   "title": "[네이버] 티엘푸드 찐 병아리콩 45g 10개 (8,600원/무배)",
+   "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756763",
+   "posted": "2026-12-15T11:29:09+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "綜合",
+   "tags": []
+  },
+  {
+   "id": "5afc160c8038",
+   "platform": "Dealabs",
+   "default_category": "綜合",
+   "region": "法國",
+   "title": "Sèche-cheveux Professionnel Ghd Air - Technologie Anti-frisottis, Températures Réglables, Noir",
+   "url": "https://www.dealabs.com/bons-plans/seche-cheveux-professionnel-ghd-air-technologie-anti-frisottis-temperatures-reglables-noir-3486464?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=seche-cheveux-professionnel-ghd-air-technologie-anti-frisottis-temperatures-reglables-noir-3486464",
+   "posted": "2026-12-15T11:28:34+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "綜合",
+   "tags": []
+  },
+  {
+   "id": "10bf69d54180",
+   "platform": "Ppomppu 뽐뿌",
+   "default_category": "綜合",
+   "region": "韓國",
+   "title": "[네이버] 국산 슬라이딩 2단 수납함 (7,000원/무료)",
+   "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756762",
+   "posted": "2026-12-15T11:27:58+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "綜合",
+   "tags": []
+  },
+  {
+   "id": "d27e318a58bd",
+   "platform": "Dealabs",
+   "default_category": "綜合",
+   "region": "法國",
+   "title": "Lunettes connectées IA Oakley Meta Vanguard - Blanches, Caméra 12 Mpx, Vidéo 3K, Autonomie 9h, Objectif Prizm Noir",
+   "url": "https://www.dealabs.com/bons-plans/lunettes-connectees-ia-oakley-meta-vanguard-blanches-camera-12-mpx-video-3k-autonomie-9h-objectif-prizm-noir-3486462?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=lunettes-connectees-ia-oakley-meta-vanguard-blanches-camera-12-mpx-video-3k-autonomie-9h-objectif-prizm-noir-3486462",
+   "posted": "2026-12-15T11:26:50+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "綜合",
+   "tags": []
+  },
+  {
+   "id": "5d1f56e7070e",
+   "platform": "Ppomppu 뽐뿌",
+   "default_category": "綜合",
+   "region": "韓國",
+   "title": "[네이버] 남해안 햇 최상급 지리멸치, 가이리멸치 750g 외 다양(20,910원~/무배)",
+   "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756761",
+   "posted": "2026-12-15T11:22:22+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "綜合",
+   "tags": []
+  },
+  {
+   "id": "e975a25f44eb",
+   "platform": "Dealabs",
+   "default_category": "綜合",
+   "region": "法國",
+   "title": "Souris Sans Fil Logitech G PRO X SUPERLIGHT 2 - Noir",
+   "url": "https://www.dealabs.com/bons-plans/logitech-g-pro-x-superlight-2-souris-gaming-sans-fil-noir-3486457?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=logitech-g-pro-x-superlight-2-souris-gaming-sans-fil-noir-3486457",
+   "posted": "2026-12-15T11:22:03+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "3C家電",
+   "tags": [
+    "Logitech"
+   ]
+  },
+  {
+   "id": "4b24b450e524",
+   "platform": "巴哈姆特 GNN",
+   "default_category": "遊戲",
+   "region": "台灣",
+   "title": "Sony 冬日迎春好時光優惠限時登場 陣容涵蓋 Fnatic 聯名配色等電競商品",
+   "url": "https://gnn.gamer.com.tw/detail.php?sn=316873",
+   "posted": "2026-12-15T11:21:15+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "3C家電",
+   "tags": [
+    "Sony"
+   ]
+  },
+  {
+   "id": "156924ab4134",
+   "platform": "Ppomppu 뽐뿌",
+   "default_category": "綜合",
+   "region": "韓國",
+   "title": "[카카오선물하기] 앤커 사운드코어 리버티 5 프로 무선 블루투스 이어폰 (161,514원/무료)",
+   "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756760",
+   "posted": "2026-12-15T11:20:11+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "綜合",
+   "tags": []
+  },
+  {
+   "id": "d133b2b28fe8",
+   "platform": "Dealabs",
+   "default_category": "綜合",
+   "region": "法國",
+   "title": "Écran PC gaming 27\" Acer Nitro VG272UW2bmiipx - QHD, Dalle IPS, 240Hz",
+   "url": "https://www.dealabs.com/bons-plans/ecran-pc-acer-nitro-vg272u-w2-27-qhd-ips-240-hz-05-ms-3486455?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=ecran-pc-acer-nitro-vg272u-w2-27-qhd-ips-240-hz-05-ms-3486455",
+   "posted": "2026-12-15T11:19:58+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "3C家電",
+   "tags": [
+    "Acer"
+   ]
+  },
+  {
+   "id": "7937cfec40d6",
+   "platform": "Dealabs",
+   "default_category": "綜合",
+   "region": "法國",
+   "title": "Air Fryer Ninja Double Stack XL SL451EU - 9,5 L, 2 Tiroirs Verticaux, Thermosonde SmartCook, 6 Fonctions",
+   "url": "https://www.dealabs.com/bons-plans/air-fryer-ninja-double-stack-xl-sl451eu-95-l-2-tiroirs-verticaux-thermosonde-smartcook-6-fonctions-3486453?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=air-fryer-ninja-double-stack-xl-sl451eu-95-l-2-tiroirs-verticaux-thermosonde-smartcook-6-fonctions-3486453",
+   "posted": "2026-12-15T11:19:49+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "綜合",
+   "tags": []
+  },
+  {
+   "id": "628488394841",
+   "platform": "Dealabs",
+   "default_category": "綜合",
+   "region": "法國",
+   "title": "Sac à Dos interactif Dora l'exploratrice + accessoires",
+   "url": "https://www.dealabs.com/bons-plans/sac-a-dos-dora-lexploratrice-3486443?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=sac-a-dos-dora-lexploratrice-3486443",
+   "posted": "2026-12-15T11:19:36+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "綜合",
+   "tags": []
+  },
+  {
+   "id": "4376b7089383",
+   "platform": "Ppomppu 뽐뿌",
+   "default_category": "綜合",
+   "region": "韓國",
+   "title": "[쿠팡] 퓨어그램 모공이별 클렌징폼 120ml 3개 (10,900원/무료)",
+   "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756759",
+   "posted": "2026-12-15T11:18:36+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "購物",
+   "tags": [
+    "쿠팡"
+   ]
+  },
+  {
+   "id": "5d090e22b73c",
+   "platform": "Dealabs",
+   "default_category": "綜合",
+   "region": "法國",
+   "title": "Écouteurs sans fil JBL Soundgear Clips – Open-Ear, autonomie 32h, IP54",
+   "url": "https://www.dealabs.com/bons-plans/ecouteurs-sans-fil-jbl-soundgear-clips-open-ear-autonomie-32h-ip54-plusieurs-coloris-des-6899-eur-3486452?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=ecouteurs-sans-fil-jbl-soundgear-clips-open-ear-autonomie-32h-ip54-plusieurs-coloris-des-6899-eur-3486452",
+   "posted": "2026-12-15T11:16:36+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "3C家電",
+   "tags": [
+    "JBL"
+   ]
+  },
+  {
+   "id": "1624d800a895",
+   "platform": "Slickdeals 首頁",
+   "default_category": "綜合",
+   "region": "美國",
+   "title": "2-Pk wegear 30W 2-Port USB-C/USB-A GaN Wall Chargers w/ Foldable Plug & Cables $10",
+   "url": "https://slickdeals.net/f/20527170-2-pk-wegear-30w-2-port-usb-c-usb-a-gan-wall-chargers-w-foldable-plug-cables-10?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+   "posted": "2026-12-15T11:16:28+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "綜合",
+   "tags": []
+  },
+  {
+   "id": "81aab2e4e719",
+   "platform": "Ppomppu 뽐뿌",
+   "default_category": "綜合",
+   "region": "韓國",
+   "title": "[CJ온스타일] 네파 윈터 카고 팬츠 (47,860원/무료)",
+   "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756758",
+   "posted": "2026-12-15T11:16:24+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "綜合",
+   "tags": []
+  },
+  {
+   "id": "6bddfcfa302c",
+   "platform": "OzBargain",
+   "default_category": "綜合",
+   "region": "澳洲",
+   "title": "GOOLOO GP4000 Pro 4000A Jump Starter US$49.86 (~A$77.27) AU Stock Delivered @ GOOLOO Global Warehouse Store AliExpress",
+   "url": "https://www.ozbargain.com.au/node/989077",
+   "posted": "2026-12-15T11:15:36+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "購物",
+   "tags": [
+    "AliExpress"
+   ]
+  },
+  {
+   "id": "43a005a439f4",
+   "platform": "9to5Toys",
+   "default_category": "3C家電",
+   "region": "美國",
+   "title": "This M5 MacBook Air is back at a wild $400 off right now if you’re quick",
+   "url": "https://9to5toys.com/2026/12/15/m5-macbook-air-wild-400-off-deal/",
+   "posted": "2026-12-15T11:12:53+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "3C家電",
+   "tags": [
+    "MacBook"
+   ]
+  },
+  {
+   "id": "fc91146cd593",
+   "platform": "Dealabs",
+   "default_category": "綜合",
+   "region": "法國",
+   "title": "EA Sports FC 27 sur PS4 – Édition Standard, Version Physique Française (Mise à niveau PS5 disponible)",
+   "url": "https://www.dealabs.com/bons-plans/ea-sports-fc-27-sur-ps4-edition-standard-version-physique-francaise-mise-a-niveau-ps5-disponible-3486450?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=ea-sports-fc-27-sur-ps4-edition-standard-version-physique-francaise-mise-a-niveau-ps5-disponible-3486450",
+   "posted": "2026-12-15T11:12:45+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "遊戲",
+   "tags": [
+    "PS5",
+    "PS4",
+    "EA Sports"
+   ]
+  },
+  {
+   "id": "506b2c82211f",
+   "platform": "Dealabs",
+   "default_category": "綜合",
+   "region": "法國",
+   "title": "[Membres Kingdom] Couronnes doublées sur tout achat",
+   "url": "https://www.dealabs.com/bons-plans/membre-kingdom-couronnes-doublees-sur-tout-achat-ex-10eur-dachat-40-couronnes-3486448?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=membre-kingdom-couronnes-doublees-sur-tout-achat-ex-10eur-dachat-40-couronnes-3486448",
+   "posted": "2026-12-15T11:12:38+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "綜合",
+   "tags": []
+  },
+  {
+   "id": "695edbf2261d",
+   "platform": "Dealabs",
+   "default_category": "綜合",
+   "region": "法國",
+   "title": "10€ en bons d'achat dès 30€ d'achat sur les alcools et 0% alcools",
+   "url": "https://www.dealabs.com/bons-plans/10eur-en-bons-dachat-des-30eur-dachat-sur-les-alcools-et-0-alcools-3486449?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=10eur-en-bons-dachat-des-30eur-dachat-sur-les-alcools-et-0-alcools-3486449",
+   "posted": "2026-12-15T11:12:14+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "綜合",
+   "tags": []
+  },
+  {
+   "id": "375c4ec2ac09",
+   "platform": "Ppomppu 뽐뿌",
+   "default_category": "綜合",
+   "region": "韓國",
+   "title": "[톡딜] 피오브 데일리 디퓨저 방향제 500ml 1+1 (14,900원/무료)",
+   "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756757",
+   "posted": "2026-12-15T11:11:32+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "綜合",
+   "tags": []
+  },
+  {
+   "id": "fa03036b04f5",
+   "platform": "Ppomppu 뽐뿌",
+   "default_category": "綜合",
+   "region": "韓國",
+   "title": "[지마켓] 명장 김치찌개김치찜 10개 (20,790/무료)",
+   "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756756",
+   "posted": "2026-12-15T11:11:04+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "綜合",
+   "tags": []
+  },
+  {
+   "id": "9b4695b5b9b4",
+   "platform": "Dealabs",
+   "default_category": "綜合",
+   "region": "法國",
+   "title": "Jeu de société - Jekyll & Hyde vs Scotland Yard",
+   "url": "https://www.dealabs.com/bons-plans/jeu-de-societe-jekyll-hyde-vs-scotland-yard-3486445?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=jeu-de-societe-jekyll-hyde-vs-scotland-yard-3486445",
+   "posted": "2026-12-15T11:09:53+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "綜合",
+   "tags": []
+  },
+  {
+   "id": "430dc31fcc7a",
+   "platform": "Dealabs",
+   "default_category": "綜合",
+   "region": "法國",
+   "title": "Skateboard découverte Decathlon Play 120 Looney Tunes TAZ - Enfant 3 à 7 ans",
+   "url": "https://www.dealabs.com/bons-plans/skateboard-decouverte-decathlon-play-120-looney-tunes-taz-enfant-3-a-7-ans-3486444?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=skateboard-decouverte-decathlon-play-120-looney-tunes-taz-enfant-3-a-7-ans-3486444",
+   "posted": "2026-12-15T11:08:42+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "百貨服飾美妝",
+   "tags": [
+    "Decathlon"
+   ]
+  },
+  {
+   "id": "0eab25723b3b",
+   "platform": "Dealabs",
+   "default_category": "綜合",
+   "region": "法國",
+   "title": "[Ventes Privées] Jeu de société Alvéola - La Cité des Abeilles",
+   "url": "https://www.dealabs.com/bons-plans/jeu-de-societe-alveola-la-cite-des-abeilles-3486440?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=jeu-de-societe-alveola-la-cite-des-abeilles-3486440",
+   "posted": "2026-12-15T11:08:29+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "綜合",
+   "tags": []
+  },
+  {
+   "id": "0ad24d797912",
+   "platform": "Dealabs",
+   "default_category": "綜合",
+   "region": "法國",
+   "title": "Jeu de société Bug Run",
+   "url": "https://www.dealabs.com/bons-plans/jeu-de-societe-bug-run-3486442?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=jeu-de-societe-bug-run-3486442",
+   "posted": "2026-12-15T11:07:21+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "綜合",
+   "tags": []
+  },
+  {
+   "id": "ab4b8f9dbe15",
+   "platform": "巴哈姆特 GNN",
+   "default_category": "遊戲",
+   "region": "台灣",
+   "title": "《三國志英雄譚》宣布明年 2 月推出 免費試玩版新增 194 年秋「群雄割據」",
+   "url": "https://gnn.gamer.com.tw/detail.php?sn=316865",
+   "posted": "2026-12-15T11:06:36+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "遊戲",
+   "tags": []
+  },
+  {
+   "id": "e45f6f4c4742",
+   "platform": "Ppomppu 뽐뿌",
+   "default_category": "綜合",
+   "region": "韓國",
+   "title": "[스포플] 잠스트 연말선물전 최대 50%할인 & 2개입 최대할인,사은품 (다양/무료)",
+   "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756755",
+   "posted": "2026-12-15T11:06:23+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "綜合",
+   "tags": []
+  },
+  {
+   "id": "2a830b29160e",
+   "platform": "Ppomppu 뽐뿌",
+   "default_category": "綜合",
+   "region": "韓國",
+   "title": "[29CM] 이야이야앤프렌즈 엑스트라 버진 올리브 오일 500ml (46,320원/무배)",
+   "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756754",
+   "posted": "2026-12-15T11:05:30+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "綜合",
+   "tags": []
+  },
+  {
+   "id": "b956f4bf3824",
+   "platform": "Ppomppu 뽐뿌",
+   "default_category": "綜合",
+   "region": "韓國",
+   "title": "[오늘의집] 샤크 무선청소기 에보파워시스템 부스트+ LC751KRLV 라벤더 (649,000원 / 무료)",
+   "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756753",
+   "posted": "2026-12-15T11:03:34+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "綜合",
+   "tags": []
+  },
+  {
+   "id": "0afaee9663aa",
+   "platform": "Slickdeals 首頁",
+   "default_category": "綜合",
+   "region": "美國",
+   "title": "Chaps Men's Sport Coat: Green $30.80 or Blue Plaid $30",
+   "url": "https://slickdeals.net/f/20532603-chaps-men-s-classic-fit-sport-coat-2-colors-from-29-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+   "posted": "2026-12-15T11:03:03+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "綜合",
+   "tags": []
+  },
+  {
+   "id": "6c11adb878de",
+   "platform": "Ppomppu 뽐뿌",
+   "default_category": "綜合",
+   "region": "韓國",
+   "title": "[네이버] 수동식 흉벽진동기 폐활량 운동기 (22,000원/무료)",
+   "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756752",
+   "posted": "2026-12-15T11:01:59+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "綜合",
+   "tags": []
+  },
+  {
+   "id": "52bdba6499bc",
+   "platform": "Slickdeals 首頁",
+   "default_category": "綜合",
+   "region": "美國",
+   "title": "AMOAMI 17\" x 24\" Non-Slip Super Absorbent Quick-Dry Bath Mat (Light Grey) $6",
+   "url": "https://slickdeals.net/f/20521272-non-slip-super-absorbent-quick-dry-bath-mats-multiple-sizes-from-5-49-w-promo-code-prime?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+   "posted": "2026-12-15T11:00:47+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "綜合",
+   "tags": []
+  },
+  {
+   "id": "2099350bbbd5",
+   "platform": "Slickdeals 首頁",
+   "default_category": "綜合",
+   "region": "美國",
+   "title": "Ratchet & Clank: Rift Apart (PCDD/Steam Key) $18.30",
+   "url": "https://slickdeals.net/f/20530152-ratchet-clank-rift-apart-pc-steam-18-29?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+   "posted": "2026-12-15T10:59:55+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "遊戲",
+   "tags": [
+    "Steam"
+   ]
+  },
+  {
+   "id": "b46a7cdd3219",
+   "platform": "Slickdeals 首頁",
+   "default_category": "綜合",
+   "region": "美國",
+   "title": "Solo Stove 19.5\" Bonfire 2.0 Smokeless Fire Pit w/ Removable Ash Pan (Stainless) $220 + Free S&H w/ Amazon Prime",
+   "url": "https://slickdeals.net/f/20525235-solo-stove-19-5-bonfire-2-0-smokeless-fire-pit-w-removable-ash-pan-stainless-220-free-s-h-w-amazon-prime?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+   "posted": "2026-12-15T10:59:23+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "購物",
+   "tags": [
+    "Amazon"
+   ]
+  },
+  {
+   "id": "d49c0bcbd8ca",
+   "platform": "OzBargain",
+   "default_category": "綜合",
+   "region": "澳洲",
+   "title": "Jimmy Choo Rose Passion Eau de Parfum 100ml $29.99 + Delivery ($0 Prime/$59 Spend) @ Amazon AU",
+   "url": "https://www.ozbargain.com.au/node/989075",
+   "posted": "2026-12-15T10:57:40+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "購物",
+   "tags": [
+    "Amazon"
+   ]
+  },
+  {
+   "id": "6bfe1a8066ca",
+   "platform": "Slickdeals 熱門",
+   "default_category": "綜合",
+   "region": "美國",
+   "title": "6-Piece VEVOR Stainless Steel Drywall Knife Set $19.63 + Free Shipping w/ Prime or on $35+",
+   "url": "https://slickdeals.net/f/20535219-6-piece-vevor-stainless-steel-drywall-knife-set-19-63-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+   "posted": "2026-12-15T10:57:36+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "綜合",
+   "tags": []
+  },
+  {
+   "id": "73513e01ee37",
+   "platform": "9to5Toys",
+   "default_category": "3C家電",
+   "region": "美國",
+   "title": "Holiday all-time lows hit Amazon’s new Bee personal AI devices from $52: Wearable and MagSafe edition",
+   "url": "https://9to5toys.com/2026/12/15/holiday-deals-amazon-new-bee-personal-ai-devices/",
+   "posted": "2026-12-15T10:55:54+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "購物",
+   "tags": [
+    "Amazon"
+   ]
+  },
+  {
+   "id": "6fd45b353b05",
+   "platform": "OzBargain",
+   "default_category": "綜合",
+   "region": "澳洲",
+   "title": "Ray-Ban Meta (Gen 1) Glasses with Meta AI, Photo and Video Capture $170.70 Delivered @ Amazon AU",
+   "url": "https://www.ozbargain.com.au/node/989074",
+   "posted": "2026-12-15T10:53:10+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "購物",
+   "tags": [
+    "Amazon"
+   ]
+  },
+  {
+   "id": "6729db0015cf",
+   "platform": "OzBargain",
+   "default_category": "綜合",
+   "region": "澳洲",
+   "title": "Tesla Wall Connector Gen 3 $720 + Free Shipping @ ESQ Energy (Price Beat $648 @ Bunnings)",
+   "url": "https://www.ozbargain.com.au/node/989072",
+   "posted": "2026-12-15T10:39:42+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "3C家電",
+   "tags": [
+    "Tesla"
+   ]
+  },
+  {
+   "id": "05c7cdc103bf",
+   "platform": "OzBargain",
+   "default_category": "綜合",
+   "region": "澳洲",
+   "title": "Tommy Hilfiger Men's 1985 Slim Polo, Green $38.70 (RRP $129) + Delivery ($0 Prime/$59 Spend) @ Amazon AU",
+   "url": "https://www.ozbargain.com.au/node/989071",
+   "posted": "2026-12-15T10:33:39+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "百貨服飾美妝",
+   "tags": [
+    "Tommy Hilfiger",
+    "Amazon"
+   ]
+  },
+  {
+   "id": "e8bf3c5c8147",
+   "platform": "Slickdeals 熱門",
+   "default_category": "綜合",
+   "region": "美國",
+   "title": "Craftsman Versastack Rolling Tool Box Tower (17\" x 31\" x 20\") $99.00 + Free Shipping",
+   "url": "https://slickdeals.net/f/20535174-craftsman-versastack-rolling-tool-box-tower-17-x-31-x-20-99-00-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+   "posted": "2026-12-15T10:31:56+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "綜合",
+   "tags": []
+  },
+  {
+   "id": "2fab462c81fb",
+   "platform": "Slickdeals 首頁",
+   "default_category": "綜合",
+   "region": "美國",
+   "title": "Red Dead Redemption 2 (PS4 or Xbox One) $14.95",
+   "url": "https://slickdeals.net/f/20528592-red-dead-redemption-2-ps4-xbox-one-14-97?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+   "posted": "2026-12-15T10:25:39+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "遊戲",
+   "tags": [
+    "PS4",
+    "Xbox"
+   ]
+  },
+  {
+   "id": "8c29735e581c",
+   "platform": "PTT PlayStation 板",
+   "default_category": "遊戲",
+   "region": "台灣",
+   "title": "[情報] PS PLUS 升級 2027/01 最後遊玩機會",
+   "url": "https://www.ptt.cc/bbs/PlayStation/M.1797330233.A.0BF.html",
+   "posted": "2026-12-15T10:23:53+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "遊戲",
+   "tags": [
+    "PS Plus"
+   ]
+  },
+  {
+   "id": "0b5a68746d0e",
+   "platform": "Slickdeals 首頁",
+   "default_category": "綜合",
+   "region": "美國",
+   "title": "Select Locations: 3-Pc Hyper Tough Magnetic Tray & Magnetic Pick-Up Tool Set $6 + Free Pickup",
+   "url": "https://slickdeals.net/f/20528889-6-wm-hyper-tough-3-piece-magnetic-tray-magnetic-pick-up-tool-set?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+   "posted": "2026-12-15T10:18:37+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "綜合",
+   "tags": []
+  },
+  {
+   "id": "527a6be060ca",
+   "platform": "Slickdeals 熱門",
+   "default_category": "綜合",
+   "region": "美國",
+   "title": "Samsung P9 Express 512GB microSDXC Card for Nintendo Switch 2 $89.99 + Free Shipping",
+   "url": "https://slickdeals.net/f/20535090-samsung-p9-express-512gb-microsdxc-card-for-nintendo-switch-2-89-99-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+   "posted": "2026-12-15T10:11:31+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "遊戲",
+   "tags": [
+    "Nintendo",
+    "Nintendo Switch",
+    "Switch 2",
+    "Samsung"
+   ]
+  },
+  {
+   "id": "cd31ca9941ae",
+   "platform": "巴哈姆特 GNN",
+   "default_category": "遊戲",
+   "region": "台灣",
+   "title": "《歡欣森活》DLC「航海家」2027 年 1 月底發售 預告免費更新加入多人合作模式",
+   "url": "https://gnn.gamer.com.tw/detail.php?sn=316849",
+   "posted": "2026-12-15T10:08:31+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "遊戲",
+   "tags": []
+  },
+  {
+   "id": "d3c7feaf2590",
+   "platform": "OzBargain",
+   "default_category": "綜合",
+   "region": "澳洲",
+   "title": "The Voice of Hind Rajab (2025) - Free to Stream @ SBS On Demand",
+   "url": "https://www.ozbargain.com.au/node/989070",
+   "posted": "2026-12-15T10:02:17+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "綜合",
+   "tags": []
+  },
+  {
+   "id": "f6b3a4f9dc4a",
+   "platform": "Push Square",
+   "default_category": "遊戲",
+   "region": "全球",
+   "title": "5 December 2026 PS Plus Extra, Premium Games Available to Download Now",
+   "url": "https://www.pushsquare.com/news/2026/12/5-december-2026-ps-plus-extra-premium-games-available-to-download-now",
+   "posted": "2026-12-15T10:00:00+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "遊戲",
+   "tags": [
+    "PS Plus"
+   ]
+  },
+  {
+   "id": "49cd4a48c9c5",
+   "platform": "Slickdeals 首頁",
+   "default_category": "綜合",
+   "region": "美國",
+   "title": "1313-Pc. LEGO Technic Porsche 911 GT3 R Rexy AO Racing Car Building Set $120 + Free S/H",
+   "url": "https://slickdeals.net/f/20533410-lego-technic-porsche-911-gt3-r-rexy-ao-racing-car-42224-119-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+   "posted": "2026-12-15T09:57:27+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "綜合",
+   "tags": []
+  },
+  {
+   "id": "2e8abb5731d4",
+   "platform": "Slickdeals 首頁",
+   "default_category": "綜合",
+   "region": "美國",
+   "title": "2-Pc Masterforce Push Button Plier Set + $5 Menards Rebate Credit $13 (in-store purchase)",
+   "url": "https://slickdeals.net/f/20532624-12-99-5-menards-rebate-masterforce-push-button-plier-set-2-piece?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+   "posted": "2026-12-15T09:51:32+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "超商量販",
+   "tags": [
+    "Menards"
+   ]
+  },
+  {
+   "id": "392f8fb8c02a",
+   "platform": "Slickdeals 首頁",
+   "default_category": "綜合",
+   "region": "美國",
+   "title": "Microsoft Rewards Offer: Earn a Holiday Digital Movie w/ 5 Searches on MS Bing Free to Participate (Valid thru 1/3/2027)",
+   "url": "https://slickdeals.net/f/20530044-microsoft-rewards-free-christmas-movie?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+   "posted": "2026-12-15T09:43:55+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "綜合",
+   "tags": []
+  },
+  {
+   "id": "9f6863900fe5",
+   "platform": "OzBargain",
+   "default_category": "綜合",
+   "region": "澳洲",
+   "title": "4x 36 Exposure Colour Films + Processing and Scanning $100 @ Ikigai Film Lab",
+   "url": "https://www.ozbargain.com.au/node/989068",
+   "posted": "2026-12-15T09:41:37+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "綜合",
+   "tags": []
+  },
+  {
+   "id": "f4d3c88cc3cc",
+   "platform": "OzBargain",
+   "default_category": "綜合",
+   "region": "澳洲",
+   "title": "Place a Ban on All Credit Checks 21 Day Start, Can Be Extended @ Experian",
+   "url": "https://www.ozbargain.com.au/node/989067",
+   "posted": "2026-12-15T09:36:14+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "綜合",
+   "tags": []
+  },
+  {
+   "id": "08e88bbea307",
+   "platform": "PTT 信用卡板",
+   "default_category": "信用卡支付",
+   "region": "台灣",
+   "title": "Re: [情報] 國泰CUBE卡明年上半年權益出來了",
+   "url": "https://www.ptt.cc/bbs/creditcard/M.1797327160.A.71A.html",
+   "posted": "2026-12-15T09:32:40+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "信用卡支付",
+   "tags": []
+  },
+  {
+   "id": "63c5682ab686",
+   "platform": "Slickdeals 首頁",
+   "default_category": "綜合",
+   "region": "美國",
+   "title": "Select Accts: 7.5-Oz Vaseline Pro VitaB3 Serum Burst Body Lotion $1.80 w/ S&S",
+   "url": "https://slickdeals.net/f/20528319-vaseline-pro-vitab3-serum-burst-body-lotion-supple-soft-7-5oz-1-70-w-coupon-s-s?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+   "posted": "2026-12-15T09:30:47+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "綜合",
+   "tags": []
+  },
+  {
+   "id": "984cff050c31",
+   "platform": "9to5Toys",
+   "default_category": "3C家電",
+   "region": "美國",
+   "title": "Best Buy 12 Days of Gaming: PS5, Switch 2, and Xbox deals for 24 hours only [Day 9 now live]",
+   "url": "https://9to5toys.com/2026/12/15/best-buy-12-days-gaming-2026-now-live/",
+   "posted": "2026-12-15T09:24:00+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "遊戲",
+   "tags": [
+    "PS5",
+    "Xbox",
+    "Switch 2",
+    "Best Buy"
+   ]
+  },
+  {
+   "id": "b43f0da4ff1c",
+   "platform": "Cool3c",
+   "default_category": "3C家電",
+   "region": "台灣",
+   "title": "純鈦刀叉匙組特價287元 Tempest鈦餐具3件組可吊掛攜帶、附餐具盒和掛勾",
+   "url": "https://www.cool3c.com/article/254895",
+   "posted": "2026-12-15T09:22:00+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "3C家電",
+   "tags": []
+  },
+  {
+   "id": "e6eef7e6174b",
+   "platform": "Slickdeals 首頁",
+   "default_category": "綜合",
+   "region": "美國",
+   "title": "Disco Elysium: The Final Cut (PCDD/Steam Key) $3.90",
+   "url": "https://slickdeals.net/f/20530203-disco-elysium-the-final-cut-pc-steam-3-89?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+   "posted": "2026-12-15T09:20:19+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "遊戲",
+   "tags": [
+    "Steam"
+   ]
+  },
+  {
+   "id": "9667f6390e04",
+   "platform": "9to5Toys",
+   "default_category": "3C家電",
+   "region": "美國",
+   "title": "Apple’s most affordable MacBook now $80 off: Neo holiday deals live today",
+   "url": "https://9to5toys.com/2026/12/15/apple-most-affordable-macbook-neo-holiday-deals/",
+   "posted": "2026-12-15T09:11:00+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "3C家電",
+   "tags": [
+    "MacBook",
+    "Apple"
+   ]
+  },
+  {
+   "id": "477d1c168f70",
+   "platform": "Slickdeals 首頁",
+   "default_category": "綜合",
+   "region": "美國",
+   "title": "25-Ct 0.55-Oz Reese's Milk Chocolate Snack Size Peanut Butter Cups Pantry Pack $5.10 w/ S&S",
+   "url": "https://slickdeals.net/f/20533263-5-10-or-4-25-s-s-clip-q-amz-reese-s-milk-chocolate-snack-size-peanut-butter-cups-13-75oz-pantry-pack-25-count?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+   "posted": "2026-12-15T09:09:29+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "綜合",
+   "tags": []
+  },
+  {
+   "id": "819ac55c2064",
+   "platform": "OzBargain",
+   "default_category": "綜合",
+   "region": "澳洲",
+   "title": "Brännboll Side Table with Castors, Light Ash Effect/White, 69x39cm $19.99 + $5 C&C ($0 C&C for Members / in-Store) @ IKEA",
+   "url": "https://www.ozbargain.com.au/node/989063",
+   "posted": "2026-12-15T09:04:47+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "超商量販",
+   "tags": [
+    "IKEA"
+   ]
+  },
+  {
+   "id": "4b9ab3fbc1a2",
+   "platform": "OzBargain",
+   "default_category": "綜合",
+   "region": "澳洲",
+   "title": "[PS5] Ninja Gaiden 4 $40.30 (RRP $61.92) + Delivery ($0 Prime / $59 Spend) @ Amazon AU",
+   "url": "https://www.ozbargain.com.au/node/989062",
+   "posted": "2026-12-15T09:03:29+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "遊戲",
+   "tags": [
+    "PS5",
+    "Amazon"
+   ]
+  },
+  {
+   "id": "7728630d81bd",
+   "platform": "Slickdeals 首頁",
+   "default_category": "綜合",
+   "region": "美國",
+   "title": "Meyocky All-In-One Beginner Embroidery Kit w/ Step Guide Tools $7",
+   "url": "https://slickdeals.net/f/20532585-meyocky-all-in-one-beginner-embroidery-kit-6-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+   "posted": "2026-12-15T09:02:49+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "綜合",
+   "tags": []
+  },
+  {
+   "id": "06b776aa50e1",
+   "platform": "OzBargain",
+   "default_category": "綜合",
+   "region": "澳洲",
+   "title": "Free Listing for Lease or Sale of Your Car Parking Space (Normally $299.99) @ Car Park Market",
+   "url": "https://www.ozbargain.com.au/node/989061",
+   "posted": "2026-12-15T09:02:45+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "綜合",
+   "tags": []
+  },
+  {
+   "id": "a6d41db350d9",
+   "platform": "OzBargain",
+   "default_category": "綜合",
+   "region": "澳洲",
+   "title": "Uniqlo Unisex Ultra Stretch Sweat & Active Shorts $19.90 (Was $29.90) + Delivery ($0 C&C/ in-Store/ $75 Order) @ Uniqlo",
+   "url": "https://www.ozbargain.com.au/node/989060",
+   "posted": "2026-12-15T08:58:56+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "百貨服飾美妝",
+   "tags": [
+    "UNIQLO"
+   ]
+  },
+  {
+   "id": "dbbb62b2635d",
+   "platform": "Slickdeals 首頁",
+   "default_category": "綜合",
+   "region": "美國",
+   "title": "BJ's Club Members: Battlefield 6 (Xbox Series X) $10 + Free S&H",
+   "url": "https://slickdeals.net/f/20530323-battlefield-6-xbox-series-x-physical-9-98-free-shipping-at-bj-s-members?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+   "posted": "2026-12-15T08:50:06+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "遊戲",
+   "tags": [
+    "Xbox",
+    "BJ's"
+   ]
+  },
+  {
+   "id": "84509a6cb908",
+   "platform": "Slickdeals 首頁",
+   "default_category": "綜合",
+   "region": "美國",
+   "title": "Denny's Restaurants: 12 Days of Denny's Daily Offers: 20% Off, B1G1 Entree Check Daily & More + Free Pickup (Valid thru 12/23)",
+   "url": "https://slickdeals.net/f/20515230-12-days-of-denny-s-bogo-and-other-deals?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+   "posted": "2026-12-15T08:49:09+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "綜合",
+   "tags": []
+  },
+  {
+   "id": "eab8a9a3c029",
+   "platform": "Slickdeals 首頁",
+   "default_category": "綜合",
+   "region": "美國",
+   "title": "Solo Stove 27\" Yukon 2.0 Smokeless Fire Pit w/ Removable Ash Pan (3 Colorway) $350 + Free S&H w/ Amazon Prime",
+   "url": "https://slickdeals.net/f/20529708-solo-stove-27-yukon-2-0-smokeless-fire-pit-w-removable-ash-pan-3-colorway-350-free-s-h-w-amazon-prime?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+   "posted": "2026-12-15T08:48:14+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "購物",
+   "tags": [
+    "Amazon"
+   ]
+  },
+  {
+   "id": "3ada0009817e",
+   "platform": "Slickdeals 首頁",
+   "default_category": "綜合",
+   "region": "美國",
+   "title": "1kg Creality Hyper PLA 1.75mm 3D Printer Filament (various colors) $9.50",
+   "url": "https://slickdeals.net/f/20530206-1kg-creality-hyper-pla-3d-printer-filament-9-49-w-prime-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+   "posted": "2026-12-15T08:40:35+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "綜合",
+   "tags": []
+  },
+  {
+   "id": "5cdbf4fa7d0c",
+   "platform": "OzBargain",
+   "default_category": "綜合",
+   "region": "澳洲",
+   "title": "Ajmal Aurum Elixir Eau de Parfum 75ml - Unisex $39.99 (Was $57.87) Delivered ($0 WA C&C) @ Mr Bargain",
+   "url": "https://www.ozbargain.com.au/node/989058",
+   "posted": "2026-12-15T08:34:39+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "綜合",
+   "tags": []
+  },
+  {
+   "id": "a0a481d80dff",
+   "platform": "OzBargain",
+   "default_category": "綜合",
+   "region": "澳洲",
+   "title": "[Back Order] Apple Mac Mini M6, 16GB RAM, 256GB SSD $1281.55 Delivered @ Mwave",
+   "url": "https://www.ozbargain.com.au/node/989056",
+   "posted": "2026-12-15T08:29:58+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "購物",
+   "tags": [
+    "Apple"
+   ]
+  },
+  {
+   "id": "2f4babc2426e",
+   "platform": "OzBargain",
+   "default_category": "綜合",
+   "region": "澳洲",
+   "title": "Buy 1 Select Pizza Get 1 Free @ Participating Pizza Hut via DoorDash",
+   "url": "https://www.ozbargain.com.au/node/989055",
+   "posted": "2026-12-15T08:29:07+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "餐飲外送",
+   "tags": [
+    "DoorDash",
+    "Pizza Hut"
+   ]
+  },
+  {
+   "id": "b6432133c937",
+   "platform": "Slickdeals 熱門",
+   "default_category": "綜合",
+   "region": "美國",
+   "title": "Melissa & Doug Magnetic Responsibility Chart & Kids Calendar w/ 89 Magnets & Dry-Erase Boards $8.87 + Free Shipping w/ Prime or on $35+",
+   "url": "https://slickdeals.net/f/20534877-melissa-doug-magnetic-responsibility-chart-kids-calendar-w-89-magnets-dry-erase-boards-8-87-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+   "posted": "2026-12-15T08:27:53+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "綜合",
+   "tags": []
+  },
+  {
+   "id": "f32203566f14",
+   "platform": "Slickdeals 首頁",
+   "default_category": "綜合",
+   "region": "美國",
+   "title": "Silicon Valley: The Complete Series (2014) (Digital HD TV Show) $13",
+   "url": "https://slickdeals.net/f/20533692-silicon-valley-the-complete-series-2014-digital-hd-tv-show-13?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+   "posted": "2026-12-15T08:24:40+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "綜合",
+   "tags": []
+  },
+  {
+   "id": "cec94b5ab81a",
+   "platform": "Slickdeals 首頁",
+   "default_category": "綜合",
+   "region": "美國",
+   "title": "2-Pk Wegear 30W USB-C GaN III Wall Charger Block & Cable (White or Black) $10",
+   "url": "https://slickdeals.net/f/20530059-2-pk-wegear-30w-usb-c-gan-iii-wall-charger-block-cable-white-or-black-10?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+   "posted": "2026-12-15T08:23:28+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "綜合",
+   "tags": []
+  },
+  {
+   "id": "83979b7460da",
+   "platform": "Slickdeals 首頁",
+   "default_category": "綜合",
+   "region": "美國",
+   "title": "Teenage Mutant Ninja Turtles: Shredder's Revenge: Ultimate Edition (PCDD/Steam) $3.30",
+   "url": "https://slickdeals.net/f/20529972-teenage-mutant-ninja-turtles-shredder-s-revenge-ultimate-edition-pc-steam-3-29?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+   "posted": "2026-12-15T08:22:44+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "遊戲",
+   "tags": [
+    "Steam"
+   ]
+  },
+  {
+   "id": "187a5f378d54",
+   "platform": "Slickdeals 首頁",
+   "default_category": "綜合",
+   "region": "美國",
+   "title": "Microsoft Rewards: Select End of Year Hits Digital Movies & TV Shows Redeem for 1,750 MS Points",
+   "url": "https://slickdeals.net/f/20529135-microsoft-rewards-offer-end-of-year-hits-digital-movies-chernobyl-limited-series-friends-s1-gone-with-the-wind-inception-batman-begins-redeem-for-1750-ms-points-more?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+   "posted": "2026-12-15T08:19:04+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "綜合",
+   "tags": []
+  },
+  {
+   "id": "27bf03892697",
+   "platform": "電腦王阿達",
+   "default_category": "3C家電",
+   "region": "台灣",
+   "title": "SaveAs 免費 YouTube 影片下載工具，最高支援 4K 畫質，免安裝、免註冊就能用",
+   "url": "https://www.kocpc.com.tw/archives/707380",
+   "posted": "2026-12-15T08:15:00+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "串流影音",
+   "tags": [
+    "YouTube"
+   ]
+  },
+  {
+   "id": "3747480dd0ff",
+   "platform": "Slickdeals 首頁",
+   "default_category": "綜合",
+   "region": "美國",
+   "title": "Free Assembly Men's Cotton Ranch Jacket (2 Colors) $15",
+   "url": "https://slickdeals.net/f/20528841-free-assembly-men-s-cotton-ranch-jacket-with-long-sleeves-15?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+   "posted": "2026-12-15T08:14:09+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "綜合",
+   "tags": []
+  },
+  {
+   "id": "66a6929d794e",
+   "platform": "Slickdeals 首頁",
+   "default_category": "綜合",
+   "region": "美國",
+   "title": "Harry Potter: Quidditch Champions Deluxe Edition (XBOX Series X) $6 + Free S&H",
+   "url": "https://slickdeals.net/f/20534313-harry-potter-quidditch-champions-deluxe-edition-xbox-series-x-5-99-best-buy?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+   "posted": "2026-12-15T08:13:12+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "遊戲",
+   "tags": [
+    "Xbox"
+   ]
+  },
+  {
+   "id": "db291507070e",
+   "platform": "Slickdeals 熱門",
+   "default_category": "綜合",
+   "region": "美國",
+   "title": "15% off Uber/Uber Eats Gift Card (Digital) (15-250) @Target",
+   "url": "https://slickdeals.net/f/20534850-15-off-uber-uber-eats-gift-card-digital-15-250-target?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+   "posted": "2026-12-15T08:11:47+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "餐飲外送",
+   "tags": [
+    "Uber Eats",
+    "Uber"
+   ]
+  },
+  {
+   "id": "77f3dfe03ea2",
+   "platform": "Slickdeals 熱門",
+   "default_category": "綜合",
+   "region": "美國",
+   "title": "$8.57: Amazon Basics 500W Portable Mini Space Heater (Black, 5.87\"D x 3.15\"W x 5.95\"H) at Amazon",
+   "url": "https://slickdeals.net/f/20534838-8-57-amazon-basics-500w-portable-mini-space-heater-black-5-87-d-x-3-15-w-x-5-95-h-at-amazon?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+   "posted": "2026-12-15T08:08:01+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "購物",
+   "tags": [
+    "Amazon"
+   ]
+  },
+  {
+   "id": "7897611f69c3",
+   "platform": "PTT 信用卡板",
+   "default_category": "信用卡支付",
+   "region": "台灣",
+   "title": "[情報] 國泰CUBE卡明年上半年權益出來了",
+   "url": "https://www.ptt.cc/bbs/creditcard/M.1797321756.A.11F.html",
+   "posted": "2026-12-15T08:02:36+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "信用卡支付",
+   "tags": []
+  },
+  {
+   "id": "5d6254ab8167",
+   "platform": "OzBargain",
+   "default_category": "綜合",
+   "region": "澳洲",
+   "title": "20% off Online Medical Certificates @ OMC Health",
+   "url": "https://www.ozbargain.com.au/node/989053",
+   "posted": "2026-12-15T08:01:25+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "綜合",
+   "tags": []
+  },
+  {
+   "id": "9d09a023d444",
+   "platform": "OzBargain",
+   "default_category": "綜合",
+   "region": "澳洲",
+   "title": "$2 off $15, $4 off $30, $8 off $69, $14 off $109, $25 off $209, $40 off $329 (in USD) Spend on Selected Items @ AliExpress",
+   "url": "https://www.ozbargain.com.au/node/989052",
+   "posted": "2026-12-15T08:00:48+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "購物",
+   "tags": [
+    "AliExpress"
+   ]
+  },
+  {
+   "id": "fa5bf5913ef4",
+   "platform": "電腦王阿達",
+   "default_category": "3C家電",
+   "region": "台灣",
+   "title": "【免費遊戲推薦】薩爾達同人神作《The ROSEMASTER》介紹與下載教學：這次林克竟站在海拉魯對立面？",
+   "url": "https://www.kocpc.com.tw/archives/707338",
+   "posted": "2026-12-15T07:37:51+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "3C家電",
+   "tags": []
+  },
+  {
+   "id": "3da1068bf377",
+   "platform": "電腦王阿達",
+   "default_category": "3C家電",
+   "region": "台灣",
+   "title": "TailRemote 免費開源遠端桌面工具，僅 0.5MB、最高支援 120fps，打開瀏覽器就能遠端操控電腦",
+   "url": "https://www.kocpc.com.tw/archives/707346",
+   "posted": "2026-12-15T07:30:40+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "3C家電",
+   "tags": []
+  },
+  {
+   "id": "45918644e64f",
+   "platform": "OzBargain",
+   "default_category": "綜合",
+   "region": "澳洲",
+   "title": "Quilton 3-Ply Toilet Tissue 48 Pack (1 x 48 Rolls) $22.99 ($20.69 S&S) + Delivery ($0 Prime / $59 Spend) @ Amazon AU",
+   "url": "https://www.ozbargain.com.au/node/989049",
+   "posted": "2026-12-15T07:21:44+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "購物",
+   "tags": [
+    "Amazon"
+   ]
+  },
+  {
+   "id": "2802a06ea732",
+   "platform": "PTT 信用卡板",
+   "default_category": "信用卡支付",
+   "region": "台灣",
+   "title": "[閒聊] 玉山銀行現在加辦沒有秒核了?",
+   "url": "https://www.ptt.cc/bbs/creditcard/M.1797319177.A.718.html",
+   "posted": "2026-12-15T07:19:37+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "信用卡支付",
+   "tags": [
+    "玉山"
+   ]
+  },
+  {
+   "id": "697393c8d1e6",
+   "platform": "OzBargain",
+   "default_category": "綜合",
+   "region": "澳洲",
+   "title": "6% Cashback on $25, $50, $100, $250 & $500 AmpolCash Digital Gift Cards @ ShopBack",
+   "url": "https://www.ozbargain.com.au/node/989048",
+   "posted": "2026-12-15T07:17:08+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "購物",
+   "tags": [
+    "ShopBack"
+   ]
+  },
+  {
+   "id": "8b65e20c1563",
+   "platform": "Slickdeals 熱門",
+   "default_category": "綜合",
+   "region": "美國",
+   "title": "124-Pc LEGO Harry Potter Hagrid & Harry’s Privet Drive Escape (76459) $16 + Free Shipping w/ Walmart+ or on $35+",
+   "url": "https://slickdeals.net/f/20534739-124-pc-lego-harry-potter-hagrid-harry-s-privet-drive-escape-76459-16-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+   "posted": "2026-12-15T07:15:09+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "超商量販",
+   "tags": [
+    "Walmart"
+   ]
+  },
+  {
+   "id": "c7524b425f55",
+   "platform": "Slickdeals 熱門",
+   "default_category": "綜合",
+   "region": "美國",
+   "title": "166-Pc LEGO Creator 3 in 1 Cute Hamster w/ a Flower (31376) $7 + Free Shipping w/ Walmart+ or on $35+",
+   "url": "https://slickdeals.net/f/20534736-166-pc-lego-creator-3-in-1-cute-hamster-w-a-flower-31376-7-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+   "posted": "2026-12-15T07:13:19+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "超商量販",
+   "tags": [
+    "Walmart"
+   ]
+  },
+  {
+   "id": "ff883500457b",
+   "platform": "OzBargain",
+   "default_category": "綜合",
+   "region": "澳洲",
+   "title": "[VIC, NSW, SA] Mattresses King from $345, Queen from $360, Gas Lift Beds $575 + Delivery ($0 VIC C&C) @ Best Beds",
+   "url": "https://www.ozbargain.com.au/node/989047",
+   "posted": "2026-12-15T07:10:39+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "綜合",
+   "tags": []
+  },
+  {
+   "id": "f75b842303b3",
+   "platform": "OzBargain",
+   "default_category": "綜合",
+   "region": "澳洲",
+   "title": "32 Degrees Women's Hydro Soft Sleeveless Dress $9.97 Delivered @ Costco Wholesale (Membership Required)",
+   "url": "https://www.ozbargain.com.au/node/989044",
+   "posted": "2026-12-15T06:33:12+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "超商量販",
+   "tags": [
+    "Costco"
+   ]
+  },
+  {
+   "id": "191a36b2045b",
+   "platform": "OzBargain",
+   "default_category": "綜合",
+   "region": "澳洲",
+   "title": "Dyson: 20% Cashback ($120 Cap Per Member, Exclusions Apply) @ TopCashback AU",
+   "url": "https://www.ozbargain.com.au/node/989043",
+   "posted": "2026-12-15T06:19:36+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "3C家電",
+   "tags": [
+    "Dyson",
+    "TopCashback"
+   ]
+  },
+  {
+   "id": "d4860fb8e0c7",
+   "platform": "PTT 省錢板",
+   "default_category": "綜合",
+   "region": "台灣",
+   "title": "[情報] line禮物20-10",
+   "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1797315347.A.0A4.html",
+   "posted": "2026-12-15T06:15:47+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "綜合",
+   "tags": []
+  },
+  {
+   "id": "02defceee8f9",
+   "platform": "OzBargain",
+   "default_category": "綜合",
+   "region": "澳洲",
+   "title": "72x Honey Protein Gels (17g Protein Each) $136.95 (45% off) + $14.95 Delivery @ ADE Recovery",
+   "url": "https://www.ozbargain.com.au/node/989042",
+   "posted": "2026-12-15T06:05:24+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "綜合",
+   "tags": []
+  },
+  {
+   "id": "cdb092f173e6",
+   "platform": "OzBargain",
+   "default_category": "綜合",
+   "region": "澳洲",
+   "title": "OZtrail Getaway Camping Chair 2 for $59 (Members Price) + $9.99 Delivery ($0 C&C / In-Store / $120 Order) @ Anaconda",
+   "url": "https://www.ozbargain.com.au/node/989041",
+   "posted": "2026-12-15T05:52:27+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "綜合",
+   "tags": []
+  },
+  {
+   "id": "bb465c5baf21",
+   "platform": "PTT Xbox 板",
+   "default_category": "遊戲",
+   "region": "台灣",
+   "title": "[情報] XBOXPC app測試Rust架構，大幅縮短時間",
+   "url": "https://www.ptt.cc/bbs/XBOX/M.1797313526.A.13B.html",
+   "posted": "2026-12-15T05:45:26+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "遊戲",
+   "tags": []
+  },
+  {
+   "id": "574480da36d8",
+   "platform": "PTT 省錢板",
+   "default_category": "綜合",
+   "region": "台灣",
+   "title": "[情報] momo re4day 液態PDRN 2盒$1821",
+   "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1797313501.A.0F1.html",
+   "posted": "2026-12-15T05:45:01+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "購物",
+   "tags": [
+    "momo"
+   ]
+  },
+  {
+   "id": "fb46805017c7",
+   "platform": "OzBargain",
+   "default_category": "綜合",
+   "region": "澳洲",
+   "title": "Home Loan Refinance (Min. Loan $250,000) – 30% Broker Commission Cashback (Upfront + Every Year) @ Finance for Tomorrow",
+   "url": "https://www.ozbargain.com.au/node/989037",
+   "posted": "2026-12-15T05:35:44+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "綜合",
+   "tags": []
+  },
+  {
+   "id": "8aa004a9450f",
+   "platform": "Slickdeals 熱門",
+   "default_category": "綜合",
+   "region": "美國",
+   "title": "Victoria's Secret: 40% off \"Everything\", 7/$35 Panties + more",
+   "url": "https://slickdeals.net/f/20534505-victoria-s-secret-40-off-everything-7-35-panties-more?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+   "posted": "2026-12-15T05:34:23+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "綜合",
+   "tags": []
+  },
+  {
+   "id": "23c7994d3807",
+   "platform": "PTT 省錢板",
+   "default_category": "綜合",
+   "region": "台灣",
+   "title": "[新聞] 宇奈鰻魚飯買一送一、蒲燒霜淇淋39元！「",
+   "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1797312637.A.632.html",
+   "posted": "2026-12-15T05:30:37+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "綜合",
+   "tags": []
+  },
+  {
+   "id": "22b2b6ac904d",
+   "platform": "OzBargain",
+   "default_category": "綜合",
+   "region": "澳洲",
+   "title": "Soundcore A40 Noise Cancelling Earphones $69.99 (RRP $129.99) Delivered @ AnkerDirect AU Amazon",
+   "url": "https://www.ozbargain.com.au/node/989033",
+   "posted": "2026-12-15T05:29:38+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "購物",
+   "tags": [
+    "Amazon"
+   ]
+  },
+  {
+   "id": "41a968bd981d",
+   "platform": "OzBargain",
+   "default_category": "綜合",
+   "region": "澳洲",
+   "title": "The Lucas Sparkling Brut Cuvee NV $99/Dozen Delivered @ Skye Cellars",
+   "url": "https://www.ozbargain.com.au/node/989032",
+   "posted": "2026-12-15T05:28:50+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "綜合",
+   "tags": []
+  },
+  {
+   "id": "ed53e42aee13",
+   "platform": "OzBargain",
+   "default_category": "綜合",
+   "region": "澳洲",
+   "title": "Belkin BoostCharge Portable USB-C Apple Watch Charger $29.99 (RRP $69.95) + Delivery ($0 Prime/$59 Spend) @ Amazon AU",
+   "url": "https://www.ozbargain.com.au/node/989031",
+   "posted": "2026-12-15T05:24:18+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "3C家電",
+   "tags": [
+    "Belkin",
+    "Apple Watch",
+    "Amazon",
+    "Apple"
+   ]
+  },
+  {
+   "id": "541b9d46081e",
+   "platform": "Cool3c",
+   "default_category": "3C家電",
+   "region": "台灣",
+   "title": "NFC版小米Redmi Watch 6新機特價2659元 2.07吋AMOLED螢幕、續航力24天、支援水下心率",
+   "url": "https://www.cool3c.com/article/254882",
+   "posted": "2026-12-15T05:18:00+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "3C家電",
+   "tags": [
+    "小米"
+   ]
+  },
+  {
+   "id": "c22f6456b092",
+   "platform": "Slickdeals 熱門",
+   "default_category": "綜合",
+   "region": "美國",
+   "title": "6-Pack 12-Oz V8 Splash Tropical Blend Flavored Beverage $2.15 w/ S&S + Free Shipping w/ Prime or on $35+",
+   "url": "https://slickdeals.net/f/20534388-6-pack-12-oz-v8-splash-tropical-blend-flavored-beverage-2-15-w-s-s-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+   "posted": "2026-12-15T05:07:23+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "綜合",
+   "tags": []
+  },
+  {
+   "id": "dcab7b1fa619",
+   "platform": "PTT 省錢板",
+   "default_category": "綜合",
+   "region": "台灣",
+   "title": "[情報] 肯德基紙包雞套餐買一送一",
+   "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1797309122.A.6BC.html",
+   "posted": "2026-12-15T04:32:02+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "餐飲外送",
+   "tags": [
+    "肯德基"
+   ]
+  },
+  {
+   "id": "24fbbe805fd4",
+   "platform": "Nintendo Life",
+   "default_category": "遊戲",
+   "region": "全球",
+   "title": "Capcom Gifts Onimusha: Way Of The Sword Players Free Outfit And Items",
+   "url": "https://www.nintendolife.com/news/2026/12/capcom-gifts-onimusha-way-of-the-sword-players-free-outfit-and-items",
+   "posted": "2026-12-15T04:30:00+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "遊戲",
+   "tags": [
+    "Capcom"
+   ]
+  },
+  {
+   "id": "2964bab7325c",
+   "platform": "Slickdeals 熱門",
+   "default_category": "綜合",
+   "region": "美國",
+   "title": "18-Oz Aveeno Stress Relief Body Wash (Lavender) $4.01 w/ S&S + Free Shipping w/ Prime or on $35+",
+   "url": "https://slickdeals.net/f/20534178-18-oz-aveeno-stress-relief-body-wash-lavender-4-01-w-s-s-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+   "posted": "2026-12-15T03:48:44+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "綜合",
+   "tags": []
+  },
+  {
+   "id": "9c3ced4a1947",
+   "platform": "9to5Toys",
+   "default_category": "3C家電",
+   "region": "美國",
+   "title": "Anker’s Holiday Sale now live for last-minute gifts: Deals on smart chargers, Qi2 power banks, and more from just $10",
+   "url": "https://9to5toys.com/2026/12/14/anker-holiday-sale-now-live-for-last-minute-gifts-deals-from-just-10/",
+   "posted": "2026-12-15T03:28:00+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "3C家電",
+   "tags": [
+    "Anker"
+   ]
+  },
+  {
+   "id": "41b3986d10b0",
+   "platform": "PTT 電腦購物板",
+   "default_category": "3C家電",
+   "region": "台灣",
+   "title": "[情報] 微軟將傳統BIOS列為棄用功能",
+   "url": "https://www.ptt.cc/bbs/PC_Shopping/M.1797303995.A.B90.html",
+   "posted": "2026-12-15T03:06:35+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "3C家電",
+   "tags": []
+  },
+  {
+   "id": "57e453c8149a",
+   "platform": "PTT 省錢板",
+   "default_category": "綜合",
+   "region": "台灣",
+   "title": "Re: [情報] 台北捷運go 公館水園區聖誕拿點跟2元門票",
+   "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1797301894.A.BEB.html",
+   "posted": "2026-12-15T02:31:34+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "旅遊交通",
+   "tags": [
+    "捷運"
+   ]
+  },
+  {
+   "id": "06db4efd9c13",
+   "platform": "電腦王阿達",
+   "default_category": "3C家電",
+   "region": "台灣",
+   "title": "Google 也出手了！全新 Gemini Agent 常駐型 AI 助理登場，還能免費使用",
+   "url": "https://www.kocpc.com.tw/archives/707271",
+   "posted": "2026-12-15T02:22:40+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "軟體訂閱",
+   "tags": [
+    "Gemini"
+   ]
+  },
+  {
+   "id": "e58e330f87c4",
+   "platform": "Slickdeals 免費",
+   "default_category": "綜合",
+   "region": "美國",
+   "title": "FREE SAMPLE — Shower Steamer Dust (Merrakesh Market) Free Shipping",
+   "url": "https://slickdeals.net/f/20533791-free-sample-shower-steamer-dust-merrakesh-market-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2",
+   "posted": "2026-12-15T02:17:19+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "綜合",
+   "tags": []
+  },
+  {
+   "id": "8d34871712d6",
+   "platform": "PTT 電腦購物板",
+   "default_category": "3C家電",
+   "region": "台灣",
+   "title": "[情報] 藍寶：有需要AMD卡趕快買，會更貴",
+   "url": "https://www.ptt.cc/bbs/PC_Shopping/M.1797299820.A.887.html",
+   "posted": "2026-12-15T01:57:00+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "3C家電",
+   "tags": [
+    "AMD"
+   ]
+  },
+  {
+   "id": "deae8d364032",
+   "platform": "PTT 省錢板",
+   "default_category": "綜合",
+   "region": "台灣",
+   "title": "[情報] iCloud+訂閱者免費擁有Apple TV、Apple A",
+   "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1797298401.A.830.html",
+   "posted": "2026-12-15T01:33:21+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "串流影音",
+   "tags": [
+    "Apple TV",
+    "iCloud",
+    "Apple"
+   ]
+  },
+  {
+   "id": "7972450d6d8d",
+   "platform": "Push Square",
+   "default_category": "遊戲",
+   "region": "全球",
+   "title": "PS Plus Premium's Ratchet & Clank Re-Release Has a PS5 Platinum",
+   "url": "https://www.pushsquare.com/news/2026/12/ps-plus-premiums-ratchet-and-clank-re-release-has-a-ps5-platinum",
+   "posted": "2026-12-15T01:30:00+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "遊戲",
+   "tags": [
+    "PS5",
+    "PS Plus"
+   ]
+  },
+  {
+   "id": "5cb84a03b5af",
+   "platform": "PTT Switch 板",
+   "default_category": "遊戲",
+   "region": "台灣",
+   "title": "[心得] 絲之歌 免費DLC Sea of Sorrows",
+   "url": "https://www.ptt.cc/bbs/NSwitch/M.1797297204.A.CE6.html",
+   "posted": "2026-12-15T01:13:24+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "遊戲",
+   "tags": []
+  },
+  {
+   "id": "bff0956f6e57",
+   "platform": "9to5Toys",
+   "default_category": "3C家電",
+   "region": "美國",
+   "title": "Dyson’s V11 Origin cordless vacuum kit gets $180 Xmas savings at $450, more vacuums + air purifiers up to 39% off",
+   "url": "https://9to5toys.com/2026/12/14/dysons-v11-origin-cordless-vacuum-xmas-more/",
+   "posted": "2026-12-14T22:54:59+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "3C家電",
+   "tags": [
+    "Dyson"
+   ]
+  },
+  {
+   "id": "f3c77bc4826a",
+   "platform": "Tom's Guide Deals",
+   "default_category": "3C家電",
+   "region": "全球",
+   "title": "47 best Christmas deals you can get by December 24",
+   "url": "https://www.tomsguide.com/sales-events/best-christmas-deals-that-arrive-by-december-24-2026",
+   "posted": "2026-12-14T22:26:43+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "3C家電",
+   "tags": []
+  },
+  {
+   "id": "0ac9b55b6b09",
+   "platform": "9to5Toys",
+   "default_category": "3C家電",
+   "region": "美國",
+   "title": "Upgrade your PC with this $34  Microsoft Office and Windows 11 bundle (Reg. $419)",
+   "url": "https://9to5toys.com/2026/12/14/upgrade-your-pc-with-this-34-microsoft-office-and-windows-11-bundle-reg-419/",
+   "posted": "2026-12-14T22:10:18+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "軟體訂閱",
+   "tags": [
+    "Microsoft Office"
+   ]
+  },
+  {
+   "id": "72d668e99b18",
+   "platform": "9to5Toys",
+   "default_category": "3C家電",
+   "region": "美國",
+   "title": "Get Microsoft Visio Pro for life at $39 ($580 value)",
+   "url": "https://9to5toys.com/2026/12/14/get-microsoft-visio-pro-for-life-at-39-580-value/",
+   "posted": "2026-12-14T22:09:19+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "3C家電",
+   "tags": []
+  },
+  {
+   "id": "cb744c4574fe",
+   "platform": "9to5Toys",
+   "default_category": "3C家電",
+   "region": "美國",
+   "title": "Ninja up to 40% off: Flip 8-in-1 countertop oven assists with holiday dinners at $150 ($100 off), more from $40",
+   "url": "https://9to5toys.com/2026/12/14/ninja-appliances-flip-8-in-1-countertop-oven/",
+   "posted": "2026-12-14T21:59:42+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "3C家電",
+   "tags": []
+  },
+  {
+   "id": "4b20a191f02d",
+   "platform": "9to5Toys",
+   "default_category": "3C家電",
+   "region": "美國",
+   "title": "adidas Holiday Gifting sale takes up to 50% off best sellers (Deals from $18)",
+   "url": "https://9to5toys.com/2026/12/14/adidas-clothing-and-shoe-collection/",
+   "posted": "2026-12-14T21:55:16+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "百貨服飾美妝",
+   "tags": [
+    "Adidas"
+   ]
+  },
+  {
+   "id": "b04c80e7386c",
+   "platform": "9to5Toys",
+   "default_category": "3C家電",
+   "region": "美國",
+   "title": "Nothing’s Headphone (a) hits $109 Amazon low – one of the best in the price range at 45% off",
+   "url": "https://9to5toys.com/2026/12/14/nothings-headphone-a-hits-109-amazon-low-one-of-the-best-in-the-price-range-at-45-off/",
+   "posted": "2026-12-14T21:46:42+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "購物",
+   "tags": [
+    "Amazon"
+   ]
+  },
+  {
+   "id": "c32b9d23a5ed",
+   "platform": "9to5Toys",
+   "default_category": "3C家電",
+   "region": "美國",
+   "title": "Loads of rare deals on official Apple Watch bands for the holidays: Alpine, Trail, Ocean, Sport, more",
+   "url": "https://9to5toys.com/2026/12/14/rare-deals-official-apple-watch-bands-holidays/",
+   "posted": "2026-12-14T21:18:03+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "3C家電",
+   "tags": [
+    "Apple Watch",
+    "Apple"
+   ]
+  },
+  {
+   "id": "75b6bf699f89",
+   "platform": "9to5Toys",
+   "default_category": "3C家電",
+   "region": "美國",
+   "title": "Score 2x 400W solar panels with EcoFlow’s new TITAN Classic 5,018Wh power station at $3,419 ($1,278 off), more",
+   "url": "https://9to5toys.com/2026/12/14/ecoflow-titan-classic-5018wh-power-station-with-400w-solar-panels/",
+   "posted": "2026-12-14T21:08:10+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "3C家電",
+   "tags": []
+  },
+  {
+   "id": "f4ae40de4169",
+   "platform": "9to5Toys",
+   "default_category": "3C家電",
+   "region": "美國",
+   "title": "Nike sale: Score an extra 25% off hundreds of styles with this code (Up to 40% off)",
+   "url": "https://9to5toys.com/2026/12/14/nike-mens-apparel-and-footwear-deals/",
+   "posted": "2026-12-14T20:35:37+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "百貨服飾美妝",
+   "tags": [
+    "Nike"
+   ]
+  },
+  {
+   "id": "12cd28aa3a6e",
+   "platform": "9to5Toys",
+   "default_category": "3C家電",
+   "region": "美國",
+   "title": "Amazon re-stocks Apple Watch Series 12 with holiday delivery at $90 off",
+   "url": "https://9to5toys.com/2026/12/14/amazon-re-stock-apple-watch-series-12-holiday-shipping/",
+   "posted": "2026-12-14T20:21:19+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "3C家電",
+   "tags": [
+    "Apple Watch",
+    "Amazon",
+    "Apple"
+   ]
+  },
+  {
+   "id": "a6a624b35c35",
+   "platform": "9to5Toys",
+   "default_category": "3C家電",
+   "region": "美國",
+   "title": "Monday’s Android app deals and freebies: Balatro, SENTINEL 519, Branch Line, more",
+   "url": "https://9to5toys.com/2026/12/14/todays-highlight-google-play-deals-61/",
+   "posted": "2026-12-14T19:03:18+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "3C家電",
+   "tags": []
+  },
+  {
+   "id": "f357960f1145",
+   "platform": "9to5Toys",
+   "default_category": "3C家電",
+   "region": "美國",
+   "title": "Baseus’ latest Spacemate RD1 Plus 14-in-1 dock with built-in 140W GaN charging hits new all-time low at $135 (Save $125)",
+   "url": "https://9to5toys.com/2026/12/14/baseus-spacemate-rd1-plus-14-in-1-dock-all-time-low/",
+   "posted": "2026-12-14T19:03:16+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "3C家電",
+   "tags": []
+  },
+  {
+   "id": "bc25ec1abf26",
+   "platform": "9to5Toys",
+   "default_category": "3C家電",
+   "region": "美國",
+   "title": "Complete series Apple TV deals up to 67% off: Curb, Boardwalk Empire, Friends, Game of Thrones, more",
+   "url": "https://9to5toys.com/2026/12/14/apple-tv-movie-deals-growing-pains-the-complete-series/",
+   "posted": "2026-12-14T18:48:09+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "串流影音",
+   "tags": [
+    "Apple TV",
+    "Apple"
+   ]
+  },
+  {
+   "id": "4cb33b1bfd74",
+   "platform": "Slickdeals 熱門",
+   "default_category": "綜合",
+   "region": "美國",
+   "title": "AKG N9 Hybrid Wireless Over-Ear Bluetooth Headphones w/ Adaptive Noise Cancelling $199.99 + Free Shipping",
+   "url": "https://slickdeals.net/f/20531580-akg-n9-hybrid-wireless-over-ear-bluetooth-headphones-w-adaptive-noise-cancelling-199-99-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+   "posted": "2026-12-14T18:31:59+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "綜合",
+   "tags": []
+  },
+  {
+   "id": "e4a52ea8a1b4",
+   "platform": "9to5Toys",
+   "default_category": "3C家電",
+   "region": "美國",
+   "title": "Nomad’s new HyperGlow Apple Watch Sport Band shines 3x brighter than ever before",
+   "url": "https://9to5toys.com/2026/12/14/nomad-new-hyperglow-apple-watch-sport-band-3x-brigher/",
+   "posted": "2026-12-14T18:25:31+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "3C家電",
+   "tags": [
+    "Apple Watch",
+    "Apple"
+   ]
+  },
+  {
+   "id": "755cc8b16ff0",
+   "platform": "Slickdeals 熱門",
+   "default_category": "綜合",
+   "region": "美國",
+   "title": "Used Condition: Creality CFS Filament System (K2 Plus/Pro Multicolor 3D Printer) $146.39",
+   "url": "https://slickdeals.net/f/20531499-used-condition-creality-cfs-filament-system-k2-plus-pro-multicolor-3d-printer-146-39?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+   "posted": "2026-12-14T18:14:18+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "綜合",
+   "tags": []
+  },
+  {
+   "id": "bed0332e9ecf",
+   "platform": "9to5Toys",
+   "default_category": "3C家電",
+   "region": "美國",
+   "title": "Gift One Piece fans this LEGO figure of Tony Tony Chopper for Christmas while down at its $40 low",
+   "url": "https://9to5toys.com/2026/12/14/lego-one-piece-75643-chopper/",
+   "posted": "2026-12-14T18:00:52+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "3C家電",
+   "tags": []
+  },
+  {
+   "id": "a4db91179225",
+   "platform": "Tom's Guide Deals",
+   "default_category": "3C家電",
+   "region": "全球",
+   "title": "Nintendo Switch 2 deals: The Switch 2 + Sports Resort bundle is $30 off, plus get up to 50% off games and accessories",
+   "url": "https://www.tomsguide.com/gaming/nintendo/nintendo-switch-2-deals-the-switch-2-sports-resort-bundle-is-usd30-off-plus-get-up-to-50-percent-off-games-and-accessories",
+   "posted": "2026-12-14T17:52:59+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "遊戲",
+   "tags": [
+    "Nintendo",
+    "Nintendo Switch",
+    "Switch 2"
+   ]
+  },
+  {
+   "id": "34280a4347fd",
+   "platform": "9to5Toys",
+   "default_category": "3C家電",
+   "region": "美國",
+   "title": "Don’t miss LG’s 39-inch 5K2K WUHD 330Hz dual-mode OLED gaming monitor while it’s a whopping $800 off",
+   "url": "https://9to5toys.com/2026/12/14/lg-39-inch-5k2k-330hz-dual-mode-oled-gaming-monitor-800-off/",
+   "posted": "2026-12-14T17:51:34+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "3C家電",
+   "tags": [
+    "LG"
+   ]
+  },
+  {
+   "id": "a9939172dac8",
+   "platform": "GamerPower 限免",
+   "default_category": "遊戲",
+   "region": "全球",
+   "title": "限免：Bunnyhop (Epic Games) Giveaway，原價 $4.99",
+   "url": "https://www.gamerpower.com/open/bunnyhop-epic-games-giveaway",
+   "posted": "2026-12-14T17:50:51+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "遊戲",
+   "tags": [
+    "Epic"
+   ]
+  },
+  {
+   "id": "a23263fc46f7",
+   "platform": "TechRadar Deals",
+   "default_category": "3C家電",
+   "region": "全球",
+   "title": "Samsung's 2TB 9100 Pro SSD gets a jaw-dropping $300 price cut",
+   "url": "https://www.techradar.com/pro/i-couldnt-believe-my-eyes-when-i-spotted-this-deal-samsungs-superfast-2tb-9100-pro-ssd-is-usd300-off",
+   "posted": "2026-12-14T17:31:03+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "3C家電",
+   "tags": [
+    "Samsung"
+   ]
+  },
+  {
+   "id": "fb56d57ea88c",
+   "platform": "9to5Toys",
+   "default_category": "3C家電",
+   "region": "美國",
+   "title": "Three days remain: Monarc’s Tracer + Marker smart e-bikes arrive before Xmas at all-time lows (Up to $679 off)",
+   "url": "https://9to5toys.com/2026/12/14/monarch-tracer-marker-smart-e-bikes-christmas/",
+   "posted": "2026-12-14T17:29:07+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "3C家電",
+   "tags": []
+  },
+  {
+   "id": "4b621dc6f675",
+   "platform": "9to5Toys",
+   "default_category": "3C家電",
+   "region": "美國",
+   "title": "Most affordable M5 MacBook Air back down at $999 Black Friday price ($300 off)",
+   "url": "https://9to5toys.com/2026/12/14/most-affordable-m5-macbook-air-back-down-at-999-black-friday-price-300-off/",
+   "posted": "2026-12-14T17:13:12+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "3C家電",
+   "tags": [
+    "MacBook",
+    "Black Friday"
+   ]
+  },
+  {
+   "id": "cd2bd7ac0a06",
+   "platform": "PTT 省錢板",
+   "default_category": "綜合",
+   "region": "台灣",
+   "title": "[情報] 永和 雞排30/45",
+   "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1797267905.A.07F.html",
+   "posted": "2026-12-14T17:05:05+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "綜合",
+   "tags": []
+  },
+  {
+   "id": "714bab3a37e1",
+   "platform": "9to5Toys",
+   "default_category": "3C家電",
+   "region": "美國",
+   "title": "Monday’s iOS app deals and freebies: Monster’s Expedition, Balatro, LEGO Bricktales, more",
+   "url": "https://9to5toys.com/2026/12/14/monday-ios-app-deals-free-2/",
+   "posted": "2026-12-14T16:53:22+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "3C家電",
+   "tags": []
+  },
+  {
+   "id": "0ed8d7a6bff5",
+   "platform": "TechRadar Deals",
+   "default_category": "3C家電",
+   "region": "全球",
+   "title": "Best Buy's holiday sale ends Friday — 13 best last-minute deals on headphones, laptops, TVs, appliances, and gift ideas",
+   "url": "https://www.techradar.com/seasonal-sales/best-buys-holiday-sale-ends-friday-13-best-last-minute-deals-on-headphones-laptops-tvs-appliances-and-gift-ideas",
+   "posted": "2026-12-14T16:50:46+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "3C家電",
+   "tags": [
+    "Best Buy"
+   ]
+  },
+  {
+   "id": "71c3f4db609d",
+   "platform": "Slickdeals 熱門",
+   "default_category": "綜合",
+   "region": "美國",
+   "title": "$22.94 AMZ Smith & Wesson Extreme Ops SWFR2S - Tanto Serrated Black Folding Knife",
+   "url": "https://slickdeals.net/f/20530920-22-94-amz-smith-wesson-extreme-ops-swfr2s-tanto-serrated-black-folding-knife?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+   "posted": "2026-12-14T16:49:17+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "綜合",
+   "tags": []
+  },
+  {
+   "id": "4b7af5b6156b",
+   "platform": "9to5Toys",
+   "default_category": "3C家電",
+   "region": "美國",
+   "title": "Samsung’s 512GB P9 Switch 2 Express microSD card hits lowest since price hikes at $90",
+   "url": "https://9to5toys.com/2026/12/14/samsung-512gb-p9-switch-2-express-microsd-card-lowest-since-hikes/",
+   "posted": "2026-12-14T16:48:52+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "遊戲",
+   "tags": [
+    "Switch 2",
+    "Samsung"
+   ]
+  },
+  {
+   "id": "86bf2947ae83",
+   "platform": "9to5Toys",
+   "default_category": "3C家電",
+   "region": "美國",
+   "title": "Let Aiper’s IrriSense 2 multi-zone system step up your irrigation game while down at $387",
+   "url": "https://9to5toys.com/2026/12/14/aiper-irrisense-2-multi-zone-smart-irrigation-system-387/",
+   "posted": "2026-12-14T16:43:01+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "3C家電",
+   "tags": []
+  },
+  {
+   "id": "5a806829ad6c",
+   "platform": "TechRadar Deals",
+   "default_category": "3C家電",
+   "region": "全球",
+   "title": "32GB V-Color Manta XSky DDR5 RAM is $160 off with this special coupon code",
+   "url": "https://www.techradar.com/pro/get-an-extra-usd130-off-the-already-discounted-32gb-v-color-manta-xsky-ddr5-memory-kit-when-you-use-this-code-at-checkout",
+   "posted": "2026-12-14T16:20:34+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "3C家電",
+   "tags": []
+  },
+  {
+   "id": "22bc6777ff9b",
+   "platform": "9to5Toys",
+   "default_category": "3C家電",
+   "region": "美國",
+   "title": "New Beats 360 modular ANC headphones drop back to Black Friday all-time low at $100 off",
+   "url": "https://9to5toys.com/2026/12/14/new-beats-360-headphones-lowest-price-ever/",
+   "posted": "2026-12-14T16:13:00+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "購物",
+   "tags": [
+    "Black Friday"
+   ]
+  },
+  {
+   "id": "9e7f28aed2ba",
+   "platform": "9to5Toys",
+   "default_category": "3C家電",
+   "region": "美國",
+   "title": "EVs gain up to 70 miles per hour charging from Autel’s MaxiCharger AC Pro and it’s back at a $909 low ($390 off)",
+   "url": "https://9to5toys.com/2026/12/14/autel-maxicharger-ac-pro-80a-ev-charger/",
+   "posted": "2026-12-14T16:05:54+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "3C家電",
+   "tags": []
+  },
+  {
+   "id": "af4d06a00802",
+   "platform": "9to5Toys",
+   "default_category": "3C家電",
+   "region": "美國",
+   "title": "Best Buy launches giant gift sale event up to 50% off: Apple, Galaxy Fold 8 $400 off, TVs, games, more",
+   "url": "https://9to5toys.com/2026/12/14/best-buy-launches-gift-sale-holiday/",
+   "posted": "2026-12-14T15:51:00+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "3C家電",
+   "tags": [
+    "Best Buy",
+    "Apple"
+   ]
+  },
+  {
+   "id": "42be3bec5e7f",
+   "platform": "9to5Toys",
+   "default_category": "3C家電",
+   "region": "美國",
+   "title": "Galaxy Watch Ultra 2 holiday deals now live: $70 off + $100 store credit, or up to $192 off",
+   "url": "https://9to5toys.com/2026/12/14/galaxy-watch-ultra-2-holiday-deals/",
+   "posted": "2026-12-14T15:46:05+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "3C家電",
+   "tags": []
+  },
+  {
+   "id": "9c93255a61e7",
+   "platform": "9to5Toys",
+   "default_category": "3C家電",
+   "region": "美國",
+   "title": "Apple Watch SE 3 back at Black Friday all-time low: Score a current-gen Apple wearable from just $179",
+   "url": "https://9to5toys.com/2026/12/14/apple-watch-se-3-best-price/",
+   "posted": "2026-12-14T15:46:00+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "3C家電",
+   "tags": [
+    "Apple Watch",
+    "Apple",
+    "Black Friday"
+   ]
+  },
+  {
+   "id": "a176c28f6823",
+   "platform": "9to5Toys",
+   "default_category": "3C家電",
+   "region": "美國",
+   "title": "EcoFlow flash sale drops Smart Duel Fuel Generator 3000 to second-best $655, power station deals from $869",
+   "url": "https://9to5toys.com/2026/12/14/ecoflow-flash-sale-smart-duel-fuel-generator-3000/",
+   "posted": "2026-12-14T15:30:07+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "3C家電",
+   "tags": []
+  },
+  {
+   "id": "0bcc2429ab22",
+   "platform": "Slickdeals 熱門",
+   "default_category": "綜合",
+   "region": "美國",
+   "title": "Suncast 175-Ft Slide Trak Resin Hose Reel Hideaway (Mocha Brown) $59 + Free Shipping",
+   "url": "https://slickdeals.net/f/20530278-suncast-175-ft-slide-trak-resin-hose-reel-hideaway-mocha-brown-59-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+   "posted": "2026-12-14T15:04:46+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "綜合",
+   "tags": []
+  },
+  {
+   "id": "d98842dbffde",
+   "platform": "9to5Toys",
+   "default_category": "3C家電",
+   "region": "美國",
+   "title": "Logitech Wave Keys wireless ergonomic keyboard with cushioned palm rest just hit a new all-time low at $50",
+   "url": "https://9to5toys.com/2026/12/14/logitech-wave-keys-wireless-ergonomic-keyboard-palm-rest-new-all-time-low/",
+   "posted": "2026-12-14T14:35:22+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "3C家電",
+   "tags": [
+    "Logitech"
+   ]
+  },
+  {
+   "id": "7552e7301692",
+   "platform": "Slickdeals 熱門",
+   "default_category": "綜合",
+   "region": "美國",
+   "title": "GRACE KARIN Floral Wedding Guest Dress $17.99",
+   "url": "https://slickdeals.net/f/20529774-grace-karin-floral-wedding-guest-dress-17-99?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+   "posted": "2026-12-14T13:57:44+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "綜合",
+   "tags": []
+  },
+  {
+   "id": "ddc1b5f43496",
+   "platform": "9to5Toys",
+   "default_category": "3C家電",
+   "region": "美國",
+   "title": "BACKBONE Pro XBOX Edition USB-C iPhone/Android gaming controller hits one of its lowest prices at $150",
+   "url": "https://9to5toys.com/2026/12/14/backbone-pro-xbox-edition-gaming-controller-lowest-prices/",
+   "posted": "2026-12-14T13:38:41+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "遊戲",
+   "tags": [
+    "Xbox",
+    "iPhone"
+   ]
+  },
+  {
+   "id": "6929a2e29493",
+   "platform": "TechRadar Deals",
+   "default_category": "3C家電",
+   "region": "全球",
+   "title": "ERVPES E1 Pro mini PC undercuts an 8GB Raspberry Pi kit at under $180 and comes with Windows 11 Pro",
+   "url": "https://www.techradar.com/pro/faster-than-a-raspberry-pi-this-usd179-90-ervpes-e1-pro-mini-pc-packs-8gb-of-ram-a-256gb-ssd-and-windows-11-pro",
+   "posted": "2026-12-14T13:33:52+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "3C家電",
+   "tags": []
+  },
   {
    "id": "afb17d095ed0",
    "platform": "Steam 特價",
@@ -1595,6 +4068,20 @@
    "first_seen": "2026-12-14T12:58:51+00:00",
    "category": "3C家電",
    "tags": []
+  },
+  {
+   "id": "068dbeb7adf9",
+   "platform": "GamerPower 限免",
+   "default_category": "遊戲",
+   "region": "全球",
+   "title": "限免：Letter Quest: Grimm's Journey Remastered Steam Key Giveaway，原價 $6.99",
+   "url": "https://www.gamerpower.com/open/letter-quest-grimm-s-journey-remastered-steam-key-giveaway",
+   "posted": "2026-12-14T09:06:46+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "遊戲",
+   "tags": [
+    "Steam"
+   ]
   },
   {
    "id": "6a6d5ab66218",
@@ -3014,6 +5501,18 @@
    "url": "https://slickdeals.net/f/20525853-6-pack-huggies-skin-essentials-unscented-baby-wipes-336-count-total-8-w-s-s-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2",
    "posted": "2026-12-13T18:03:37+00:00",
    "first_seen": "2026-12-13T21:02:08+00:00",
+   "category": "綜合",
+   "tags": []
+  },
+  {
+   "id": "b39ff83c06ea",
+   "platform": "Slickdeals 熱門",
+   "default_category": "綜合",
+   "region": "美國",
+   "title": "Melissa & Doug Caterpillar Wooden Xylophone Musical Toy Set $7.07 + Free Shipping w/ Prime or on $35+",
+   "url": "https://slickdeals.net/f/20525841-melissa-doug-caterpillar-wooden-xylophone-musical-toy-set-7-07-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+   "posted": "2026-12-13T18:00:25+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
    "category": "綜合",
    "tags": []
   },
@@ -5171,6 +7670,21 @@
    "tags": []
   },
   {
+   "id": "435ed22df29f",
+   "platform": "Slickdeals 熱門",
+   "default_category": "綜合",
+   "region": "美國",
+   "title": "Amazon Offer:Sonos Arc Ultra soundbar + Sub 4 subwoofer + Era 300 Speakers (Pair)",
+   "url": "https://slickdeals.net/f/20523000-amazon-offer-sonos-arc-ultra-soundbar-sub-4-subwoofer-era-300-speakers-pair?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+   "posted": "2026-12-13T01:08:10+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "3C家電",
+   "tags": [
+    "Sonos",
+    "Amazon"
+   ]
+  },
+  {
    "id": "272dea290fd2",
    "platform": "Slickdeals 熱門",
    "default_category": "綜合",
@@ -6991,6 +9505,18 @@
    "posted": "2026-12-12T04:43:58+00:00",
    "first_seen": "2026-12-12T13:59:33+00:00",
    "category": "3C家電",
+   "tags": []
+  },
+  {
+   "id": "099130206fb1",
+   "platform": "Slickdeals 熱門",
+   "default_category": "綜合",
+   "region": "美國",
+   "title": "Tramontina 12-Piece Tri-Ply Clad Stainless Steel Cookware Set",
+   "url": "https://slickdeals.net/f/20519883-tramontina-12-piece-tri-ply-clad-stainless-steel-cookware-set?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+   "posted": "2026-12-12T04:40:16+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "綜合",
    "tags": []
   },
   {
@@ -10142,6 +12668,20 @@
    "tags": []
   },
   {
+   "id": "006301632538",
+   "platform": "Slickdeals 熱門",
+   "default_category": "綜合",
+   "region": "美國",
+   "title": "Lancaster Dining Table Collection ( 9 Piece Set)  $1649.99 Free Shipping Costco.com",
+   "url": "https://slickdeals.net/f/20514141-lancaster-dining-table-collection-9-piece-set-1649-99-free-shipping-costco-com?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+   "posted": "2026-12-11T07:21:44+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "超商量販",
+   "tags": [
+    "Costco"
+   ]
+  },
+  {
    "id": "78904dbf2aa0",
    "platform": "PTT 省錢板",
    "default_category": "綜合",
@@ -11123,6 +13663,18 @@
    "tags": []
   },
   {
+   "id": "e0310ce0126c",
+   "platform": "Slickdeals 熱門",
+   "default_category": "綜合",
+   "region": "美國",
+   "title": "32 Degrees Men's Commuter Tech Fleece-Lined Shirt Jacket $24.99",
+   "url": "https://slickdeals.net/f/20513400-32-degrees-men-s-commuter-tech-fleece-lined-shirt-jacket-24-99?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+   "posted": "2026-12-11T03:53:32+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "綜合",
+   "tags": []
+  },
+  {
    "id": "f2d9f99316e0",
    "platform": "Cool3c",
    "default_category": "3C家電",
@@ -11805,6 +14357,18 @@
    "tags": []
   },
   {
+   "id": "72be13966bd3",
+   "platform": "Slickdeals 熱門",
+   "default_category": "綜合",
+   "region": "美國",
+   "title": "0.5-Oz McCormick Celery Flakes $2.65 w/ S&S + Free Shipping w/ Prime or on $35+",
+   "url": "https://slickdeals.net/f/20512749-0-5-oz-mccormick-celery-flakes-2-65-w-s-s-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+   "posted": "2026-12-11T01:28:34+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "綜合",
+   "tags": []
+  },
+  {
    "id": "62c056d42db9",
    "platform": "Dealabs",
    "default_category": "綜合",
@@ -12343,6 +14907,18 @@
    ]
   },
   {
+   "id": "7dc88c211f9c",
+   "platform": "Slickdeals 熱門",
+   "default_category": "綜合",
+   "region": "美國",
+   "title": "32-Count Apluses Kids' Magnetic Building Blocks (Macaron Colors) $9.90 + Free Shipping w/ Prime or on $35+",
+   "url": "https://slickdeals.net/f/20512038-32-count-apluses-kids-magnetic-building-blocks-macaron-colors-9-90-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+   "posted": "2026-12-10T21:33:46+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "綜合",
+   "tags": []
+  },
+  {
    "id": "f94b6960b80a",
    "platform": "9to5Toys",
    "default_category": "3C家電",
@@ -12377,6 +14953,18 @@
    "url": "https://slickdeals.net/f/20511837-4-tneltueb-artificial-palm-tree-w-white-planter-woven-basket-19-99-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2",
    "posted": "2026-12-10T20:30:25+00:00",
    "first_seen": "2026-12-13T05:52:10+00:00",
+   "category": "綜合",
+   "tags": []
+  },
+  {
+   "id": "129e872aef2e",
+   "platform": "Slickdeals 熱門",
+   "default_category": "綜合",
+   "region": "美國",
+   "title": "Ivicoer Women's 3/4 Length Sleeve Shirt Polo Top Basic Tees $6.29 AC",
+   "url": "https://slickdeals.net/f/20511810-ivicoer-women-s-3-4-length-sleeve-shirt-polo-top-basic-tees-6-29-ac?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+   "posted": "2026-12-10T20:23:42+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
    "category": "綜合",
    "tags": []
   },
@@ -15205,6 +17793,18 @@
    ]
   },
   {
+   "id": "656d2231098b",
+   "platform": "Slickdeals 熱門",
+   "default_category": "綜合",
+   "region": "美國",
+   "title": "BTFBM Women's Crew Neck Hollow Out Embroidered T Shirt $7.99 + Free shipping w/ Prime or on 35+",
+   "url": "https://slickdeals.net/f/20506194-btfbm-women-s-crew-neck-hollow-out-embroidered-t-shirt-7-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+   "posted": "2026-12-09T20:00:04+00:00",
+   "first_seen": "2026-12-15T11:52:52+00:00",
+   "category": "綜合",
+   "tags": []
+  },
+  {
    "id": "3bb43e7efafe",
    "platform": "Dealabs",
    "default_category": "綜合",
@@ -17103,2605 +19703,6 @@
    "posted": "2026-12-09T13:00:00+00:00",
    "first_seen": "2026-12-09T20:10:13+00:00",
    "category": "遊戲",
-   "tags": []
-  },
-  {
-   "id": "4707b5084255",
-   "platform": "9to5Toys",
-   "default_category": "3C家電",
-   "region": "美國",
-   "title": "Don’t miss Samsung’s Odyssey 49-inch OLED G9 240Hz gaming monitor while it’s $425 off for Holiday Sale",
-   "url": "https://9to5toys.com/2026/12/09/samsung-odyssey-49-inch-oled-g9-240hz-gaming-monitor-425-off/",
-   "posted": "2026-12-09T12:55:00+00:00",
-   "first_seen": "2026-12-09T20:10:13+00:00",
-   "category": "3C家電",
-   "tags": [
-    "Samsung"
-   ]
-  },
-  {
-   "id": "57bfbed4c4b5",
-   "platform": "OzBargain",
-   "default_category": "綜合",
-   "region": "澳洲",
-   "title": "Starseeker E55Pro Coffee Grinder US$155.10 (~A$236.90), A$207.69 with Afterpay AU Stock Shipped @ Starseeker Grinder AliExpress",
-   "url": "https://www.ozbargain.com.au/node/988225",
-   "posted": "2026-12-09T12:51:52+00:00",
-   "first_seen": "2026-12-09T20:10:13+00:00",
-   "category": "信用卡支付",
-   "tags": [
-    "Afterpay",
-    "AliExpress"
-   ]
-  },
-  {
-   "id": "56cbe0fca15e",
-   "platform": "OzBargain",
-   "default_category": "綜合",
-   "region": "澳洲",
-   "title": "[Perks] Tapo C220 $36.80 @ JB Hi-Fi",
-   "url": "https://www.ozbargain.com.au/node/988224",
-   "posted": "2026-12-09T12:51:17+00:00",
-   "first_seen": "2026-12-09T20:10:13+00:00",
-   "category": "綜合",
-   "tags": []
-  },
-  {
-   "id": "ce417ae70ba7",
-   "platform": "9to5Toys",
-   "default_category": "3C家電",
-   "region": "美國",
-   "title": "Back in-stock with holiday delivery: New Silver (RED) AirPods Max 2 at $100 off",
-   "url": "https://9to5toys.com/2026/12/09/apple-brand-new-silver-red-airpods-max-2-deal/",
-   "posted": "2026-12-09T12:50:00+00:00",
-   "first_seen": "2026-12-09T20:10:13+00:00",
-   "category": "3C家電",
-   "tags": [
-    "AirPods"
-   ]
-  },
-  {
-   "id": "c0e482319889",
-   "platform": "9to5Toys",
-   "default_category": "3C家電",
-   "region": "美國",
-   "title": "The only way to score a deal on Apple’s new HomePod mini 2",
-   "url": "https://9to5toys.com/2026/12/09/only-deal-new-homepod-mini-2/",
-   "posted": "2026-12-09T12:44:09+00:00",
-   "first_seen": "2026-12-09T20:10:13+00:00",
-   "category": "購物",
-   "tags": [
-    "Apple"
-   ]
-  },
-  {
-   "id": "6e728ca0b245",
-   "platform": "TechRadar Deals",
-   "default_category": "3C家電",
-   "region": "全球",
-   "title": "Save 14% on MSI's 1TB Spatium M470 Pro PCIe 4.0 SSD",
-   "url": "https://www.techradar.com/pro/running-out-of-storage-on-your-pc-or-laptop-newegg-has-slashed-14-percent-off-msis-1tb-spatium-m470-pro-ssd",
-   "posted": "2026-12-09T12:30:22+00:00",
-   "first_seen": "2026-12-09T20:10:13+00:00",
-   "category": "3C家電",
-   "tags": [
-    "MSI"
-   ]
-  },
-  {
-   "id": "1fd344a97602",
-   "platform": "9to5Toys",
-   "default_category": "3C家電",
-   "region": "美國",
-   "title": "Next-gen Echo Dot speaker with smart home control catches major 50% price drop ahead of the holidays",
-   "url": "https://9to5toys.com/2026/12/09/next-gen-echo-dot-speaker-huge-deal/",
-   "posted": "2026-12-09T12:27:16+00:00",
-   "first_seen": "2026-12-09T20:10:13+00:00",
-   "category": "3C家電",
-   "tags": []
-  },
-  {
-   "id": "667ba03818c7",
-   "platform": "Slickdeals 熱門",
-   "default_category": "綜合",
-   "region": "美國",
-   "title": "Problem Child 1&2 Tantrum Pack - The Franchise Collection [DVD] $5",
-   "url": "https://slickdeals.net/f/20503647-problem-child-1-2-tantrum-pack-the-franchise-collection-dvd-5?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-   "posted": "2026-12-09T12:13:51+00:00",
-   "first_seen": "2026-12-13T05:52:10+00:00",
-   "category": "綜合",
-   "tags": []
-  },
-  {
-   "id": "f42056cead3e",
-   "platform": "OzBargain",
-   "default_category": "綜合",
-   "region": "澳洲",
-   "title": "Long Lasting Vegan Perfume Oil Roll on, $7.99 + $2 Shipping @ Direct from Factory",
-   "url": "https://www.ozbargain.com.au/node/988217",
-   "posted": "2026-12-09T12:12:45+00:00",
-   "first_seen": "2026-12-09T20:10:13+00:00",
-   "category": "綜合",
-   "tags": []
-  },
-  {
-   "id": "613aa7d4d7ab",
-   "platform": "9to5Toys",
-   "default_category": "3C家電",
-   "region": "美國",
-   "title": "Best Buy 24 Days of Deals – Day 9: Beats Studio Pro $170 off, 50-inch 4K TV $160, more",
-   "url": "https://9to5toys.com/2026/12/09/best-buy-24-days-of-deals-day-9-beats-studio-pro-170-off-more/",
-   "posted": "2026-12-09T12:05:56+00:00",
-   "first_seen": "2026-12-09T20:10:13+00:00",
-   "category": "3C家電",
-   "tags": [
-    "Best Buy"
-   ]
-  },
-  {
-   "id": "ddbb713f1da5",
-   "platform": "Tom's Guide Deals",
-   "default_category": "3C家電",
-   "region": "全球",
-   "title": "Apple holiday deals: The AirPods Pro 3 are back to their Black Friday price, plus huge discounts on MacBook and Apple Watch",
-   "url": "https://www.tomsguide.com/sales-events/apple-holiday-deals-the-airpods-pro-3-are-back-to-their-black-friday-price-plus-huge-discounts-on-macbook-and-apple-watch",
-   "posted": "2026-12-09T12:02:14+00:00",
-   "first_seen": "2026-12-09T20:10:13+00:00",
-   "category": "3C家電",
-   "tags": [
-    "MacBook",
-    "AirPods",
-    "Apple Watch",
-    "Apple"
-   ]
-  },
-  {
-   "id": "bb655a127886",
-   "platform": "9to5Toys",
-   "default_category": "3C家電",
-   "region": "美國",
-   "title": "Gorgeous new 46mm Pearl White Ceramic Apple Watch Series 12 hits best price ever today",
-   "url": "https://9to5toys.com/2026/12/09/new-46mm-pearl-white-ceramic-apple-watch-series-12-best-price-ever/",
-   "posted": "2026-12-09T12:00:22+00:00",
-   "first_seen": "2026-12-09T20:10:13+00:00",
-   "category": "3C家電",
-   "tags": [
-    "Apple Watch",
-    "Apple"
-   ]
-  },
-  {
-   "id": "ef4b390319fb",
-   "platform": "OzBargain",
-   "default_category": "綜合",
-   "region": "澳洲",
-   "title": "Sonos Ace Noise Cancelling Headphones $239.15 (StoreCash Sign Up, C&C Only) @ The Good Guys",
-   "url": "https://www.ozbargain.com.au/node/988210",
-   "posted": "2026-12-09T11:49:03+00:00",
-   "first_seen": "2026-12-09T20:10:13+00:00",
-   "category": "3C家電",
-   "tags": [
-    "Sonos"
-   ]
-  },
-  {
-   "id": "bef577a63db8",
-   "platform": "9to5Toys",
-   "default_category": "3C家電",
-   "region": "美國",
-   "title": "Google Pixel 11 devices up to $520 off at Best Buy right now (‘Excellent’ open-box)",
-   "url": "https://9to5toys.com/2026/12/09/google-pixel-11-deal-best-holiday/",
-   "posted": "2026-12-09T11:48:51+00:00",
-   "first_seen": "2026-12-09T20:10:13+00:00",
-   "category": "3C家電",
-   "tags": [
-    "Best Buy",
-    "Google Pixel"
-   ]
-  },
-  {
-   "id": "d8eb45983fd0",
-   "platform": "Nintendo Life",
-   "default_category": "遊戲",
-   "region": "全球",
-   "title": "Warhammer Survivors' First Free Content Update Is Now Live, Here Are All The Details",
-   "url": "https://www.nintendolife.com/news/2026/12/warhammer-survivors-first-free-content-update-is-now-live-here-are-all-the-details",
-   "posted": "2026-12-09T11:30:00+00:00",
-   "first_seen": "2026-12-09T20:10:13+00:00",
-   "category": "遊戲",
-   "tags": []
-  },
-  {
-   "id": "252205d5896b",
-   "platform": "OzBargain",
-   "default_category": "綜合",
-   "region": "澳洲",
-   "title": "Bose Smart Soundbar and Bass Module 500 Bundle $759.30 C&C @ The Good Guys",
-   "url": "https://www.ozbargain.com.au/node/988208",
-   "posted": "2026-12-09T11:25:54+00:00",
-   "first_seen": "2026-12-09T20:10:13+00:00",
-   "category": "3C家電",
-   "tags": [
-    "Bose"
-   ]
-  },
-  {
-   "id": "da4457eb5e3a",
-   "platform": "PTT 電腦購物板",
-   "default_category": "3C家電",
-   "region": "台灣",
-   "title": "[情報] Intel Core Ultra 9 4950K現身GeekbenchA",
-   "url": "https://www.ptt.cc/bbs/PC_Shopping/M.1796815068.A.E90.html",
-   "posted": "2026-12-09T11:17:48+00:00",
-   "first_seen": "2026-12-09T20:10:13+00:00",
-   "category": "3C家電",
-   "tags": [
-    "Intel"
-   ]
-  },
-  {
-   "id": "fddf59fc447a",
-   "platform": "9to5Toys",
-   "default_category": "3C家電",
-   "region": "美國",
-   "title": "Apple Watch Series 12 all-time lows at $100 off starting to sell out, deals from $299",
-   "url": "https://9to5toys.com/2026/12/09/apple-watch-series-12-all-time-low/",
-   "posted": "2026-12-09T11:05:07+00:00",
-   "first_seen": "2026-12-09T20:10:13+00:00",
-   "category": "3C家電",
-   "tags": [
-    "Apple Watch",
-    "Apple"
-   ]
-  },
-  {
-   "id": "be4b69a38164",
-   "platform": "PTT PlayStation 板",
-   "default_category": "遊戲",
-   "region": "台灣",
-   "title": "Fw: [情報] 雷頓教授與蒸汽新世界 發售倒數1日謎題",
-   "url": "https://www.ptt.cc/bbs/PlayStation/M.1796813573.A.A17.html",
-   "posted": "2026-12-09T10:52:53+00:00",
-   "first_seen": "2026-12-09T20:10:13+00:00",
-   "category": "遊戲",
-   "tags": []
-  },
-  {
-   "id": "1f0d701b0054",
-   "platform": "PTT Steam 板",
-   "default_category": "遊戲",
-   "region": "台灣",
-   "title": "Fw: [情報] 雷頓教授與蒸汽新世界 發售倒數1日謎題",
-   "url": "https://www.ptt.cc/bbs/Steam/M.1796813546.A.047.html",
-   "posted": "2026-12-09T10:52:26+00:00",
-   "first_seen": "2026-12-09T20:10:13+00:00",
-   "category": "遊戲",
-   "tags": []
-  },
-  {
-   "id": "df361eca3c37",
-   "platform": "PTT Switch 板",
-   "default_category": "遊戲",
-   "region": "台灣",
-   "title": "Fw: [情報] 雷頓教授與蒸汽新世界 發售倒數1日謎題",
-   "url": "https://www.ptt.cc/bbs/NSwitch/M.1796813519.A.98C.html",
-   "posted": "2026-12-09T10:51:59+00:00",
-   "first_seen": "2026-12-09T20:10:13+00:00",
-   "category": "遊戲",
-   "tags": []
-  },
-  {
-   "id": "909ff482fcbe",
-   "platform": "9to5Toys",
-   "default_category": "3C家電",
-   "region": "美國",
-   "title": "Best Buy’s 24 Days of Deals delivers giant $170 price drop on Beats Studio Pro for today only",
-   "url": "https://9to5toys.com/2026/12/09/best-buy-24-days-deals-price-drop-beats-studio-pro-for/",
-   "posted": "2026-12-09T10:49:19+00:00",
-   "first_seen": "2026-12-09T20:10:13+00:00",
-   "category": "3C家電",
-   "tags": [
-    "Best Buy"
-   ]
-  },
-  {
-   "id": "e3553e2dd148",
-   "platform": "Slickdeals 熱門",
-   "default_category": "綜合",
-   "region": "美國",
-   "title": "1705 Pcs LEGO ONE PIECE Garp's Marine Battleship Building Toys (75646) $143.99 + Free Shipping",
-   "url": "https://slickdeals.net/f/20503353-1705-pcs-lego-one-piece-garp-s-marine-battleship-building-toys-75646-143-99-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-   "posted": "2026-12-09T10:33:09+00:00",
-   "first_seen": "2026-12-12T13:59:33+00:00",
-   "category": "綜合",
-   "tags": []
-  },
-  {
-   "id": "0ff76cf79bfe",
-   "platform": "OzBargain",
-   "default_category": "綜合",
-   "region": "澳洲",
-   "title": "iPhone 17 Pro 256GB $170 Upfront ($1827 off) with Optus $79/M SIM Only Plan for 36 Months (In-Store Only) @ Harvey Norman",
-   "url": "https://www.ozbargain.com.au/node/988206",
-   "posted": "2026-12-09T10:30:22+00:00",
-   "first_seen": "2026-12-09T20:10:13+00:00",
-   "category": "電信網路",
-   "tags": [
-    "Optus",
-    "iPhone"
-   ]
-  },
-  {
-   "id": "5f1663f5c191",
-   "platform": "OzBargain",
-   "default_category": "綜合",
-   "region": "澳洲",
-   "title": "Ozito PXC 18V 15L Wet & Dry Vacuum Kit $99 + Delivery ($0 C&C/In-Store) @ Bunnings",
-   "url": "https://www.ozbargain.com.au/node/988205",
-   "posted": "2026-12-09T10:25:46+00:00",
-   "first_seen": "2026-12-09T20:10:13+00:00",
-   "category": "綜合",
-   "tags": []
-  },
-  {
-   "id": "2e3b9bc208ec",
-   "platform": "OzBargain",
-   "default_category": "綜合",
-   "region": "澳洲",
-   "title": "3 Months Free Apple Music (Individual or Family, New Subscribers Only) @ Apple",
-   "url": "https://www.ozbargain.com.au/node/988204",
-   "posted": "2026-12-09T10:21:31+00:00",
-   "first_seen": "2026-12-09T20:10:13+00:00",
-   "category": "串流影音",
-   "tags": [
-    "Apple Music",
-    "Apple"
-   ]
-  },
-  {
-   "id": "efc535eb21fa",
-   "platform": "OzBargain",
-   "default_category": "綜合",
-   "region": "澳洲",
-   "title": "Sony Wireless Noise Cancelling Headphones Silver WH1000XM4CS (2026) $289.99 Delivered @ Costco (Membership Required)",
-   "url": "https://www.ozbargain.com.au/node/988203",
-   "posted": "2026-12-09T10:15:05+00:00",
-   "first_seen": "2026-12-09T20:10:13+00:00",
-   "category": "超商量販",
-   "tags": [
-    "Costco",
-    "Sony"
-   ]
-  },
-  {
-   "id": "619c3d538b1c",
-   "platform": "9to5Toys",
-   "default_category": "3C家電",
-   "region": "美國",
-   "title": "Best Buy 12 Days of Gaming: PS5, Switch 2, and Xbox deals for 24 hours only [Day 3 now live]",
-   "url": "https://9to5toys.com/2026/12/09/best-buy-12-days-gaming-2026-now-live/",
-   "posted": "2026-12-09T10:15:00+00:00",
-   "first_seen": "2026-12-09T20:10:13+00:00",
-   "category": "遊戲",
-   "tags": [
-    "PS5",
-    "Xbox",
-    "Switch 2",
-    "Best Buy"
-   ]
-  },
-  {
-   "id": "70d2a49beda6",
-   "platform": "OzBargain",
-   "default_category": "綜合",
-   "region": "澳洲",
-   "title": "40% off Unlimited Data Travel eSIMs (Bali, Japan, NZ, China, USA, Europe + 210 More) @ RoamMore",
-   "url": "https://www.ozbargain.com.au/node/988202",
-   "posted": "2026-12-09T10:11:18+00:00",
-   "first_seen": "2026-12-09T20:10:13+00:00",
-   "category": "綜合",
-   "tags": []
-  },
-  {
-   "id": "06abd433b002",
-   "platform": "OzBargain",
-   "default_category": "綜合",
-   "region": "澳洲",
-   "title": "JBL Tune Buds 2 Ghost Edition $79.95 (RRP $169.95) Delivered @ Amazon AU",
-   "url": "https://www.ozbargain.com.au/node/988201",
-   "posted": "2026-12-09T10:08:47+00:00",
-   "first_seen": "2026-12-09T20:10:13+00:00",
-   "category": "3C家電",
-   "tags": [
-    "JBL",
-    "Amazon"
-   ]
-  },
-  {
-   "id": "ec88a6e3834c",
-   "platform": "OzBargain",
-   "default_category": "綜合",
-   "region": "澳洲",
-   "title": "Vintage Logo Embossed Tee Relaxed Fit Tee $9 (RRP $59.95) + $12.95 Delivery ($0 C&C/ $99 Order) @ Superdry",
-   "url": "https://www.ozbargain.com.au/node/988200",
-   "posted": "2026-12-09T09:51:58+00:00",
-   "first_seen": "2026-12-09T20:10:13+00:00",
-   "category": "綜合",
-   "tags": []
-  },
-  {
-   "id": "98a28228fac1",
-   "platform": "PTT 省錢板",
-   "default_category": "綜合",
-   "region": "台灣",
-   "title": "[情報] line禮物25-20",
-   "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1796809338.A.5EA.html",
-   "posted": "2026-12-09T09:42:18+00:00",
-   "first_seen": "2026-12-09T20:10:13+00:00",
-   "category": "綜合",
-   "tags": []
-  },
-  {
-   "id": "2440cb045a19",
-   "platform": "OzBargain",
-   "default_category": "綜合",
-   "region": "澳洲",
-   "title": "[PS5, Steam, PC] Back Then $0 (Was up to $22.95) @ PlayStation Store & Steam",
-   "url": "https://www.ozbargain.com.au/node/988196",
-   "posted": "2026-12-09T09:33:35+00:00",
-   "first_seen": "2026-12-09T20:10:13+00:00",
-   "category": "遊戲",
-   "tags": [
-    "Steam",
-    "PS5",
-    "PlayStation"
-   ]
-  },
-  {
-   "id": "7b96da2b9260",
-   "platform": "自由時報 生活",
-   "default_category": "綜合",
-   "region": "台灣",
-   "title": "五峰清泉溫泉會館重磅回歸！免費泡湯3個月 12/19、20溫泉音樂季卡司曝",
-   "url": "https://news.ltn.com.tw/news/life/breakingnews/5667848",
-   "posted": "2026-12-09T09:22:41+00:00",
-   "first_seen": "2026-12-09T20:10:13+00:00",
-   "category": "綜合",
-   "tags": []
-  },
-  {
-   "id": "3bb1a585bed0",
-   "platform": "OzBargain",
-   "default_category": "綜合",
-   "region": "澳洲",
-   "title": "Free Large Pepperoni Pizza for The First 100 in-Store Customers, Large Pizza $7 (12/12) @ Pizza Hut (Participating Restaurants)",
-   "url": "https://www.ozbargain.com.au/node/988194",
-   "posted": "2026-12-09T09:20:52+00:00",
-   "first_seen": "2026-12-09T20:10:13+00:00",
-   "category": "餐飲外送",
-   "tags": [
-    "Pizza Hut"
-   ]
-  },
-  {
-   "id": "eee04693a0a6",
-   "platform": "OzBargain",
-   "default_category": "綜合",
-   "region": "澳洲",
-   "title": "100,000 Free Manus Credits (72 Hour Expiry, Worth US$500) @ Manus",
-   "url": "https://www.ozbargain.com.au/node/988193",
-   "posted": "2026-12-09T09:04:18+00:00",
-   "first_seen": "2026-12-09T20:10:13+00:00",
-   "category": "綜合",
-   "tags": []
-  },
-  {
-   "id": "7f731ab31aca",
-   "platform": "巴哈姆特 GNN",
-   "default_category": "遊戲",
-   "region": "台灣",
-   "title": "《符文世界：龍之荒野》免費更新「光耀節」推出 新增祈禱技能與新種族「Elf」",
-   "url": "https://gnn.gamer.com.tw/detail.php?sn=316456",
-   "posted": "2026-12-09T09:00:24+00:00",
-   "first_seen": "2026-12-09T20:10:13+00:00",
-   "category": "遊戲",
-   "tags": []
-  },
-  {
-   "id": "39c274d64b88",
-   "platform": "PTT PlayStation 板",
-   "default_category": "遊戲",
-   "region": "台灣",
-   "title": "[情報] PS實體遊戲光碟退場倒數！傳Sony已訂出",
-   "url": "https://www.ptt.cc/bbs/PlayStation/M.1796806612.A.739.html",
-   "posted": "2026-12-09T08:56:52+00:00",
-   "first_seen": "2026-12-09T20:10:13+00:00",
-   "category": "3C家電",
-   "tags": [
-    "Sony"
-   ]
-  },
-  {
-   "id": "e0ff5474d99f",
-   "platform": "OzBargain",
-   "default_category": "綜合",
-   "region": "澳洲",
-   "title": "Free Hungry Jack's Cheeseburger (in-Store or via Drive-Thru) or with $1 Minimum Spend Online (NBL Round 12) @ Hungry Jack's App",
-   "url": "https://www.ozbargain.com.au/node/988185",
-   "posted": "2026-12-09T08:45:49+00:00",
-   "first_seen": "2026-12-09T20:10:13+00:00",
-   "category": "綜合",
-   "tags": []
-  },
-  {
-   "id": "85cacf639909",
-   "platform": "Slickdeals 熱門",
-   "default_category": "綜合",
-   "region": "美國",
-   "title": "Under Armour Men's UA Velociti SPD 5 Running Shoes (3 Colors) $44.38",
-   "url": "https://slickdeals.net/f/20503125-under-armour-men-s-ua-velociti-spd-5-running-shoes-3-colors-44-38?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-   "posted": "2026-12-09T08:45:23+00:00",
-   "first_seen": "2026-12-09T20:10:13+00:00",
-   "category": "百貨服飾美妝",
-   "tags": [
-    "Under Armour"
-   ]
-  },
-  {
-   "id": "c905e1a7d18c",
-   "platform": "Slickdeals 熱門",
-   "default_category": "綜合",
-   "region": "美國",
-   "title": "Prime Members: StepTastic 4D Cloud Shoe Insoles (Various Colors) $4.99",
-   "url": "https://slickdeals.net/f/20503092-prime-members-steptastic-4d-cloud-shoe-insoles-various-colors-4-99?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-   "posted": "2026-12-09T08:32:53+00:00",
-   "first_seen": "2026-12-09T20:10:13+00:00",
-   "category": "綜合",
-   "tags": []
-  },
-  {
-   "id": "2044fe532510",
-   "platform": "OzBargain",
-   "default_category": "綜合",
-   "region": "澳洲",
-   "title": "Bonus 15% Points When Transferring Min 100 Points to Individual Velocity Frequent Flyer @ Velocity Business Frequent Flyer",
-   "url": "https://www.ozbargain.com.au/node/988179",
-   "posted": "2026-12-09T08:32:41+00:00",
-   "first_seen": "2026-12-09T20:10:13+00:00",
-   "category": "綜合",
-   "tags": []
-  },
-  {
-   "id": "4da0fc76feb9",
-   "platform": "PTT 信用卡板",
-   "default_category": "信用卡支付",
-   "region": "台灣",
-   "title": "[分享] JCB 優惠登錄提醒與記錄 App「悠遊登錄」",
-   "url": "https://www.ptt.cc/bbs/creditcard/M.1796804802.A.61E.html",
-   "posted": "2026-12-09T08:26:42+00:00",
-   "first_seen": "2026-12-09T20:10:13+00:00",
-   "category": "信用卡支付",
-   "tags": [
-    "JCB"
-   ]
-  },
-  {
-   "id": "a9c46ca1e528",
-   "platform": "Slickdeals 熱門",
-   "default_category": "綜合",
-   "region": "美國",
-   "title": "Breville BES881BSS Barista Touch Impress, Brushed Stainless Steel $999.95",
-   "url": "https://slickdeals.net/f/20503077-breville-bes881bss-barista-touch-impress-brushed-stainless-steel-999-95?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-   "posted": "2026-12-09T08:23:32+00:00",
-   "first_seen": "2026-12-09T20:10:13+00:00",
-   "category": "綜合",
-   "tags": []
-  },
-  {
-   "id": "96fd227e9381",
-   "platform": "OzBargain",
-   "default_category": "綜合",
-   "region": "澳洲",
-   "title": "LG 100-inch QNED86B evo AI 4K UHD Mini LED Smart TV $3181.60 + Delivery ($0 Local Delivery/ C&C) @ Harvey Norman",
-   "url": "https://www.ozbargain.com.au/node/988177",
-   "posted": "2026-12-09T08:10:57+00:00",
-   "first_seen": "2026-12-09T20:10:13+00:00",
-   "category": "3C家電",
-   "tags": [
-    "LG"
-   ]
-  },
-  {
-   "id": "8d1090a6565f",
-   "platform": "OzBargain",
-   "default_category": "綜合",
-   "region": "澳洲",
-   "title": "ASICS Sweatpants/Hoodie $40 Each + Delivery ($0 with $130 Order) @ INSPORT",
-   "url": "https://www.ozbargain.com.au/node/988176",
-   "posted": "2026-12-09T08:05:25+00:00",
-   "first_seen": "2026-12-09T20:10:13+00:00",
-   "category": "百貨服飾美妝",
-   "tags": [
-    "ASICS"
-   ]
-  },
-  {
-   "id": "11826ef2c2bb",
-   "platform": "OzBargain",
-   "default_category": "綜合",
-   "region": "澳洲",
-   "title": "Lenovo Legion 24-10 23.8\" FHD IPS 240Hz FreeSync Gaming Monitor $99 + Delivery ($0 C&C/ in-Store) @ Centre Com",
-   "url": "https://www.ozbargain.com.au/node/988174",
-   "posted": "2026-12-09T08:01:37+00:00",
-   "first_seen": "2026-12-09T20:10:13+00:00",
-   "category": "3C家電",
-   "tags": [
-    "Lenovo"
-   ]
-  },
-  {
-   "id": "b2cbe3173cda",
-   "platform": "OzBargain",
-   "default_category": "綜合",
-   "region": "澳洲",
-   "title": "[NSW] 100 Free Peppermint Drinks at Kenangan Coffee in Regent Place",
-   "url": "https://www.ozbargain.com.au/node/988173",
-   "posted": "2026-12-09T07:53:14+00:00",
-   "first_seen": "2026-12-09T20:10:13+00:00",
-   "category": "綜合",
-   "tags": []
-  },
-  {
-   "id": "324d5eb9d792",
-   "platform": "PTT 省錢板",
-   "default_category": "綜合",
-   "region": "台灣",
-   "title": "[情報] whoscall 12月簽到領50元或雞塊",
-   "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1796802202.A.388.html",
-   "posted": "2026-12-09T07:43:22+00:00",
-   "first_seen": "2026-12-09T20:10:13+00:00",
-   "category": "綜合",
-   "tags": []
-  },
-  {
-   "id": "674cf79be5ca",
-   "platform": "PTT 信用卡板",
-   "default_category": "信用卡支付",
-   "region": "台灣",
-   "title": "Re: [情報] 星展[星耀領航]享LINE PAY10%回饋",
-   "url": "https://www.ptt.cc/bbs/creditcard/M.1796800537.A.873.html",
-   "posted": "2026-12-09T07:15:37+00:00",
-   "first_seen": "2026-12-09T20:10:13+00:00",
-   "category": "信用卡支付",
-   "tags": [
-    "星展"
-   ]
-  },
-  {
-   "id": "5e6a420763b1",
-   "platform": "Slickdeals 熱門",
-   "default_category": "綜合",
-   "region": "美國",
-   "title": "20-Count Swihorab Spring Clamps (Yellow-20pcs) $4.99",
-   "url": "https://slickdeals.net/f/20502861-20-count-swihorab-spring-clamps-yellow-20pcs-4-99?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-   "posted": "2026-12-09T07:06:00+00:00",
-   "first_seen": "2026-12-11T22:59:36+00:00",
-   "category": "綜合",
-   "tags": []
-  },
-  {
-   "id": "018d19a8deb0",
-   "platform": "PTT 省錢板",
-   "default_category": "綜合",
-   "region": "台灣",
-   "title": "[情報] line 逛逛領券7-11熱美式9元",
-   "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1796799805.A.7C6.html",
-   "posted": "2026-12-09T07:03:25+00:00",
-   "first_seen": "2026-12-09T20:10:13+00:00",
-   "category": "超商量販",
-   "tags": [
-    "7-11"
-   ]
-  },
-  {
-   "id": "653059c68fd7",
-   "platform": "Nintendo Life",
-   "default_category": "遊戲",
-   "region": "全球",
-   "title": "Minecraft's 'Deep Freeze' Content Drop Adds Two Welcome Updates On Switch 2",
-   "url": "https://www.nintendolife.com/news/2026/12/minecrafts-deep-freeze-content-drop-adds-two-welcome-updates-on-switch-2",
-   "posted": "2026-12-09T06:55:00+00:00",
-   "first_seen": "2026-12-09T20:10:13+00:00",
-   "category": "遊戲",
-   "tags": [
-    "Minecraft",
-    "Switch 2"
-   ]
-  },
-  {
-   "id": "12fb118d48a6",
-   "platform": "Slickdeals 熱門",
-   "default_category": "綜合",
-   "region": "美國",
-   "title": "Better Homes & Gardens Ezra 45\" Round Wood Dining Table (Walnut) $139 + Free Shipping",
-   "url": "https://slickdeals.net/f/20502807-better-homes-gardens-ezra-45-round-wood-dining-table-walnut-139-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-   "posted": "2026-12-09T06:52:35+00:00",
-   "first_seen": "2026-12-09T20:10:13+00:00",
-   "category": "綜合",
-   "tags": []
-  },
-  {
-   "id": "37062768821c",
-   "platform": "Slickdeals 熱門",
-   "default_category": "綜合",
-   "region": "美國",
-   "title": "10-Pack Better Homes & Gardens 1.3\" Turned Round Cabinet Knobs (Satin Nickel) $4.99 + Free Shipping w/ Walmart+ or on $35+",
-   "url": "https://slickdeals.net/f/20502795-10-pack-better-homes-gardens-1-3-turned-round-cabinet-knobs-satin-nickel-4-99-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-   "posted": "2026-12-09T06:50:58+00:00",
-   "first_seen": "2026-12-09T20:10:13+00:00",
-   "category": "超商量販",
-   "tags": [
-    "Walmart"
-   ]
-  },
-  {
-   "id": "71b81fae1787",
-   "platform": "Slickdeals 熱門",
-   "default_category": "綜合",
-   "region": "美國",
-   "title": "Cuisinart 11-Piece Professional Series Stainless Steel Cookware Set $139 + Free Shipping",
-   "url": "https://slickdeals.net/f/20502786-cuisinart-11-piece-professional-series-stainless-steel-cookware-set-139-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-   "posted": "2026-12-09T06:50:43+00:00",
-   "first_seen": "2026-12-09T20:10:13+00:00",
-   "category": "綜合",
-   "tags": []
-  },
-  {
-   "id": "8df5e9cbffd9",
-   "platform": "Slickdeals 熱門",
-   "default_category": "綜合",
-   "region": "美國",
-   "title": "10-Pack Better Homes & Gardens 1-9/16\" Bar Knobs (Satin Nickel) $4.33 + Free Shipping w/ Walmart+ or on $35+",
-   "url": "https://slickdeals.net/f/20502783-10-pack-better-homes-gardens-1-9-16-bar-knobs-satin-nickel-4-33-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-   "posted": "2026-12-09T06:49:54+00:00",
-   "first_seen": "2026-12-09T20:10:13+00:00",
-   "category": "超商量販",
-   "tags": [
-    "Walmart"
-   ]
-  },
-  {
-   "id": "7e9933491c0a",
-   "platform": "Slickdeals 熱門",
-   "default_category": "綜合",
-   "region": "美國",
-   "title": "Karl Lagerfeld Men's Jacket $23.99 Grey or Brown Free Shipping Costco.com",
-   "url": "https://slickdeals.net/f/20502774-karl-lagerfeld-men-s-jacket-23-99-grey-or-brown-free-shipping-costco-com?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-   "posted": "2026-12-09T06:47:50+00:00",
-   "first_seen": "2026-12-09T20:10:13+00:00",
-   "category": "超商量販",
-   "tags": [
-    "Costco"
-   ]
-  },
-  {
-   "id": "423e7e8d8736",
-   "platform": "PTT 日本旅遊板",
-   "default_category": "旅遊交通",
-   "region": "台灣",
-   "title": "[資訊] 捷星日本優惠活動（日本出發）",
-   "url": "https://www.ptt.cc/bbs/Japan_Travel/M.1796797079.A.759.html",
-   "posted": "2026-12-09T06:17:59+00:00",
-   "first_seen": "2026-12-09T20:10:13+00:00",
-   "category": "旅遊交通",
-   "tags": [
-    "捷星"
-   ]
-  },
-  {
-   "id": "4d313038eddd",
-   "platform": "PTT 信用卡板",
-   "default_category": "信用卡支付",
-   "region": "台灣",
-   "title": "[問題] 國泰辦卡一直要補件?",
-   "url": "https://www.ptt.cc/bbs/creditcard/M.1796796930.A.2F3.html",
-   "posted": "2026-12-09T06:15:30+00:00",
-   "first_seen": "2026-12-09T20:10:13+00:00",
-   "category": "信用卡支付",
-   "tags": []
-  },
-  {
-   "id": "a67cd5c9af10",
-   "platform": "Slickdeals 熱門",
-   "default_category": "綜合",
-   "region": "美國",
-   "title": "Shark - Matrix Robot Vacuum, with 30-Day Self-Empty Base, Precision Home Mapping, Pet Friendly, UR2350S - Gray $169.99",
-   "url": "https://slickdeals.net/f/20502519-shark-matrix-robot-vacuum-with-30-day-self-empty-base-precision-home-mapping-pet-friendly-ur2350s-gray-169-99?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-   "posted": "2026-12-09T06:02:30+00:00",
-   "first_seen": "2026-12-09T20:10:13+00:00",
-   "category": "綜合",
-   "tags": []
-  },
-  {
-   "id": "e8dc803fa30c",
-   "platform": "Nintendo Life",
-   "default_category": "遊戲",
-   "region": "全球",
-   "title": "PSA: Power Rangers: Battle For The Grid Is Getting Delisted From The eShop",
-   "url": "https://www.nintendolife.com/news/2026/12/psa-power-rangers-battle-for-the-grid-is-getting-delisted-from-the-eshop",
-   "posted": "2026-12-09T05:30:00+00:00",
-   "first_seen": "2026-12-09T20:10:13+00:00",
-   "category": "遊戲",
-   "tags": [
-    "eShop"
-   ]
-  },
-  {
-   "id": "e98107b51af9",
-   "platform": "PTT 省錢板",
-   "default_category": "綜合",
-   "region": "台灣",
-   "title": "[廣宣] 找好康：查量販跟零售優惠",
-   "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1796794073.A.6B7.html",
-   "posted": "2026-12-09T05:27:53+00:00",
-   "first_seen": "2026-12-09T20:10:13+00:00",
-   "category": "超商量販",
-   "tags": [
-    "量販"
-   ]
-  },
-  {
-   "id": "5f9b84fd803a",
-   "platform": "PTT 省錢板",
-   "default_category": "綜合",
-   "region": "台灣",
-   "title": "[情報] 全家 2026年度回顧拉霸抽獎",
-   "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1796792915.A.74B.html",
-   "posted": "2026-12-09T05:08:35+00:00",
-   "first_seen": "2026-12-09T20:10:13+00:00",
-   "category": "超商量販",
-   "tags": [
-    "全家"
-   ]
-  },
-  {
-   "id": "e0af03d8aaaa",
-   "platform": "PTT 信用卡板",
-   "default_category": "信用卡支付",
-   "region": "台灣",
-   "title": "[心得] 記不住機場接送剩下幾次，乾脆自己做了",
-   "url": "https://www.ptt.cc/bbs/creditcard/M.1796787920.A.1A7.html",
-   "posted": "2026-12-09T03:45:20+00:00",
-   "first_seen": "2026-12-09T20:10:13+00:00",
-   "category": "信用卡支付",
-   "tags": []
-  },
-  {
-   "id": "85da43ec611d",
-   "platform": "Slickdeals 熱門",
-   "default_category": "綜合",
-   "region": "美國",
-   "title": "3-Piece ASPMIZ King Comforter Set (Various Colors) $29.99",
-   "url": "https://slickdeals.net/f/20501895-3-piece-aspmiz-king-comforter-set-various-colors-29-99?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-   "posted": "2026-12-09T03:40:34+00:00",
-   "first_seen": "2026-12-12T13:59:33+00:00",
-   "category": "綜合",
-   "tags": []
-  },
-  {
-   "id": "ed40e1453fd3",
-   "platform": "Slickdeals 首頁",
-   "default_category": "綜合",
-   "region": "美國",
-   "title": "Funko Star Wars Rivals Premier Set Two-Player Expandable Card Game $4",
-   "url": "https://slickdeals.net/f/20465505-funko-star-wars-rivals-premier-set-two-player-expandable-card-game-4-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-   "posted": "2026-12-09T03:21:25+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "綜合",
-   "tags": []
-  },
-  {
-   "id": "20e96b87b113",
-   "platform": "Dealabs",
-   "default_category": "綜合",
-   "region": "法國",
-   "title": "LEGO Star Wars Le Speeder Bike du Mandalorien et Grogu - 75436",
-   "url": "https://www.dealabs.com/bons-plans/lego-star-wars-le-speeder-bike-du-mandalorien-et-grogu-75436-3481601",
-   "posted": "2026-12-09T03:20:13+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "綜合",
-   "tags": []
-  },
-  {
-   "id": "0a1fa68b2b69",
-   "platform": "Dealabs",
-   "default_category": "綜合",
-   "region": "法國",
-   "title": "Jouet Lego Classic La plaque de construction grise 11024 (48 x 48 tenons)",
-   "url": "https://www.dealabs.com/bons-plans/jouet-lego-classic-la-plaque-de-construction-grise-11024-48-x-48-tenons-3481600",
-   "posted": "2026-12-09T03:18:34+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "綜合",
-   "tags": []
-  },
-  {
-   "id": "183fcdd851b0",
-   "platform": "Slickdeals 熱門",
-   "default_category": "綜合",
-   "region": "美國",
-   "title": "Select Accounts: 10-Oz 365 by Whole Foods Market Organic Hoisin Sauce $2.64 w/ S&S + Free Shipping w/ Prime or on $35+",
-   "url": "https://slickdeals.net/f/20501775-select-accounts-10-oz-365-by-whole-foods-market-organic-hoisin-sauce-2-64-w-s-s-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-   "posted": "2026-12-09T03:14:42+00:00",
-   "first_seen": "2026-12-09T20:10:13+00:00",
-   "category": "超商量販",
-   "tags": [
-    "Whole Foods"
-   ]
-  },
-  {
-   "id": "40c1a8d9c825",
-   "platform": "Ppomppu 뽐뿌",
-   "default_category": "綜合",
-   "region": "韓國",
-   "title": "[지마켓] 자연산 대방어 필렛/슬라이스 500g (19,800원/무료배송)",
-   "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755156",
-   "posted": "2026-12-09T03:14:09+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "綜合",
-   "tags": []
-  },
-  {
-   "id": "3ec3c9539482",
-   "platform": "Slickdeals 首頁",
-   "default_category": "綜合",
-   "region": "美國",
-   "title": "Nerf Elite 2.0 Jolly Dash Dart Blaster w/ 2 Darts $2.50 + Free Pickup",
-   "url": "https://slickdeals.net/f/20500518-nerf-elite-2-0-jolly-dash-dart-blaster-w-2-darts-2-50-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-   "posted": "2026-12-09T03:13:50+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "綜合",
-   "tags": []
-  },
-  {
-   "id": "901fb862ad7a",
-   "platform": "Slickdeals 首頁",
-   "default_category": "綜合",
-   "region": "美國",
-   "title": "3-Pk 7.5-Oz Pepperidge Farm Milano Cookies (Double Dark Chocolate) $7 w/ S&S",
-   "url": "https://slickdeals.net/f/20499759-pepperidge-farm-milano-double-dark-chocolate-cookies-7-5-oz-3-pack-6-98-w-s-s-coupon-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-   "posted": "2026-12-09T03:11:54+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "綜合",
-   "tags": []
-  },
-  {
-   "id": "5f2d20d87bc5",
-   "platform": "Slickdeals 首頁",
-   "default_category": "綜合",
-   "region": "美國",
-   "title": "Nike Phantom Training Soccer Ball (Size 4, White/Ember Glow) $8.95 + Free S&H on $49+",
-   "url": "https://slickdeals.net/f/20498022-nike-phantom-training-soccer-ball-size-4-8-97-free-shipping-on-49?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-   "posted": "2026-12-09T03:10:59+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "百貨服飾美妝",
-   "tags": [
-    "Nike"
-   ]
-  },
-  {
-   "id": "783fb4e8eb54",
-   "platform": "Ppomppu 뽐뿌",
-   "default_category": "綜合",
-   "region": "韓國",
-   "title": "[남도장터] [농할45차] 국내산 보성 회천 흙 쪽파 1단 1.5kg(5,180원/무배)",
-   "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755155",
-   "posted": "2026-12-09T03:00:52+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "綜合",
-   "tags": []
-  },
-  {
-   "id": "ffe5de1929a2",
-   "platform": "Ppomppu 뽐뿌",
-   "default_category": "綜合",
-   "region": "韓國",
-   "title": "[톡딜] 엡손 EF-62 빔프로젝터 UHD 4K 700ISO루멘 구글TV (664,392원/무료)",
-   "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755154",
-   "posted": "2026-12-09T02:59:01+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "綜合",
-   "tags": []
-  },
-  {
-   "id": "16effa4e3be4",
-   "platform": "自由時報 生活",
-   "default_category": "綜合",
-   "region": "台灣",
-   "title": "松山霞海城隍廟12/20免費文化走讀 帶硬幣體驗黑虎將軍「換水錢」",
-   "url": "https://news.ltn.com.tw/news/life/breakingnews/5667372",
-   "posted": "2026-12-09T02:58:48+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "綜合",
-   "tags": []
-  },
-  {
-   "id": "d8ac39b8524e",
-   "platform": "OzBargain",
-   "default_category": "綜合",
-   "region": "澳洲",
-   "title": "$10 Yo-Chi Voucher with $50+ Yo-Chi Gift Card Purchase @ Yo-Chi",
-   "url": "https://www.ozbargain.com.au/node/988094",
-   "posted": "2026-12-09T02:56:35+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "綜合",
-   "tags": []
-  },
-  {
-   "id": "21aed8b05a6f",
-   "platform": "Slickdeals 首頁",
-   "default_category": "綜合",
-   "region": "美國",
-   "title": "11.8-Oz Ritz Fresh Stacks Original Crackers (8 Multi Snack Packs) $3",
-   "url": "https://slickdeals.net/f/20499846-11-8-oz-ritz-fresh-stacks-original-crackers-8-multi-snack-packs-2-97?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-   "posted": "2026-12-09T02:54:59+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "綜合",
-   "tags": []
-  },
-  {
-   "id": "2bc526215ed5",
-   "platform": "Ppomppu 뽐뿌",
-   "default_category": "綜合",
-   "region": "韓國",
-   "title": "[카카오] 래핑카우 벨큐브 치즈 24큐브 125g 4종 4팩 (21,750원/무료)",
-   "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755153",
-   "posted": "2026-12-09T02:52:41+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "綜合",
-   "tags": []
-  },
-  {
-   "id": "88d939adfecd",
-   "platform": "Dealabs",
-   "default_category": "綜合",
-   "region": "法國",
-   "title": "Qwertee 56% de remise sur tous les t-shirts (Livraison offerte pour 6 t-shirts ou plus)",
-   "url": "https://www.dealabs.com/bons-plans/qwertee-56-de-remise-sur-tous-les-t-shirts-livraison-offerte-pour-6-t-shirts-ou-plus-3481599",
-   "posted": "2026-12-09T02:51:44+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "綜合",
-   "tags": []
-  },
-  {
-   "id": "0fe40ad0ea0a",
-   "platform": "Ppomppu 뽐뿌",
-   "default_category": "綜合",
-   "region": "韓國",
-   "title": "[29cm] 콜맨슈즈 빈치스 패딩 방한운동화 (24,350원/무배)",
-   "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755152",
-   "posted": "2026-12-09T02:48:51+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "綜合",
-   "tags": []
-  },
-  {
-   "id": "5ae839fda73d",
-   "platform": "Ppomppu 뽐뿌",
-   "default_category": "綜合",
-   "region": "韓國",
-   "title": "[홈앤쇼핑] 센소다인 오리지널 플러스 민감성 치약 100g 3개 (10,900원/무료배송)",
-   "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755151",
-   "posted": "2026-12-09T02:47:07+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "綜合",
-   "tags": []
-  },
-  {
-   "id": "301402e92d83",
-   "platform": "Slickdeals 首頁",
-   "default_category": "綜合",
-   "region": "美國",
-   "title": "Nike Women's Air Force 1 Shoes (3 Colors) from $49.50 + Free S&H on $50+",
-   "url": "https://slickdeals.net/f/20485521-nike-women-s-air-force-1-retro-premium-shoes-3-colors-from-49-48?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-   "posted": "2026-12-09T02:46:58+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "百貨服飾美妝",
-   "tags": [
-    "Nike"
-   ]
-  },
-  {
-   "id": "a874f4d57ccc",
-   "platform": "OzBargain",
-   "default_category": "綜合",
-   "region": "澳洲",
-   "title": "ON Running Cloudmonster 2 or CloudX4 Running Shoes $149.99 + $9.99 Post ($0 WA C&C) @ Jim Kidd Sports",
-   "url": "https://www.ozbargain.com.au/node/988092",
-   "posted": "2026-12-09T02:46:25+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "綜合",
-   "tags": []
-  },
-  {
-   "id": "a7d095d04492",
-   "platform": "Slickdeals 熱門",
-   "default_category": "綜合",
-   "region": "美國",
-   "title": "27L The North Face Women's Borealis Laptop Backpack (Blue Flax/Twilight Galaxy) $46.25 + Free Shipping",
-   "url": "https://slickdeals.net/f/20501679-27l-the-north-face-women-s-borealis-laptop-backpack-blue-flax-twilight-galaxy-46-25-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-   "posted": "2026-12-09T02:46:21+00:00",
-   "first_seen": "2026-12-09T20:10:13+00:00",
-   "category": "百貨服飾美妝",
-   "tags": [
-    "The North Face"
-   ]
-  },
-  {
-   "id": "fa73b01582fc",
-   "platform": "Ppomppu 뽐뿌",
-   "default_category": "綜合",
-   "region": "韓國",
-   "title": "[카카오] 덴프스 덴마크 유산균이야기 6개월분 최대혜택 75,981원 (89,000원/무료)",
-   "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755149",
-   "posted": "2026-12-09T02:44:00+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "綜合",
-   "tags": []
-  },
-  {
-   "id": "777df9e2c078",
-   "platform": "Slickdeals 首頁",
-   "default_category": "綜合",
-   "region": "美國",
-   "title": "Nike Unisex React HyperSet Volleyball Shoes (White/ Gum Light Brown/ Black) $55.50 + Free S&H",
-   "url": "https://slickdeals.net/f/20495703-nike-react-hyperset-volleyball-shoes-white-gum-light-brown-black-55-48-free-shipping-on-50?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-   "posted": "2026-12-09T02:43:08+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "百貨服飾美妝",
-   "tags": [
-    "Nike"
-   ]
-  },
-  {
-   "id": "f45484d1880b",
-   "platform": "Ppomppu 뽐뿌",
-   "default_category": "綜合",
-   "region": "韓國",
-   "title": "[자사몰] 하림 BEST 촉촉패키지 (총 16개) (토스 26,400원/무료)",
-   "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755148",
-   "posted": "2026-12-09T02:42:22+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "綜合",
-   "tags": []
-  },
-  {
-   "id": "79e1f18afa60",
-   "platform": "Dealabs",
-   "default_category": "綜合",
-   "region": "法國",
-   "title": "Dying Light 2: Stay Human - Reloaded Edition sur Xbox one et Xbox Series XIS (Dématérialisé)",
-   "url": "https://www.dealabs.com/bons-plans/dying-light-2-stay-human-reloaded-edition-sur-xbox-one-et-xbox-series-xis-dematerialise-3481598",
-   "posted": "2026-12-09T02:41:16+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "遊戲",
-   "tags": [
-    "Xbox"
-   ]
-  },
-  {
-   "id": "6746e5ac1808",
-   "platform": "Slickdeals 首頁",
-   "default_category": "綜合",
-   "region": "美國",
-   "title": "22-Pc 10-Oz Whitman's Assorted Milk & Dark Chocolates Sampler $5.60",
-   "url": "https://slickdeals.net/f/20500470-22-pc-10-oz-whitman-s-assorted-milk-dark-chocolates-sampler-5-60?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-   "posted": "2026-12-09T02:39:18+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "綜合",
-   "tags": []
-  },
-  {
-   "id": "c6039200eeeb",
-   "platform": "Ppomppu 뽐뿌",
-   "default_category": "綜合",
-   "region": "韓國",
-   "title": "[오늘의집] 한예지 데이지 3겹데코 천연펄프 30m 30롤 2팩 (18,810원 / 무료)",
-   "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755147",
-   "posted": "2026-12-09T02:39:05+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "綜合",
-   "tags": []
-  },
-  {
-   "id": "9fa4905fcd71",
-   "platform": "Slickdeals 熱門",
-   "default_category": "綜合",
-   "region": "美國",
-   "title": "12-Ton Jack Boss Hydraulic Bottle Jack (Orange) $19.99 + Free Shipping w/ Prime or on $35+",
-   "url": "https://slickdeals.net/f/20501643-12-ton-jack-boss-hydraulic-bottle-jack-orange-19-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-   "posted": "2026-12-09T02:39:00+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "綜合",
-   "tags": []
-  },
-  {
-   "id": "57ff016fda9d",
-   "platform": "Ppomppu 뽐뿌",
-   "default_category": "綜合",
-   "region": "韓國",
-   "title": "[GS프레시] 토요일수령 1664블랑 (500ml*4) [5,900원/픽업]",
-   "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755146",
-   "posted": "2026-12-09T02:37:47+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "綜合",
-   "tags": []
-  },
-  {
-   "id": "42b4053573ca",
-   "platform": "Ppomppu 뽐뿌",
-   "default_category": "綜合",
-   "region": "韓國",
-   "title": "[11번가]코피코 커피캔디 8개입 24팩(카페머니 12,520원/무배)",
-   "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755145",
-   "posted": "2026-12-09T02:37:30+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "購物",
-   "tags": [
-    "11번가"
-   ]
-  },
-  {
-   "id": "bf1bedee0855",
-   "platform": "OzBargain",
-   "default_category": "綜合",
-   "region": "澳洲",
-   "title": "De'Longhi Inissia Nespresso Capsule Coffee Machine White (EN80CW) $109 + Delivery ($0 C&C/In-Store/OnePass) @ Bunnings",
-   "url": "https://www.ozbargain.com.au/node/988090",
-   "posted": "2026-12-09T02:31:57+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "綜合",
-   "tags": []
-  },
-  {
-   "id": "a4ba73ee8c1f",
-   "platform": "Ppomppu 뽐뿌",
-   "default_category": "綜合",
-   "region": "韓國",
-   "title": "[네이버] 통영 제철 비단 홍가리비 1kg 4개 (9,000원/네멤무료)",
-   "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755144",
-   "posted": "2026-12-09T02:30:46+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "綜合",
-   "tags": []
-  },
-  {
-   "id": "ea0e97af4eea",
-   "platform": "Ppomppu 뽐뿌",
-   "default_category": "綜合",
-   "region": "韓國",
-   "title": "[롯데온] 순수한면 실키소프트 중형 생리대 16P x 4팩 (9,970원/무료)",
-   "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755143",
-   "posted": "2026-12-09T02:30:32+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "綜合",
-   "tags": []
-  },
-  {
-   "id": "b018228046cb",
-   "platform": "OzBargain",
-   "default_category": "綜合",
-   "region": "澳洲",
-   "title": "OnePass Mobile 365-Day Prepaid SIM Plan 400GB $169, 600GB $199 Delivered (Includes OnePass Membership) @ OnePass Mobile",
-   "url": "https://www.ozbargain.com.au/node/988089",
-   "posted": "2026-12-09T02:28:32+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "綜合",
-   "tags": []
-  },
-  {
-   "id": "fb87f797ba92",
-   "platform": "Slickdeals 首頁",
-   "default_category": "綜合",
-   "region": "美國",
-   "title": "Fisher-Price Laugh & Learn Mix & Learn DJ Table (Blue or Pink) $30",
-   "url": "https://slickdeals.net/f/20497116-fisher-price-laugh-learn-mix-learn-dj-table-blue-pink-29-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-   "posted": "2026-12-09T02:28:00+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "綜合",
-   "tags": []
-  },
-  {
-   "id": "ace13a8c4fdc",
-   "platform": "Ppomppu 뽐뿌",
-   "default_category": "綜合",
-   "region": "韓國",
-   "title": "[네이버]식품용 니트릴장갑 100매(7,900원/무료배송)",
-   "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755142",
-   "posted": "2026-12-09T02:24:54+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "綜合",
-   "tags": []
-  },
-  {
-   "id": "fc160383de05",
-   "platform": "Ppomppu 뽐뿌",
-   "default_category": "綜合",
-   "region": "韓國",
-   "title": "[네이버] 26년 햅쌀 진주닮은쌀 10kg 특등급 (29,760원/무료)",
-   "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755141",
-   "posted": "2026-12-09T02:23:44+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "綜合",
-   "tags": []
-  },
-  {
-   "id": "9ae566bb49d3",
-   "platform": "PTT 省錢板",
-   "default_category": "綜合",
-   "region": "台灣",
-   "title": "[情報] LP +1 經濟部中企署",
-   "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1796782954.A.9B0.html",
-   "posted": "2026-12-09T02:22:34+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "綜合",
-   "tags": []
-  },
-  {
-   "id": "d1422a725d0d",
-   "platform": "OzBargain",
-   "default_category": "綜合",
-   "region": "澳洲",
-   "title": "Optus: $7 Cashback on 100GB $40 28-Day Prepaid SIM (Now $13, Then $6 after Cashback) @ ShopBack",
-   "url": "https://www.ozbargain.com.au/node/988088",
-   "posted": "2026-12-09T02:21:47+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "電信網路",
-   "tags": [
-    "Optus",
-    "ShopBack"
-   ]
-  },
-  {
-   "id": "17ae2611e619",
-   "platform": "Slickdeals 首頁",
-   "default_category": "綜合",
-   "region": "美國",
-   "title": "1-Gal Endless Summer Dream Cloud Hydrangea Shrub $10",
-   "url": "https://slickdeals.net/f/20499990-9-99-1-gal-endless-summer-dream-cloud-hydrangea-shrub-at-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-   "posted": "2026-12-09T02:21:05+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "綜合",
-   "tags": []
-  },
-  {
-   "id": "e4db8299a44c",
-   "platform": "Slickdeals 首頁",
-   "default_category": "綜合",
-   "region": "美國",
-   "title": "12-Pk 4-Oz Lenny & Larry's The Complete Cookie (Peanut Butter) $8.60 w/ S&S",
-   "url": "https://slickdeals.net/f/20501037-12-pack-4-oz-lenny-larry-s-the-complete-cookie-peanut-butter-8-59-0-72-each-w-s-s-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-   "posted": "2026-12-09T02:20:50+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "綜合",
-   "tags": []
-  },
-  {
-   "id": "ab3cce2119e2",
-   "platform": "OzBargain",
-   "default_category": "綜合",
-   "region": "澳洲",
-   "title": "500 Bonus Velocity Points for 5-Day Play Streak @ Games for Points",
-   "url": "https://www.ozbargain.com.au/node/988087",
-   "posted": "2026-12-09T02:15:40+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "綜合",
-   "tags": []
-  },
-  {
-   "id": "8c64fb1d77d2",
-   "platform": "Slickdeals 首頁",
-   "default_category": "綜合",
-   "region": "美國",
-   "title": "Nike Men's Dunk Low Premium Shoes (Bog Green/Black/Luminous Green/Bog Green) $83.25 + Free S&H",
-   "url": "https://slickdeals.net/f/20500701-nike-men-s-dunk-low-premium-shoes-bog-green-black-luminous-green-83-23-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-   "posted": "2026-12-09T02:15:22+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "百貨服飾美妝",
-   "tags": [
-    "Nike"
-   ]
-  },
-  {
-   "id": "2cf69a25f339",
-   "platform": "Slickdeals 熱門",
-   "default_category": "綜合",
-   "region": "美國",
-   "title": "Google Pixel Watch 5 (45mm) LTE $359.99",
-   "url": "https://slickdeals.net/f/20501499-google-pixel-watch-5-45mm-lte-359-99?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-   "posted": "2026-12-09T02:10:42+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "3C家電",
-   "tags": [
-    "Google Pixel"
-   ]
-  },
-  {
-   "id": "0df9c84af831",
-   "platform": "Slickdeals 首頁",
-   "default_category": "綜合",
-   "region": "美國",
-   "title": "Costco Members: Nike Men's V5 RNR Shoe (2 Colors) $39.95 + Free S&H",
-   "url": "https://slickdeals.net/f/20499630-nike-men-s-v5-rnr-shoe-39-97-costco-wholesale?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-   "posted": "2026-12-09T02:09:30+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "超商量販",
-   "tags": [
-    "Costco",
-    "Nike"
-   ]
-  },
-  {
-   "id": "dd16407bb711",
-   "platform": "OzBargain",
-   "default_category": "綜合",
-   "region": "澳洲",
-   "title": "Powerbay N-Type Bifacial Double Glass 440W Solar Panel $95.00 + Delivery ($0 C&C/in Limited Stores) @ Bunnings",
-   "url": "https://www.ozbargain.com.au/node/988086",
-   "posted": "2026-12-09T02:04:22+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "綜合",
-   "tags": []
-  },
-  {
-   "id": "351cc6038127",
-   "platform": "Slickdeals 首頁",
-   "default_category": "綜合",
-   "region": "美國",
-   "title": "HP OmniBook 3 Laptop: Snapdragon X1-26-100, 14\" 1200p OLED, 16GB DDR5, 256GB SSD $400 + Free S&H",
-   "url": "https://slickdeals.net/f/20500857-hp-omnibook-3-14-2k-oled-copilot-laptop-snapdragon-x-16gb-ram-256gb-ssd-399-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-   "posted": "2026-12-09T02:02:34+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "3C家電",
-   "tags": [
-    "HP"
-   ]
-  },
-  {
-   "id": "2536402a8467",
-   "platform": "9to5Toys",
-   "default_category": "3C家電",
-   "region": "美國",
-   "title": "Apple’s most affordable M5 MacBook Air just dropped back to $999 Black Friday low (Multiple colors)",
-   "url": "https://9to5toys.com/2026/12/08/apple-most-affordable-m5-macbook-air-best-deal/",
-   "posted": "2026-12-09T02:00:00+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "3C家電",
-   "tags": [
-    "MacBook",
-    "Apple",
-    "Black Friday"
-   ]
-  },
-  {
-   "id": "8b3b60f26533",
-   "platform": "Slickdeals 首頁",
-   "default_category": "綜合",
-   "region": "美國",
-   "title": "Amazon Essentials Men's Sherpa Lined Zip Hooded Fleece Sweatshirt (Limited Sizes) $8 + Free S&H w/ Prime",
-   "url": "https://slickdeals.net/f/20500956-amazon-essentials-men-sherpa-lined-full-zip-hooded-fleece-sweatshirt-7-99-woot?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-   "posted": "2026-12-09T01:58:42+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "購物",
-   "tags": [
-    "Amazon"
-   ]
-  },
-  {
-   "id": "369346893d40",
-   "platform": "Slickdeals 熱門",
-   "default_category": "綜合",
-   "region": "美國",
-   "title": "2-Count Philips Norelco OneBlade Intimate SkinProtect Replacement Blades $17.97 w/ S&S + Free Shipping w/ Prime or on $35+",
-   "url": "https://slickdeals.net/f/20501442-2-count-philips-norelco-oneblade-intimate-skinprotect-replacement-blades-17-97-w-s-s-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-   "posted": "2026-12-09T01:56:19+00:00",
-   "first_seen": "2026-12-10T09:15:13+00:00",
-   "category": "3C家電",
-   "tags": [
-    "Philips"
-   ]
-  },
-  {
-   "id": "e3f281eea215",
-   "platform": "Slickdeals 熱門",
-   "default_category": "綜合",
-   "region": "美國",
-   "title": "Xfinity Rewards Members: Free $10 Starbucks Gift Card - Starts Thursday, 12/10/26 Plus More",
-   "url": "https://slickdeals.net/f/20501439-xfinity-rewards-members-free-10-starbucks-gift-card-starts-thursday-12-10-26-plus-more?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-   "posted": "2026-12-09T01:56:11+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "餐飲外送",
-   "tags": [
-    "Starbucks",
-    "Xfinity"
-   ]
-  },
-  {
-   "id": "67946deece47",
-   "platform": "Dealabs",
-   "default_category": "綜合",
-   "region": "法國",
-   "title": "007 First Light sur PC (Dématérialisé - Steam)",
-   "url": "https://www.dealabs.com/bons-plans/007-first-light-sur-pc-dematerialise-steam-3481597",
-   "posted": "2026-12-09T01:55:41+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "遊戲",
-   "tags": [
-    "Steam"
-   ]
-  },
-  {
-   "id": "ccc3798a2218",
-   "platform": "Slickdeals 首頁",
-   "default_category": "綜合",
-   "region": "美國",
-   "title": "Blink Outdoor 4 Wireless Smart Security Camera w/ Sync Module Core $20 & More + Free S&H",
-   "url": "https://slickdeals.net/f/20500338-blink-outdoor-4-wireless-smart-hd-security-camera-3-camera-bundle-w-sync-module-core-two-year-battery-life-black-44-99-more-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-   "posted": "2026-12-09T01:54:48+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "綜合",
-   "tags": []
-  },
-  {
-   "id": "3bf22609ba1f",
-   "platform": "Dealabs",
-   "default_category": "綜合",
-   "region": "法國",
-   "title": "30€ de réduction dès 200€ d'achat ou 50€ dès 300€ sur tout le site Lego (hors exclusions)",
-   "url": "https://www.dealabs.com/bons-plans/30eur-de-reduction-des-200eur-dachat-ou-50eur-des-300eur-sur-tout-le-site-lego-hors-exclusions-3481596",
-   "posted": "2026-12-09T01:49:55+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "綜合",
-   "tags": []
-  },
-  {
-   "id": "67ee29376d89",
-   "platform": "OzBargain",
-   "default_category": "綜合",
-   "region": "澳洲",
-   "title": "RK Royal Kludge S98 Wireless Mechanical Keyboard $83.99; R65 Wired Mechanical Keyboard $51.99 Delivered @ Royal Kludge",
-   "url": "https://www.ozbargain.com.au/node/988084",
-   "posted": "2026-12-09T01:48:39+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "綜合",
-   "tags": []
-  },
-  {
-   "id": "8f05e3643134",
-   "platform": "Dealabs",
-   "default_category": "綜合",
-   "region": "法國",
-   "title": "ROBOTIME LK703C Féerie – Machine à écrire mécanique en bois (324 pièces) à 45,13 € avec coupon Prime",
-   "url": "https://www.dealabs.com/bons-plans/robotime-lk703c-feerie-machine-a-ecrire-mecanique-en-bois-324-pieces-a-4513-eur-avec-coupon-prime-3481595",
-   "posted": "2026-12-09T01:46:37+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "綜合",
-   "tags": []
-  },
-  {
-   "id": "90ec2f0acce3",
-   "platform": "Slickdeals 熱門",
-   "default_category": "綜合",
-   "region": "美國",
-   "title": "ACDelco GM Original Equipment PF64 (25206966) Oil Filter $3",
-   "url": "https://slickdeals.net/f/20501418-acdelco-gm-original-equipment-pf64-25206966-oil-filter-3?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-   "posted": "2026-12-09T01:46:00+00:00",
-   "first_seen": "2026-12-14T12:58:51+00:00",
-   "category": "綜合",
-   "tags": []
-  },
-  {
-   "id": "bab967395154",
-   "platform": "OzBargain",
-   "default_category": "綜合",
-   "region": "澳洲",
-   "title": "GWM Haval H6 Lux HEV $35,990 Driveaway, Lux PHEV $38,990 Driveaway @ GWM",
-   "url": "https://www.ozbargain.com.au/node/988083",
-   "posted": "2026-12-09T01:45:21+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "綜合",
-   "tags": []
-  },
-  {
-   "id": "f0e9a44f361a",
-   "platform": "OzBargain",
-   "default_category": "綜合",
-   "region": "澳洲",
-   "title": "Free 2027 Calendar with every purchase In-store and Online @ Wildfire Sports",
-   "url": "https://www.ozbargain.com.au/node/988082",
-   "posted": "2026-12-09T01:43:59+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "綜合",
-   "tags": []
-  },
-  {
-   "id": "bdcc7b4e61e2",
-   "platform": "Dealabs",
-   "default_category": "綜合",
-   "region": "法國",
-   "title": "Intercom cardo packtalk pro duo",
-   "url": "https://www.dealabs.com/bons-plans/intercom-cardo-packtalk-pro-duo-3481594",
-   "posted": "2026-12-09T01:38:37+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "綜合",
-   "tags": []
-  },
-  {
-   "id": "188894c0bdb0",
-   "platform": "Slickdeals 首頁",
-   "default_category": "綜合",
-   "region": "美國",
-   "title": "LG Partner Store: 83\" LG OLED AI B6 4K Smart TV $1530 + Free S&H",
-   "url": "https://slickdeals.net/f/20492901-lg-partner-83-inch-class-lg-oled-ai-b6-4k-smart-tv-2026-1529-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-   "posted": "2026-12-09T01:37:20+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "3C家電",
-   "tags": [
-    "LG"
-   ]
-  },
-  {
-   "id": "5f8453b8b1c7",
-   "platform": "OzBargain",
-   "default_category": "綜合",
-   "region": "澳洲",
-   "title": "1.8kg Weighted Koala or Sloth Plush $50 Each Delivered @ Anxiety Animals",
-   "url": "https://www.ozbargain.com.au/node/988080",
-   "posted": "2026-12-09T01:36:50+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "綜合",
-   "tags": []
-  },
-  {
-   "id": "91cc4a60b9b9",
-   "platform": "OzBargain",
-   "default_category": "綜合",
-   "region": "澳洲",
-   "title": "Buy Any CHiQ Product and Get an Extra 2 Years Warranty for Free @ CHiQ",
-   "url": "https://www.ozbargain.com.au/node/988077",
-   "posted": "2026-12-09T01:31:32+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "綜合",
-   "tags": []
-  },
-  {
-   "id": "7ffc58e79d93",
-   "platform": "Slickdeals 免費",
-   "default_category": "綜合",
-   "region": "美國",
-   "title": "FREE E.L.F. Fine as Fleck Glitter Eyeshadow Sample",
-   "url": "https://slickdeals.net/f/20501358-free-e-l-f-fine-as-fleck-glitter-eyeshadow-sample?utm_source=rss&utm_content=&utm_medium=RSS2",
-   "posted": "2026-12-09T01:31:28+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "綜合",
-   "tags": []
-  },
-  {
-   "id": "eba00c4d8142",
-   "platform": "OzBargain",
-   "default_category": "綜合",
-   "region": "澳洲",
-   "title": "Helly Hansen Men's Crew Midlayer Jacket 2, XL Navy $138.66 (RRP $300) Delivered @ Amazon Germany via AU",
-   "url": "https://www.ozbargain.com.au/node/988076",
-   "posted": "2026-12-09T01:31:28+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "購物",
-   "tags": [
-    "Amazon"
-   ]
-  },
-  {
-   "id": "95ee5ce2195a",
-   "platform": "Dealabs",
-   "default_category": "綜合",
-   "region": "法國",
-   "title": "Rain-X R26022, Anti-Buée bouteille, Pare-brise de voiture, vitres de salle de bain, 200 ml",
-   "url": "https://www.dealabs.com/bons-plans/rain-x-r26022-anti-buee-bouteille-pare-brise-de-voiture-vitres-de-salle-de-bain-200-ml-3481593",
-   "posted": "2026-12-09T01:30:32+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "綜合",
-   "tags": []
-  },
-  {
-   "id": "8e6218a11f06",
-   "platform": "Slickdeals 熱門",
-   "default_category": "綜合",
-   "region": "美國",
-   "title": "PONY Drill Press Vise, 4-inch $19.99 @ Woot!",
-   "url": "https://slickdeals.net/f/20501355-pony-drill-press-vise-4-inch-19-99-woot?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-   "posted": "2026-12-09T01:30:24+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "綜合",
-   "tags": []
-  },
-  {
-   "id": "35c1d3b5042a",
-   "platform": "Slickdeals 熱門",
-   "default_category": "綜合",
-   "region": "美國",
-   "title": "Amazon Grocery, Dark Chocolate Chips, 12 Oz $2.69 @Amazon",
-   "url": "https://slickdeals.net/f/20501337-amazon-grocery-dark-chocolate-chips-12-oz-2-69-amazon?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-   "posted": "2026-12-09T01:24:35+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "購物",
-   "tags": [
-    "Amazon"
-   ]
-  },
-  {
-   "id": "a94c67fb55ff",
-   "platform": "OzBargain",
-   "default_category": "綜合",
-   "region": "澳洲",
-   "title": "[Switch 2] Civilization VII (Code-In-A-Box) $28 + Delivery ($0 C&C/In-Store) @ EB Games",
-   "url": "https://www.ozbargain.com.au/node/988075",
-   "posted": "2026-12-09T01:23:11+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "遊戲",
-   "tags": [
-    "Switch 2"
-   ]
-  },
-  {
-   "id": "1be8c47811ee",
-   "platform": "Slickdeals 熱門",
-   "default_category": "綜合",
-   "region": "美國",
-   "title": "KNIPEX 8702250 10 inch Pliers Cobra with Button $29.99 @Woot!",
-   "url": "https://slickdeals.net/f/20501331-knipex-8702250-10-inch-pliers-cobra-with-button-29-99-woot?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-   "posted": "2026-12-09T01:22:57+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "綜合",
-   "tags": []
-  },
-  {
-   "id": "e133a4d9c368",
-   "platform": "Slickdeals 首頁",
-   "default_category": "綜合",
-   "region": "美國",
-   "title": "6-Ct 5-Oz Cholula Hot Sauce Gift Set (Variety Pack) $13.90 w/ S&S",
-   "url": "https://slickdeals.net/f/20493873-sns-ac-13-89-or-11-58-6-count-5-oz-cholula-hot-sauce-gift-set-variety-pack-at-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-   "posted": "2026-12-09T01:21:30+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "綜合",
-   "tags": []
-  },
-  {
-   "id": "6a00290f01ec",
-   "platform": "Slickdeals 首頁",
-   "default_category": "綜合",
-   "region": "美國",
-   "title": "16-Ct Ferrero Rocher Milk Chocolate Hazelnut Candy 3 for $14.35 w/ S&S",
-   "url": "https://slickdeals.net/f/20500062-sns-ac-14-37-or-12-57-3-16-ct-ferrero-rocher-premium-gourmet-milk-chocolate-hazelnut-candy-4-79-each-at-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-   "posted": "2026-12-09T01:20:57+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "綜合",
-   "tags": []
-  },
-  {
-   "id": "66a1d2896cd1",
-   "platform": "Dealabs",
-   "default_category": "綜合",
-   "region": "法國",
-   "title": "5 PAIRES Collants Femme Opaques (Taille L)",
-   "url": "https://www.dealabs.com/bons-plans/5-paires-collants-femme-opaques-taille-l-3481592",
-   "posted": "2026-12-09T01:20:50+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "綜合",
-   "tags": []
-  },
-  {
-   "id": "2a1dd1073f8d",
-   "platform": "Slickdeals 熱門",
-   "default_category": "綜合",
-   "region": "美國",
-   "title": "KEEN Men's Hightrail Low Waterproof Hiking Shoes (Various Colors & Sizes) $72.88 w/ Coupon",
-   "url": "https://slickdeals.net/f/20501280-keen-men-s-hightrail-low-waterproof-hiking-shoes-various-colors-sizes-72-88-w-coupon?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-   "posted": "2026-12-09T01:13:56+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "綜合",
-   "tags": []
-  },
-  {
-   "id": "acb0f50b1cfe",
-   "platform": "Slickdeals 首頁",
-   "default_category": "綜合",
-   "region": "美國",
-   "title": "ECO-WORTHY EnergyRock 12V 314Ah Metal-Case LiFePO4 Battery $279.90 + Free S&H",
-   "url": "https://slickdeals.net/f/20495655-eco-worthy-energyrock-12v-314ah-metal-case-lifepo4-battery-279-92-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-   "posted": "2026-12-09T01:10:49+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "綜合",
-   "tags": []
-  },
-  {
-   "id": "c30792a64616",
-   "platform": "Dealabs",
-   "default_category": "綜合",
-   "region": "法國",
-   "title": "Siège auto Pallas B i-size Cbx by Cybex - 76 à 150 cm - 9 à 50 kg - 15 mois à 12 ans - Pure black",
-   "url": "https://www.dealabs.com/bons-plans/siege-auto-pallas-b-i-size-cbx-by-cybex-76-a-150-cm-9-a-50-kg-15-mois-a-12-ans-pure-black-3481591",
-   "posted": "2026-12-09T01:07:54+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "綜合",
-   "tags": []
-  },
-  {
-   "id": "df88683e7276",
-   "platform": "OzBargain",
-   "default_category": "綜合",
-   "region": "澳洲",
-   "title": "Salty Captain VoltMaster 25A DC-DC Charger (MPPT Solar, LiFePO4) $60 + Delivery / Free C&C @ Umart & MSY",
-   "url": "https://www.ozbargain.com.au/node/988070",
-   "posted": "2026-12-09T01:06:59+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "綜合",
-   "tags": []
-  },
-  {
-   "id": "bb3acf88eb5f",
-   "platform": "Dealabs",
-   "default_category": "綜合",
-   "region": "法國",
-   "title": "TRIBORD Gilet softshell de voile sans manche coupe-vent homme, 900 gris clair",
-   "url": "https://www.dealabs.com/bons-plans/tribord-gilet-softshell-de-voile-sans-manche-coupe-vent-homme-900-gris-clair-3481590",
-   "posted": "2026-12-09T01:05:48+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "綜合",
-   "tags": []
-  },
-  {
-   "id": "752fe2e346da",
-   "platform": "Dealabs",
-   "default_category": "綜合",
-   "region": "法國",
-   "title": "FOUGANZA Bandes de polo équitation Cheval et Poney - noires x4",
-   "url": "https://www.dealabs.com/bons-plans/fouganza-bandes-de-polo-equitation-cheval-et-poney-noires-x4-3481589",
-   "posted": "2026-12-09T01:03:56+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "綜合",
-   "tags": []
-  },
-  {
-   "id": "909ba96be6d1",
-   "platform": "Dealabs",
-   "default_category": "綜合",
-   "region": "法國",
-   "title": "TRIBORD Bonnet de voile chaud et coupe vent adulte 100 navy / jaune fluo",
-   "url": "https://www.dealabs.com/bons-plans/tribord-bonnet-de-voile-chaud-et-coupe-vent-adulte-100-navy-jaune-fluo-3481588",
-   "posted": "2026-12-09T01:02:23+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "綜合",
-   "tags": []
-  },
-  {
-   "id": "e5196e97987e",
-   "platform": "PTT PlayStation 板",
-   "default_category": "遊戲",
-   "region": "台灣",
-   "title": "[情報] 「您的PlayStation 2026回顧」年度總結",
-   "url": "https://www.ptt.cc/bbs/PlayStation/M.1796778049.A.528.html",
-   "posted": "2026-12-09T01:00:49+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "遊戲",
-   "tags": [
-    "PlayStation"
-   ]
-  },
-  {
-   "id": "fae4846f42b4",
-   "platform": "Dealabs",
-   "default_category": "綜合",
-   "region": "法國",
-   "title": "Batterie externe BELKIN 20000 mAh 30 watts gris (via odr)",
-   "url": "https://www.dealabs.com/bons-plans/batterie-externe-belkin-20000-mah-30-watts-gris-via-odr-3481587",
-   "posted": "2026-12-09T01:00:40+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "3C家電",
-   "tags": [
-    "Belkin"
-   ]
-  },
-  {
-   "id": "8c769de94f82",
-   "platform": "Slickdeals 首頁",
-   "default_category": "綜合",
-   "region": "美國",
-   "title": "3-Port UGREEN Uno 65W GaN USB-C Robot Fast Charger w/ LED Display (3 Colors) $32.50",
-   "url": "https://slickdeals.net/f/20490672-65w-ugreen-uno-gan-3-port-usb-c-wall-charger-various-colors-32-46-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-   "posted": "2026-12-09T00:59:42+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "3C家電",
-   "tags": [
-    "Ugreen"
-   ]
-  },
-  {
-   "id": "a2846fcbf472",
-   "platform": "OzBargain",
-   "default_category": "綜合",
-   "region": "澳洲",
-   "title": "Tapo DL110 Smart Door Lock $143.20 Delivered @ Amazon AU (Price Beat $128.93 @ Bunnings)",
-   "url": "https://www.ozbargain.com.au/node/988064",
-   "posted": "2026-12-09T00:55:54+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "購物",
-   "tags": [
-    "Amazon"
-   ]
-  },
-  {
-   "id": "5eed110db30e",
-   "platform": "Slickdeals 首頁",
-   "default_category": "綜合",
-   "region": "美國",
-   "title": "Goodal VITA-C Daily Radiance Routine Skincare Set $19.90",
-   "url": "https://slickdeals.net/f/20449668-goodal-vita-c-daily-radiance-routine-skincare-set-19-90-w-s-s-free-shipping-w-prime-or-orders-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-   "posted": "2026-12-09T00:55:52+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "綜合",
-   "tags": []
-  },
-  {
-   "id": "f882e0952695",
-   "platform": "Slickdeals 首頁",
-   "default_category": "綜合",
-   "region": "美國",
-   "title": "Costway 10-Cube Organizer Shoe Storage Bench (White) $60 + Free S&H",
-   "url": "https://slickdeals.net/f/20380866-10-cube-organizer-shoe-storage-bench-60-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-   "posted": "2026-12-09T00:47:13+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "綜合",
-   "tags": []
-  },
-  {
-   "id": "ff5b3d2c269c",
-   "platform": "Slickdeals 首頁",
-   "default_category": "綜合",
-   "region": "美國",
-   "title": "16-Oz Amazon Grocery Deluxe Mixed Nuts (Roasted & Unsalted) $5.70 w/ S&S",
-   "url": "https://slickdeals.net/f/20464929-amazon-grocery-deluxe-mixed-nuts-roasted-unsalted-16-oz-5-70-with-s-s-amazon-buy-4-save-more?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-   "posted": "2026-12-09T00:46:24+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "購物",
-   "tags": [
-    "Amazon"
-   ]
-  },
-  {
-   "id": "5760afe4d02c",
-   "platform": "OzBargain",
-   "default_category": "綜合",
-   "region": "澳洲",
-   "title": "Philips Evnia 26.5in QHD OLED 240Hz + Philips TAS2000B Bluetooth Speaker $399 + Delivery ($0 to Metro/ C&C/ in-Store) @ Scorptec",
-   "url": "https://www.ozbargain.com.au/node/988062",
-   "posted": "2026-12-09T00:44:58+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "3C家電",
-   "tags": [
-    "Philips"
-   ]
-  },
-  {
-   "id": "f363a4fa712c",
-   "platform": "Slickdeals 熱門",
-   "default_category": "綜合",
-   "region": "美國",
-   "title": "MLB Boys' Jerseys: Cardinals $4.76, Orioles $4.87, Royals $5.41 & More + Free Shipping w/ Walmart+ or $35+",
-   "url": "https://slickdeals.net/f/20501202-mlb-boys-jerseys-cardinals-4-76-orioles-4-87-royals-5-41-more-free-shipping-w-walmart-or-35?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-   "posted": "2026-12-09T00:43:21+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "超商量販",
-   "tags": [
-    "Walmart"
-   ]
-  },
-  {
-   "id": "a0c7556aa985",
-   "platform": "Slickdeals 首頁",
-   "default_category": "綜合",
-   "region": "美國",
-   "title": "4-Pc YTL Women's Big Tote Satchel Handbag Set (Various Colors) from $16",
-   "url": "https://slickdeals.net/f/20429349-4-piece-women-s-big-tote-satchel-handbag-set-16-more-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-   "posted": "2026-12-09T00:40:45+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "綜合",
-   "tags": []
-  },
-  {
-   "id": "70329b47ee86",
-   "platform": "OzBargain",
-   "default_category": "綜合",
-   "region": "澳洲",
-   "title": "12 Pairs Bonds Socks Mens Stretchables Cushioned Low Cut Black $29.97 (RRP $79.96) Delivered @ Zasel",
-   "url": "https://www.ozbargain.com.au/node/988061",
-   "posted": "2026-12-09T00:39:42+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "綜合",
-   "tags": []
-  },
-  {
-   "id": "becb1fd28067",
-   "platform": "OzBargain",
-   "default_category": "綜合",
-   "region": "澳洲",
-   "title": "Outrak Microfibre Towel, Large: $10 (Red or Blue) + Delivery ($0 C&C/In-Store) @ BCF",
-   "url": "https://www.ozbargain.com.au/node/988060",
-   "posted": "2026-12-09T00:39:16+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "綜合",
-   "tags": []
-  },
-  {
-   "id": "ac6c5fe4324a",
-   "platform": "OzBargain",
-   "default_category": "綜合",
-   "region": "澳洲",
-   "title": "UGREEN FineTrack mini 2 Pack iOS Only $33.81 + Delivery ($0 with Prime/$59 Spend) @ UGREEN via Amazon AU",
-   "url": "https://www.ozbargain.com.au/node/988059",
-   "posted": "2026-12-09T00:35:48+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "3C家電",
-   "tags": [
-    "Ugreen",
-    "Amazon"
-   ]
-  },
-  {
-   "id": "eeaeac75bcf1",
-   "platform": "OzBargain",
-   "default_category": "綜合",
-   "region": "澳洲",
-   "title": "[PC, Steam] Free - s&box @ Steam",
-   "url": "https://www.ozbargain.com.au/node/988058",
-   "posted": "2026-12-09T00:35:20+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "遊戲",
-   "tags": [
-    "Steam"
-   ]
-  },
-  {
-   "id": "a01378d13373",
-   "platform": "Dealabs",
-   "default_category": "綜合",
-   "region": "法國",
-   "title": "Manette sans fil Sony DualSense Edge - PS5, Midnight Black, mallette incluse (Sélection de magasins)",
-   "url": "https://www.dealabs.com/bons-plans/manette-sans-fil-sony-dualsense-edge-ps5-midnight-black-mallette-incluse-selection-de-magasins-3481584",
-   "posted": "2026-12-09T00:32:25+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "遊戲",
-   "tags": [
-    "PS5",
-    "Sony"
-   ]
-  },
-  {
-   "id": "d19bbf2f19ba",
-   "platform": "OzBargain",
-   "default_category": "綜合",
-   "region": "澳洲",
-   "title": "[Refurb] Apple MacBook Pro 14\" M1 Pro (2020), 16GB RAM, 512GB SSD (B-Grade) $783 Delivered @ Australian Computer Traders",
-   "url": "https://www.ozbargain.com.au/node/988057",
-   "posted": "2026-12-09T00:31:59+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "3C家電",
-   "tags": [
-    "MacBook",
-    "Apple"
-   ]
-  },
-  {
-   "id": "ce27c044b98c",
-   "platform": "Dealabs",
-   "default_category": "綜合",
-   "region": "法國",
-   "title": "Ruban LED Philips Hue Play",
-   "url": "https://www.dealabs.com/bons-plans/play-gradient-lightstrip-65-avec-coupon-10eur-3481586",
-   "posted": "2026-12-09T00:31:32+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "3C家電",
-   "tags": [
-    "Philips"
-   ]
-  },
-  {
-   "id": "64310424655d",
-   "platform": "Dealabs",
-   "default_category": "綜合",
-   "region": "法國",
-   "title": "Canapé d'angle convertible Coletta - méridienne gauche, tissu vintage",
-   "url": "https://www.dealabs.com/bons-plans/canape-dangle-convertible-meridienne-gauche-coletta-tissu-vintage-3481580",
-   "posted": "2026-12-09T00:31:06+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "綜合",
-   "tags": []
-  },
-  {
-   "id": "d436eb593d53",
-   "platform": "Slickdeals 熱門",
-   "default_category": "綜合",
-   "region": "美國",
-   "title": "140-psi Workpro Mini Portable Electric Bike Tire Inflator w/ Digital Display $14.99 + Free Shipping w/ Prime or on $35+",
-   "url": "https://slickdeals.net/f/20501160-140-psi-workpro-mini-portable-electric-bike-tire-inflator-w-digital-display-14-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-   "posted": "2026-12-09T00:30:50+00:00",
-   "first_seen": "2026-12-11T05:29:16+00:00",
-   "category": "綜合",
-   "tags": []
-  },
-  {
-   "id": "5b3a32fb2c88",
-   "platform": "Dealabs",
-   "default_category": "綜合",
-   "region": "法國",
-   "title": "Adoucissant Linge Concentré Soupline 3D Grand Air - x3, 180 lavages",
-   "url": "https://www.dealabs.com/bons-plans/adoucissant-linge-concentre-soupline-3d-grand-air-x3-180-lavages-3481585",
-   "posted": "2026-12-09T00:29:06+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "綜合",
-   "tags": []
-  },
-  {
-   "id": "dc9b7f4e1380",
-   "platform": "Dealabs",
-   "default_category": "綜合",
-   "region": "法國",
-   "title": "Veste vélo VTT hiver Rockrider taupe - taille S au 3XL",
-   "url": "https://www.dealabs.com/bons-plans/veste-velo-vtt-hiver-rockrider-taupe-taille-s-au-3xl-3481583",
-   "posted": "2026-12-09T00:22:08+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "綜合",
-   "tags": []
-  },
-  {
-   "id": "7cde4e42ca25",
-   "platform": "OzBargain",
-   "default_category": "綜合",
-   "region": "澳洲",
-   "title": "20x Flybuys Points on Ultimate Kids, Teens, Her, Uber, Endota, Event & Village Gift Cards (In-Store Only) @ Kmart",
-   "url": "https://www.ozbargain.com.au/node/988056",
-   "posted": "2026-12-09T00:20:34+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "旅遊交通",
-   "tags": [
-    "Uber"
-   ]
-  },
-  {
-   "id": "dd0bddd38fbd",
-   "platform": "Dealabs",
-   "default_category": "綜合",
-   "region": "法國",
-   "title": "Tensiomètre de poignet Beurer BC 27 – Détection d’arythmie, indicateur de risque, compatible Apple Health",
-   "url": "https://www.dealabs.com/bons-plans/tensiometre-de-poignet-beurer-bc-27-detection-darythmie-indicateur-de-risque-compatible-apple-health-3481582",
-   "posted": "2026-12-09T00:18:25+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "購物",
-   "tags": [
-    "Apple"
-   ]
-  },
-  {
-   "id": "a7ee79eaa1fc",
-   "platform": "Dealabs",
-   "default_category": "綜合",
-   "region": "法國",
-   "title": "Metroid Prime 4 Beyond sur Nintendo Switch 2",
-   "url": "https://www.dealabs.com/bons-plans/metroid-prime-4-beyond-switch-2-3481581",
-   "posted": "2026-12-09T00:17:51+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "遊戲",
-   "tags": [
-    "Nintendo",
-    "Nintendo Switch",
-    "Switch 2"
-   ]
-  },
-  {
-   "id": "79dfee364df9",
-   "platform": "Dealabs",
-   "default_category": "綜合",
-   "region": "法國",
-   "title": "Canapé convertible Coletta - 3 places, tissu vintage",
-   "url": "https://www.dealabs.com/bons-plans/canape-convertible-3-places-coletta-tissu-vintage-3481579",
-   "posted": "2026-12-09T00:13:13+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "綜合",
-   "tags": []
-  },
-  {
-   "id": "f73911e7b1b6",
-   "platform": "Dealabs",
-   "default_category": "綜合",
-   "region": "法國",
-   "title": "Jeu Clair Obscur : Expedition 33 sur PS5",
-   "url": "https://www.dealabs.com/bons-plans/clair-obscur-expedition-33-ps5-3481578",
-   "posted": "2026-12-09T00:11:45+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "遊戲",
-   "tags": [
-    "PS5"
-   ]
-  },
-  {
-   "id": "9458022a073d",
-   "platform": "Dealabs",
-   "default_category": "綜合",
-   "region": "法國",
-   "title": "Castlevania: Belmont's Curse Midnight Edition sur Nintendo Switch",
-   "url": "https://www.dealabs.com/bons-plans/castlevania-belmonts-curse-midnight-edition-sur-nintendo-switch-3481577",
-   "posted": "2026-12-09T00:09:06+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "遊戲",
-   "tags": [
-    "Nintendo",
-    "Nintendo Switch"
-   ]
-  },
-  {
-   "id": "3d1448149a4b",
-   "platform": "Dealabs",
-   "default_category": "綜合",
-   "region": "法國",
-   "title": "Tensiomètre bras Beurer BM 27 – Brassard 22-42 cm, détection d’arythmie, compatible Apple Health",
-   "url": "https://www.dealabs.com/bons-plans/tensiometre-bras-beurer-bm-27-brassard-22-42-cm-detection-darythmie-compatible-apple-health-3481576",
-   "posted": "2026-12-09T00:08:12+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "購物",
-   "tags": [
-    "Apple"
-   ]
-  },
-  {
-   "id": "8c81910870d3",
-   "platform": "OzBargain",
-   "default_category": "綜合",
-   "region": "澳洲",
-   "title": "$20 Cashback at Booking.com, Agoda, Expedia or Trip.com @ Wolfonso by Booking Wolf",
-   "url": "https://www.ozbargain.com.au/node/988054",
-   "posted": "2026-12-09T00:06:42+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "旅遊交通",
-   "tags": [
-    "Agoda",
-    "Booking",
-    "Trip.com",
-    "Expedia"
-   ]
-  },
-  {
-   "id": "a1a518c5cff6",
-   "platform": "Dealabs",
-   "default_category": "綜合",
-   "region": "法國",
-   "title": "Marvel's Wolverine sur PS5",
-   "url": "https://www.dealabs.com/bons-plans/marvels-wolverine-ps5-3481573",
-   "posted": "2026-12-08T23:59:04+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "遊戲",
-   "tags": [
-    "PS5"
-   ]
-  },
-  {
-   "id": "613ec2a18e64",
-   "platform": "Dealabs",
-   "default_category": "綜合",
-   "region": "法國",
-   "title": "The Last of Us Part I sur PS5",
-   "url": "https://www.dealabs.com/bons-plans/the-last-of-us-part-i-ps5-3481572",
-   "posted": "2026-12-08T23:57:46+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "遊戲",
-   "tags": [
-    "PS5"
-   ]
-  },
-  {
-   "id": "4deb504df823",
-   "platform": "Dealabs",
-   "default_category": "綜合",
-   "region": "法國",
-   "title": "Saros sur PS5",
-   "url": "https://www.dealabs.com/bons-plans/saros-ps5-3481570",
-   "posted": "2026-12-08T23:57:33+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "遊戲",
-   "tags": [
-    "PS5"
-   ]
-  },
-  {
-   "id": "3f7e5cf70ac6",
-   "platform": "Slickdeals 熱門",
-   "default_category": "綜合",
-   "region": "美國",
-   "title": "Eternity flame/calvin klein edt spray 3.4 oz (100 ml) (m) $28.99",
-   "url": "https://slickdeals.net/f/20501031-eternity-flame-calvin-klein-edt-spray-3-4-oz-100-ml-m-28-99?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-   "posted": "2026-12-08T23:56:33+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "百貨服飾美妝",
-   "tags": [
-    "Calvin Klein"
-   ]
-  },
-  {
-   "id": "ba6fc5aa7542",
-   "platform": "Dealabs",
-   "default_category": "綜合",
-   "region": "法國",
-   "title": "Tondeuse électrique Wahl Home Pro Combo - Kit 3 en 1",
-   "url": "https://www.dealabs.com/bons-plans/tondeuse-wahl-home-pro-combo-kit-3-en-1-3481568",
-   "posted": "2026-12-08T23:56:26+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "綜合",
-   "tags": []
-  },
-  {
-   "id": "78b9cc9327cb",
-   "platform": "Slickdeals 熱門",
-   "default_category": "綜合",
-   "region": "美國",
-   "title": "Fanttik V8 Mate 13000Pa Cordless Handheld Car Vacuum w/ 9 Attachments & HEPA Filter (Black) $44.09 + Free Shipping",
-   "url": "https://slickdeals.net/f/20501025-fanttik-v8-mate-13000pa-cordless-handheld-car-vacuum-w-9-attachments-hepa-filter-black-44-09-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-   "posted": "2026-12-08T23:55:43+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "綜合",
-   "tags": []
-  },
-  {
-   "id": "aedeb5c9a22d",
-   "platform": "PTT PlayStation 板",
-   "default_category": "遊戲",
-   "region": "台灣",
-   "title": "[情報] 《漫威金鋼狼》釋出 12 月更新 追加擴充",
-   "url": "https://www.ptt.cc/bbs/PlayStation/M.1796773760.A.1C2.html",
-   "posted": "2026-12-08T23:49:20+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "遊戲",
-   "tags": []
-  },
-  {
-   "id": "78672bb13994",
-   "platform": "Slickdeals 熱門",
-   "default_category": "綜合",
-   "region": "美國",
-   "title": "Fanttik B10 Pro Cordless Electric Air Duster w/ LED Ring Light (Grey or Silver) $29.99 + Free Shipping w/ Prime or on $35+",
-   "url": "https://slickdeals.net/f/20500989-fanttik-b10-pro-cordless-electric-air-duster-w-led-ring-light-grey-or-silver-29-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-   "posted": "2026-12-08T23:46:35+00:00",
-   "first_seen": "2026-12-09T20:10:13+00:00",
-   "category": "綜合",
-   "tags": []
-  },
-  {
-   "id": "2b274856b4c8",
-   "platform": "OzBargain",
-   "default_category": "綜合",
-   "region": "澳洲",
-   "title": "Nintendo Switch 2 Console $679 Delivered @ Kmart",
-   "url": "https://www.ozbargain.com.au/node/988051",
-   "posted": "2026-12-08T23:33:23+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "遊戲",
-   "tags": [
-    "Nintendo",
-    "Nintendo Switch",
-    "Switch 2"
-   ]
-  },
-  {
-   "id": "1cada7316b21",
-   "platform": "OzBargain",
-   "default_category": "綜合",
-   "region": "澳洲",
-   "title": "Bambu Lab P2S Combo $849.15, A1 $330.65, A1 Mini $271.15 + Delivery (Extra $15 off for C&C) @ The Good Guys (Membership Req)",
-   "url": "https://www.ozbargain.com.au/node/988050",
-   "posted": "2026-12-08T23:31:36+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "綜合",
-   "tags": []
-  },
-  {
-   "id": "d6c5a9e5e53b",
-   "platform": "Slickdeals 熱門",
-   "default_category": "綜合",
-   "region": "美國",
-   "title": "3L Eastpak Double Crossbody Belt Bag (Black or Camo) $9.99 + Free Shipping w/ Prime or on $35+",
-   "url": "https://slickdeals.net/f/20500902-3l-eastpak-double-crossbody-belt-bag-black-or-camo-9-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-   "posted": "2026-12-08T23:30:39+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "綜合",
-   "tags": []
-  },
-  {
-   "id": "1f27fa21cc50",
-   "platform": "Slickdeals 熱門",
-   "default_category": "綜合",
-   "region": "美國",
-   "title": "2027 National Park Foundation Wall Calendar $12.23 + Free Shipping w/ Prime or on $35+",
-   "url": "https://slickdeals.net/f/20500851-2027-national-park-foundation-wall-calendar-12-23-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-   "posted": "2026-12-08T23:22:41+00:00",
-   "first_seen": "2026-12-10T09:15:13+00:00",
-   "category": "綜合",
-   "tags": []
-  },
-  {
-   "id": "0b38e278c320",
-   "platform": "OzBargain",
-   "default_category": "綜合",
-   "region": "澳洲",
-   "title": "Devondale Extra Soft Spreadable Butter 750g $6.30 @ Coles",
-   "url": "https://www.ozbargain.com.au/node/988047",
-   "posted": "2026-12-08T23:09:54+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "超商量販",
-   "tags": [
-    "Coles"
-   ]
-  },
-  {
-   "id": "521316423153",
-   "platform": "9to5Toys",
-   "default_category": "3C家電",
-   "region": "美國",
-   "title": "Grab this LEGO Pokémon SMART Play Cubone and Gengar Spooky Showdown set while at a new $72 low",
-   "url": "https://9to5toys.com/2026/12/08/lego-pokemon-cubone-gengar-spooky-showdown/",
-   "posted": "2026-12-08T22:55:25+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "3C家電",
-   "tags": []
-  },
-  {
-   "id": "82c5e66b025a",
-   "platform": "Slickdeals 熱門",
-   "default_category": "綜合",
-   "region": "美國",
-   "title": "dbsono Wireless Earbuds Bluetooth Headphones (Brown or White) $9.99 + Free Shipping w/Prime or $35+",
-   "url": "https://slickdeals.net/f/20500713-dbsono-wireless-earbuds-bluetooth-headphones-brown-or-white-9-99-free-shipping-w-prime-or-35?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-   "posted": "2026-12-08T22:44:39+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "綜合",
-   "tags": []
-  },
-  {
-   "id": "8883cf014784",
-   "platform": "OzBargain",
-   "default_category": "綜合",
-   "region": "澳洲",
-   "title": "LG UltraGear GX7 27-Inch 240hz OLED QHD Gaming Monitor 27gx704a-B $399.99 Delivered @ Costco Wholesale (Membership Required)",
-   "url": "https://www.ozbargain.com.au/node/988046",
-   "posted": "2026-12-08T22:40:26+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "超商量販",
-   "tags": [
-    "Costco",
-    "LG"
-   ]
-  },
-  {
-   "id": "3e23f8e73a0b",
-   "platform": "OzBargain",
-   "default_category": "綜合",
-   "region": "澳洲",
-   "title": "12 Days of Deals - Day 8: Cuckoo IH Rice Cooker $439.99 (Was $549.99) Delivered @ Costco (Membership Required)",
-   "url": "https://www.ozbargain.com.au/node/988045",
-   "posted": "2026-12-08T22:39:03+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "超商量販",
-   "tags": [
-    "Costco"
-   ]
-  },
-  {
-   "id": "2092295dd30f",
-   "platform": "9to5Toys",
-   "default_category": "3C家電",
-   "region": "美國",
-   "title": "Velotric dropped its 70-mile Breeze 1 cruiser e-bike with a FREE $150 bundle to a new $1,599 low in Winter Sale",
-   "url": "https://9to5toys.com/2026/12/08/velotric-breeze-1-cruiser-e-bike-new-1599-low-winter-sale/",
-   "posted": "2026-12-08T22:35:43+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "3C家電",
-   "tags": []
-  },
-  {
-   "id": "aaec33fa603b",
-   "platform": "OzBargain",
-   "default_category": "綜合",
-   "region": "澳洲",
-   "title": "[eBook] Free: AI ChatBots For Dummies (Normally $18) @ TradePub",
-   "url": "https://www.ozbargain.com.au/node/988044",
-   "posted": "2026-12-08T22:32:46+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "綜合",
-   "tags": []
-  },
-  {
-   "id": "4463548122cd",
-   "platform": "PTT 省錢板",
-   "default_category": "綜合",
-   "region": "台灣",
-   "title": "[情報] 台南 祀典大天后宮 愛心便當及精緻湯品",
-   "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1796769021.A.68A.html",
-   "posted": "2026-12-08T22:30:21+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "綜合",
-   "tags": []
-  },
-  {
-   "id": "cf7ca884f2d5",
-   "platform": "Slickdeals 熱門",
-   "default_category": "綜合",
-   "region": "美國",
-   "title": "$3.49: Blasphemous, Deluxe Edition @ Steam",
-   "url": "https://slickdeals.net/f/20500548-3-49-blasphemous-deluxe-edition-steam?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-   "posted": "2026-12-08T21:59:38+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "遊戲",
-   "tags": [
-    "Steam"
-   ]
-  },
-  {
-   "id": "0cf924ad8b3b",
-   "platform": "9to5Toys",
-   "default_category": "3C家電",
-   "region": "美國",
-   "title": "Govee’s 200-foot Matter Permanent Outdoor Lights 2 Pro can join displays at a $520 low ($280 off), more devices from $11",
-   "url": "https://9to5toys.com/2026/12/08/govee-200-foot-matter-permanent-outdoor-lights-2-pro/",
-   "posted": "2026-12-08T21:49:26+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "3C家電",
-   "tags": []
-  },
-  {
-   "id": "5deb969b3bb4",
-   "platform": "9to5Toys",
-   "default_category": "3C家電",
-   "region": "美國",
-   "title": "Apple AirPods 5 with ANC now even lower at new $89 all-time low (Best price ever)",
-   "url": "https://9to5toys.com/2026/12/08/apple-airpods-5-anc-best-price/",
-   "posted": "2026-12-08T21:40:00+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "3C家電",
-   "tags": [
-    "AirPods",
-    "Apple"
-   ]
-  },
-  {
-   "id": "e9719902dbcd",
-   "platform": "Slickdeals 熱門",
-   "default_category": "綜合",
-   "region": "美國",
-   "title": "Kinder Chocolate Polar Pals Assorted Lay Down Bags 8.8oz~$5.49 @ Amazon",
-   "url": "https://slickdeals.net/f/20500446-kinder-chocolate-polar-pals-assorted-lay-down-bags-8-8oz-5-49-amazon?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-   "posted": "2026-12-08T21:30:43+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "購物",
-   "tags": [
-    "Amazon"
-   ]
-  },
-  {
-   "id": "46e92157bab3",
-   "platform": "9to5Toys",
-   "default_category": "3C家電",
-   "region": "美國",
-   "title": "Get a reliable commuter in Segway’s Find My-equipped E3 Pro e-scooter for up to 34 miles at $520, more up to 55% off",
-   "url": "https://9to5toys.com/2026/12/08/segway-e3-pro-electric-scooter/",
-   "posted": "2026-12-08T20:57:29+00:00",
-   "first_seen": "2026-12-09T03:24:32+00:00",
-   "category": "3C家電",
    "tags": []
   }
  ]
